@@ -1,0 +1,2001 @@
+staff_ID,Name,Role,contribution
+STAFF1,Aisha Sharma,Head Chef,51.78
+STAFF2,Anaya Desai,Cashier,80.97
+STAFF3,Kabir Mehta,Line Cook,82.79
+STAFF4,Aditya Bose,Hostess,82.96
+STAFF5,Ira Mehta,Line Cook,71.54
+STAFF6,Aisha Reddy,Hostess,65.51
+STAFF7,Priya Sharma,Line Cook,94.22
+STAFF8,Arjun Khan,Delivery Staff,60.33
+STAFF9,Rahul Sharma,Line Cook,91.44
+STAFF10,Simran Sharma,Manager,90.33
+STAFF11,Aarav Pillai,Hostess,74.62
+STAFF12,Vivaan Malhotra,Assistant Manager,51.38
+STAFF13,Vihaan Reddy,Bartender,43.2
+STAFF14,Reyansh Sharma,Head Chef,95.06
+STAFF15,Nikhil Kapoor,Waiter,44.99
+STAFF16,Meera Patel,Manager,44.95
+STAFF17,Kiara Yadav,Cleaner,90.92
+STAFF18,Navya Chopra,Cashier,51.72
+STAFF19,Saanvi Ghosh,Manager,77.11
+STAFF20,Priya Sharma,Cleaner,94.09
+STAFF21,Ira Reddy,Pastry Chef,69.62
+STAFF22,Aditya Kulkarni,Bartender,41.48
+STAFF23,Aisha Kulkarni,Manager,76.0
+STAFF24,Tara Kulkarni,Pastry Chef,84.25
+STAFF25,Simran Gupta,Cashier,49.4
+STAFF26,Meera Nair,Floor Supervisor,44.78
+STAFF27,Ishaan Kapoor,Delivery Staff,81.29
+STAFF28,Aarav Gupta,Floor Supervisor,71.08
+STAFF29,Kunal Sharma,Cleaner,85.28
+STAFF30,Sneha Kapoor,Head Chef,75.07
+STAFF31,Tara Malhotra,Bartender,64.27
+STAFF32,Rahul Kapoor,Cleaner,40.49
+STAFF33,Rakesh Reddy,Cashier,81.36
+STAFF34,Kunal Patel,Floor Supervisor,53.6
+STAFF35,Aditya Yadav,Waiter,57.45
+STAFF36,Aisha Gupta,Cleaner,73.72
+STAFF37,Navya Verma,Hostess,48.86
+STAFF38,Rahul Kapoor,Waiter,61.83
+STAFF39,Reyansh Verma,Waiter,79.45
+STAFF40,Vihaan Reddy,Delivery Staff,92.42
+STAFF41,Vihaan Singh,Delivery Staff,41.06
+STAFF42,Riya Singh,Floor Supervisor,47.98
+STAFF43,Aman Gupta,Cleaner,94.97
+STAFF44,Ishaan Mehta,Pastry Chef,50.91
+STAFF45,Krishna Iyer,Line Cook,91.93
+STAFF46,Aditya Mehta,Waiter,70.79
+STAFF47,Priya Singh,Waiter,61.67
+STAFF48,Pooja Gupta,Hostess,89.69
+STAFF49,Priya Kapoor,Bartender,46.23
+STAFF50,Rakesh Gupta,Cleaner,42.17
+STAFF51,Navya Singh,Line Cook,96.01
+STAFF52,Ira Kapoor,Delivery Staff,85.29
+STAFF53,Pooja Yadav,Senior Waiter,80.92
+STAFF54,Vihaan Iyer,Cleaner,48.53
+STAFF55,Nikhil Desai,Manager,46.59
+STAFF56,Aditya Iyer,Waiter,75.94
+STAFF57,Krishna Mehta,Sous Chef,57.02
+STAFF58,Sneha Kulkarni,Bartender,43.86
+STAFF59,Krishna Yadav,Waiter,51.04
+STAFF60,Rohan Khan,Delivery Staff,47.63
+STAFF61,Vivaan Singh,Delivery Staff,71.72
+STAFF62,Aisha Pillai,Sous Chef,83.23
+STAFF63,Rakesh Yadav,Delivery Staff,86.5
+STAFF64,Neha Yadav,Assistant Manager,72.45
+STAFF65,Ishaan Chopra,Floor Supervisor,94.52
+STAFF66,Riya Singh,Cashier,96.39
+STAFF67,Simran Nair,Senior Waiter,42.88
+STAFF68,Nikhil Sharma,Cleaner,73.86
+STAFF69,Kunal Ghosh,Hostess,94.43
+STAFF70,Vihaan Yadav,Hostess,77.71
+STAFF71,Pooja Khan,Waiter,45.59
+STAFF72,Neha Joshi,Manager,50.84
+STAFF73,Sneha Patel,Pastry Chef,72.28
+STAFF74,Rakesh Chopra,Delivery Staff,55.78
+STAFF75,Rakesh Pillai,Head Chef,96.93
+STAFF76,Rohan Singh,Pastry Chef,53.42
+STAFF77,Aarav Patel,Manager,49.78
+STAFF78,Pooja Chopra,Line Cook,46.96
+STAFF79,Nikhil Mehta,Manager,89.74
+STAFF80,Diya Nair,Manager,87.11
+STAFF81,Rakesh Ghosh,Waiter,52.03
+STAFF82,Saanvi Sharma,Floor Supervisor,90.73
+STAFF83,Ishaan Malhotra,Cashier,49.11
+STAFF84,Tara Yadav,Cleaner,93.8
+STAFF85,Reyansh Verma,Bartender,57.08
+STAFF86,Ira Gupta,Pastry Chef,96.31
+STAFF87,Rahul Gupta,Bartender,97.07
+STAFF88,Neha Joshi,Hostess,44.17
+STAFF89,Aisha Bose,Floor Supervisor,59.83
+STAFF90,Meera Sharma,Bartender,96.39
+STAFF91,Rohan Patel,Waiter,44.28
+STAFF92,Vihaan Kulkarni,Delivery Staff,53.07
+STAFF93,Diya Ghosh,Delivery Staff,51.81
+STAFF94,Nikhil Sharma,Waiter,98.61
+STAFF95,Anaya Joshi,Delivery Staff,95.26
+STAFF96,Krishna Gupta,Senior Waiter,92.34
+STAFF97,Arjun Pillai,Hostess,80.97
+STAFF98,Nikhil Verma,Cleaner,99.33
+STAFF99,Meera Desai,Head Chef,63.81
+STAFF100,Rohan Chopra,Waiter,65.87
+STAFF101,Riya Ghosh,Assistant Manager,65.92
+STAFF102,Simran Reddy,Sous Chef,74.71
+STAFF103,Saanvi Gupta,Line Cook,54.82
+STAFF104,Ishaan Singh,Sous Chef,95.73
+STAFF105,Rakesh Gupta,Delivery Staff,88.6
+STAFF106,Kiara Sharma,Sous Chef,41.09
+STAFF107,Priya Kulkarni,Cashier,93.98
+STAFF108,Pooja Verma,Manager,58.75
+STAFF109,Navya Desai,Head Chef,96.67
+STAFF110,Diya Bose,Delivery Staff,93.87
+STAFF111,Kabir Iyer,Head Chef,86.35
+STAFF112,Meera Malhotra,Head Chef,88.64
+STAFF113,Ishaan Ghosh,Floor Supervisor,53.5
+STAFF114,Navya Khan,Assistant Manager,56.14
+STAFF115,Ira Pillai,Cleaner,62.46
+STAFF116,Kunal Sharma,Cleaner,79.9
+STAFF117,Reyansh Bose,Pastry Chef,64.61
+STAFF118,Sneha Yadav,Head Chef,94.92
+STAFF119,Tara Chopra,Cleaner,73.42
+STAFF120,Aditya Verma,Senior Waiter,57.77
+STAFF121,Kiara Iyer,Hostess,62.75
+STAFF122,Anaya Ghosh,Pastry Chef,96.75
+STAFF123,Krishna Kulkarni,Line Cook,59.42
+STAFF124,Krishna Ghosh,Hostess,41.47
+STAFF125,Tara Gupta,Bartender,69.32
+STAFF126,Arjun Ghosh,Assistant Manager,93.13
+STAFF127,Kiara Kapoor,Cashier,59.71
+STAFF128,Saanvi Kulkarni,Pastry Chef,78.29
+STAFF129,Reyansh Singh,Manager,63.11
+STAFF130,Simran Ghosh,Cashier,55.3
+STAFF131,Ishaan Verma,Floor Supervisor,45.42
+STAFF132,Ishaan Verma,Delivery Staff,79.84
+STAFF133,Arjun Mehta,Sous Chef,57.43
+STAFF134,Pooja Verma,Sous Chef,66.47
+STAFF135,Aarav Iyer,Cleaner,89.5
+STAFF136,Kiara Singh,Assistant Manager,68.33
+STAFF137,Arjun Nair,Delivery Staff,90.15
+STAFF138,Aarav Sharma,Pastry Chef,90.36
+STAFF139,Simran Gupta,Floor Supervisor,88.11
+STAFF140,Ira Mehta,Hostess,73.56
+STAFF141,Reyansh Verma,Pastry Chef,47.92
+STAFF142,Kunal Nair,Delivery Staff,46.43
+STAFF143,Krishna Ghosh,Cashier,84.04
+STAFF144,Simran Kapoor,Sous Chef,81.11
+STAFF145,Kiara Kapoor,Assistant Manager,70.03
+STAFF146,Meera Singh,Senior Waiter,43.3
+STAFF147,Vihaan Gupta,Pastry Chef,69.13
+STAFF148,Vihaan Pillai,Cleaner,80.12
+STAFF149,Riya Yadav,Floor Supervisor,92.38
+STAFF150,Riya Reddy,Cleaner,94.75
+STAFF151,Vihaan Pillai,Head Chef,48.99
+STAFF152,Kabir Patel,Delivery Staff,88.27
+STAFF153,Nikhil Mehta,Senior Waiter,47.63
+STAFF154,Vivaan Pillai,Bartender,48.89
+STAFF155,Kabir Reddy,Delivery Staff,58.67
+STAFF156,Rohan Patel,Manager,41.41
+STAFF157,Meera Desai,Hostess,56.86
+STAFF158,Meera Chopra,Pastry Chef,43.65
+STAFF159,Ira Mehta,Head Chef,85.91
+STAFF160,Kabir Iyer,Cleaner,59.06
+STAFF161,Krishna Patel,Cashier,57.39
+STAFF162,Aman Patel,Assistant Manager,94.7
+STAFF163,Arjun Patel,Pastry Chef,76.33
+STAFF164,Pooja Iyer,Delivery Staff,45.26
+STAFF165,Navya Joshi,Floor Supervisor,82.03
+STAFF166,Simran Khan,Cleaner,42.89
+STAFF167,Meera Joshi,Cleaner,69.55
+STAFF168,Vivaan Pillai,Pastry Chef,70.07
+STAFF169,Pooja Joshi,Cashier,42.6
+STAFF170,Neha Gupta,Waiter,88.93
+STAFF171,Neha Desai,Pastry Chef,41.19
+STAFF172,Ishaan Chopra,Cleaner,81.34
+STAFF173,Simran Desai,Manager,89.34
+STAFF174,Rohan Iyer,Waiter,58.15
+STAFF175,Saanvi Gupta,Waiter,43.03
+STAFF176,Aarav Reddy,Bartender,49.95
+STAFF177,Kunal Kulkarni,Line Cook,65.6
+STAFF178,Ishaan Iyer,Senior Waiter,57.56
+STAFF179,Aman Ghosh,Waiter,68.88
+STAFF180,Kunal Mehta,Waiter,73.91
+STAFF181,Nikhil Patel,Manager,93.12
+STAFF182,Meera Gupta,Senior Waiter,88.98
+STAFF183,Aditya Kulkarni,Assistant Manager,82.94
+STAFF184,Vihaan Malhotra,Senior Waiter,42.11
+STAFF185,Vivaan Nair,Assistant Manager,72.44
+STAFF186,Simran Reddy,Delivery Staff,64.7
+STAFF187,Ira Mehta,Cleaner,76.63
+STAFF188,Neha Desai,Waiter,83.67
+STAFF189,Kabir Khan,Delivery Staff,78.48
+STAFF190,Rohan Ghosh,Sous Chef,54.23
+STAFF191,Krishna Kulkarni,Head Chef,73.44
+STAFF192,Vihaan Singh,Pastry Chef,59.32
+STAFF193,Rohan Reddy,Cleaner,48.4
+STAFF194,Riya Yadav,Pastry Chef,72.69
+STAFF195,Kabir Singh,Senior Waiter,96.53
+STAFF196,Arjun Singh,Bartender,84.33
+STAFF197,Anaya Patel,Head Chef,60.37
+STAFF198,Kabir Joshi,Cleaner,76.32
+STAFF199,Saanvi Kapoor,Assistant Manager,88.21
+STAFF200,Vihaan Mehta,Manager,44.99
+STAFF201,Vivaan Ghosh,Waiter,64.72
+STAFF202,Sneha Kapoor,Manager,92.29
+STAFF203,Vihaan Iyer,Head Chef,72.59
+STAFF204,Saanvi Kapoor,Sous Chef,74.95
+STAFF205,Nikhil Kulkarni,Cashier,69.24
+STAFF206,Rahul Bose,Manager,96.32
+STAFF207,Navya Malhotra,Head Chef,51.63
+STAFF208,Rakesh Singh,Assistant Manager,70.53
+STAFF209,Ishaan Malhotra,Hostess,45.01
+STAFF210,Aman Verma,Bartender,42.11
+STAFF211,Meera Verma,Pastry Chef,44.95
+STAFF212,Reyansh Yadav,Cleaner,73.66
+STAFF213,Vivaan Verma,Line Cook,74.96
+STAFF214,Aditya Sharma,Delivery Staff,93.05
+STAFF215,Kabir Joshi,Line Cook,56.87
+STAFF216,Priya Nair,Sous Chef,73.27
+STAFF217,Saanvi Kulkarni,Bartender,96.67
+STAFF218,Priya Ghosh,Bartender,65.19
+STAFF219,Rahul Reddy,Line Cook,98.07
+STAFF220,Vivaan Yadav,Pastry Chef,61.33
+STAFF221,Riya Mehta,Cleaner,71.46
+STAFF222,Rohan Patel,Manager,94.27
+STAFF223,Tara Yadav,Senior Waiter,43.68
+STAFF224,Diya Reddy,Cashier,41.0
+STAFF225,Tara Reddy,Head Chef,80.08
+STAFF226,Reyansh Chopra,Senior Waiter,49.0
+STAFF227,Priya Joshi,Manager,90.79
+STAFF228,Vihaan Pillai,Manager,47.85
+STAFF229,Aditya Verma,Pastry Chef,57.64
+STAFF230,Rahul Nair,Line Cook,70.06
+STAFF231,Nikhil Mehta,Senior Waiter,84.91
+STAFF232,Kunal Verma,Senior Waiter,73.93
+STAFF233,Aarav Pillai,Cleaner,71.4
+STAFF234,Aarav Nair,Assistant Manager,53.4
+STAFF235,Priya Khan,Waiter,52.41
+STAFF236,Ishaan Bose,Senior Waiter,42.99
+STAFF237,Aarav Reddy,Sous Chef,72.05
+STAFF238,Arjun Bose,Cashier,56.57
+STAFF239,Kunal Sharma,Hostess,94.51
+STAFF240,Kabir Kulkarni,Delivery Staff,93.88
+STAFF241,Krishna Kapoor,Line Cook,97.59
+STAFF242,Diya Nair,Pastry Chef,48.54
+STAFF243,Saanvi Gupta,Assistant Manager,70.57
+STAFF244,Meera Ghosh,Manager,92.45
+STAFF245,Kiara Reddy,Floor Supervisor,57.17
+STAFF246,Kunal Pillai,Manager,87.97
+STAFF247,Reyansh Verma,Manager,66.19
+STAFF248,Reyansh Gupta,Manager,59.33
+STAFF249,Kiara Desai,Waiter,45.96
+STAFF250,Saanvi Pillai,Cleaner,43.95
+STAFF251,Nikhil Desai,Line Cook,91.62
+STAFF252,Diya Iyer,Waiter,53.39
+STAFF253,Rahul Kulkarni,Pastry Chef,56.6
+STAFF254,Saanvi Joshi,Bartender,61.59
+STAFF255,Vivaan Singh,Cleaner,47.33
+STAFF256,Aisha Nair,Floor Supervisor,83.76
+STAFF257,Kabir Yadav,Assistant Manager,48.34
+STAFF258,Rahul Kapoor,Bartender,57.31
+STAFF259,Kiara Chopra,Bartender,63.41
+STAFF260,Aditya Iyer,Cleaner,44.43
+STAFF261,Meera Kapoor,Pastry Chef,65.42
+STAFF262,Riya Verma,Line Cook,50.35
+STAFF263,Kabir Malhotra,Cleaner,59.85
+STAFF264,Ishaan Patel,Senior Waiter,47.45
+STAFF265,Riya Malhotra,Waiter,84.98
+STAFF266,Arjun Nair,Assistant Manager,84.51
+STAFF267,Ishaan Bose,Floor Supervisor,91.55
+STAFF268,Rahul Iyer,Delivery Staff,44.97
+STAFF269,Nikhil Patel,Pastry Chef,96.94
+STAFF270,Anaya Khan,Assistant Manager,99.4
+STAFF271,Tara Singh,Cashier,66.33
+STAFF272,Rohan Malhotra,Floor Supervisor,73.04
+STAFF273,Diya Joshi,Floor Supervisor,65.63
+STAFF274,Kabir Joshi,Floor Supervisor,60.15
+STAFF275,Priya Nair,Cleaner,61.88
+STAFF276,Tara Khan,Manager,42.23
+STAFF277,Ira Patel,Senior Waiter,56.37
+STAFF278,Neha Iyer,Pastry Chef,61.11
+STAFF279,Aman Chopra,Bartender,57.32
+STAFF280,Pooja Kapoor,Delivery Staff,46.28
+STAFF281,Rakesh Reddy,Bartender,70.31
+STAFF282,Aditya Chopra,Cleaner,53.84
+STAFF283,Kunal Khan,Head Chef,61.18
+STAFF284,Aarav Kulkarni,Pastry Chef,92.18
+STAFF285,Aditya Patel,Delivery Staff,51.0
+STAFF286,Rahul Joshi,Manager,93.08
+STAFF287,Reyansh Kulkarni,Assistant Manager,57.66
+STAFF288,Rakesh Kapoor,Floor Supervisor,84.65
+STAFF289,Simran Iyer,Pastry Chef,55.44
+STAFF290,Ishaan Pillai,Head Chef,63.43
+STAFF291,Aditya Nair,Manager,66.54
+STAFF292,Vivaan Kulkarni,Sous Chef,82.24
+STAFF293,Neha Patel,Manager,72.91
+STAFF294,Sneha Pillai,Manager,68.55
+STAFF295,Aditya Bose,Waiter,72.75
+STAFF296,Kunal Ghosh,Cashier,53.52
+STAFF297,Meera Kapoor,Head Chef,95.94
+STAFF298,Arjun Malhotra,Cleaner,59.18
+STAFF299,Aman Malhotra,Pastry Chef,62.5
+STAFF300,Riya Iyer,Pastry Chef,69.86
+STAFF301,Neha Reddy,Sous Chef,97.18
+STAFF302,Riya Desai,Head Chef,90.13
+STAFF303,Anaya Sharma,Bartender,88.05
+STAFF304,Aditya Verma,Bartender,86.98
+STAFF305,Tara Singh,Floor Supervisor,63.23
+STAFF306,Anaya Joshi,Line Cook,71.53
+STAFF307,Vihaan Iyer,Manager,83.44
+STAFF308,Kiara Kulkarni,Assistant Manager,63.04
+STAFF309,Kiara Nair,Pastry Chef,41.66
+STAFF310,Navya Iyer,Delivery Staff,69.91
+STAFF311,Ira Singh,Delivery Staff,88.9
+STAFF312,Arjun Kulkarni,Hostess,46.51
+STAFF313,Rahul Singh,Line Cook,93.26
+STAFF314,Vivaan Reddy,Hostess,94.37
+STAFF315,Neha Mehta,Line Cook,79.01
+STAFF316,Rohan Kapoor,Manager,83.51
+STAFF317,Pooja Nair,Bartender,73.24
+STAFF318,Neha Yadav,Delivery Staff,46.17
+STAFF319,Rakesh Sharma,Head Chef,59.45
+STAFF320,Neha Nair,Waiter,73.49
+STAFF321,Riya Khan,Bartender,59.78
+STAFF322,Ira Khan,Line Cook,46.5
+STAFF323,Priya Chopra,Sous Chef,79.17
+STAFF324,Pooja Kulkarni,Senior Waiter,76.26
+STAFF325,Navya Kulkarni,Pastry Chef,61.56
+STAFF326,Vihaan Malhotra,Assistant Manager,89.1
+STAFF327,Neha Malhotra,Assistant Manager,66.25
+STAFF328,Pooja Sharma,Cashier,86.3
+STAFF329,Ishaan Malhotra,Senior Waiter,93.83
+STAFF330,Kabir Verma,Pastry Chef,54.73
+STAFF331,Ishaan Patel,Delivery Staff,42.45
+STAFF332,Ishaan Patel,Manager,94.15
+STAFF333,Meera Kulkarni,Cashier,91.54
+STAFF334,Arjun Pillai,Cleaner,40.91
+STAFF335,Rakesh Ghosh,Waiter,71.73
+STAFF336,Meera Gupta,Manager,99.62
+STAFF337,Simran Yadav,Hostess,68.04
+STAFF338,Aarav Kapoor,Assistant Manager,58.12
+STAFF339,Rahul Gupta,Cashier,87.21
+STAFF340,Simran Malhotra,Pastry Chef,45.41
+STAFF341,Aditya Desai,Head Chef,99.38
+STAFF342,Navya Desai,Pastry Chef,95.18
+STAFF343,Priya Sharma,Senior Waiter,73.75
+STAFF344,Rahul Reddy,Cleaner,64.69
+STAFF345,Simran Singh,Sous Chef,88.65
+STAFF346,Anaya Joshi,Line Cook,65.85
+STAFF347,Riya Nair,Delivery Staff,55.33
+STAFF348,Pooja Iyer,Sous Chef,97.35
+STAFF349,Rohan Malhotra,Pastry Chef,57.79
+STAFF350,Kabir Chopra,Waiter,54.31
+STAFF351,Rahul Sharma,Bartender,73.99
+STAFF352,Ishaan Khan,Delivery Staff,56.14
+STAFF353,Arjun Nair,Cleaner,82.17
+STAFF354,Riya Joshi,Senior Waiter,55.53
+STAFF355,Aisha Kapoor,Waiter,55.95
+STAFF356,Ira Nair,Senior Waiter,48.23
+STAFF357,Pooja Verma,Pastry Chef,69.9
+STAFF358,Vivaan Ghosh,Bartender,81.14
+STAFF359,Nikhil Ghosh,Pastry Chef,46.58
+STAFF360,Pooja Reddy,Delivery Staff,80.69
+STAFF361,Pooja Desai,Manager,62.46
+STAFF362,Aarav Pillai,Manager,83.4
+STAFF363,Reyansh Singh,Cleaner,87.13
+STAFF364,Krishna Malhotra,Line Cook,98.88
+STAFF365,Reyansh Malhotra,Head Chef,61.17
+STAFF366,Aarav Khan,Head Chef,70.38
+STAFF367,Aditya Pillai,Senior Waiter,98.52
+STAFF368,Meera Khan,Cashier,88.37
+STAFF369,Navya Reddy,Senior Waiter,68.46
+STAFF370,Pooja Singh,Senior Waiter,74.88
+STAFF371,Kunal Mehta,Delivery Staff,45.47
+STAFF372,Vivaan Singh,Waiter,88.04
+STAFF373,Kabir Ghosh,Assistant Manager,44.0
+STAFF374,Ishaan Pillai,Manager,96.19
+STAFF375,Pooja Mehta,Hostess,69.11
+STAFF376,Kabir Chopra,Manager,74.51
+STAFF377,Priya Singh,Senior Waiter,95.59
+STAFF378,Simran Kulkarni,Hostess,73.99
+STAFF379,Kabir Gupta,Waiter,47.51
+STAFF380,Arjun Reddy,Hostess,59.25
+STAFF381,Aman Chopra,Cashier,55.66
+STAFF382,Nikhil Khan,Cashier,66.78
+STAFF383,Pooja Gupta,Waiter,88.92
+STAFF384,Ira Khan,Pastry Chef,57.02
+STAFF385,Neha Ghosh,Sous Chef,98.22
+STAFF386,Sneha Gupta,Manager,54.94
+STAFF387,Ishaan Sharma,Manager,97.42
+STAFF388,Rakesh Pillai,Bartender,70.96
+STAFF389,Navya Reddy,Cashier,99.05
+STAFF390,Krishna Malhotra,Head Chef,62.1
+STAFF391,Diya Nair,Line Cook,71.35
+STAFF392,Kiara Joshi,Pastry Chef,87.1
+STAFF393,Vihaan Pillai,Assistant Manager,98.26
+STAFF394,Vihaan Kapoor,Waiter,48.26
+STAFF395,Kunal Khan,Manager,75.62
+STAFF396,Rakesh Gupta,Sous Chef,44.09
+STAFF397,Priya Nair,Cashier,55.5
+STAFF398,Tara Mehta,Sous Chef,80.04
+STAFF399,Krishna Yadav,Floor Supervisor,79.78
+STAFF400,Riya Desai,Head Chef,56.52
+STAFF401,Pooja Kapoor,Sous Chef,68.28
+STAFF402,Saanvi Verma,Sous Chef,54.37
+STAFF403,Rakesh Iyer,Waiter,52.23
+STAFF404,Ira Yadav,Hostess,87.22
+STAFF405,Kabir Kapoor,Assistant Manager,76.55
+STAFF406,Arjun Iyer,Senior Waiter,56.92
+STAFF407,Krishna Pillai,Pastry Chef,71.35
+STAFF408,Anaya Patel,Pastry Chef,59.86
+STAFF409,Kabir Reddy,Floor Supervisor,45.17
+STAFF410,Meera Sharma,Cashier,81.97
+STAFF411,Rahul Bose,Line Cook,90.52
+STAFF412,Aisha Kulkarni,Manager,56.3
+STAFF413,Ira Yadav,Cashier,76.52
+STAFF414,Nikhil Mehta,Line Cook,94.14
+STAFF415,Anaya Sharma,Sous Chef,42.61
+STAFF416,Ishaan Gupta,Pastry Chef,60.6
+STAFF417,Ira Kulkarni,Cashier,50.89
+STAFF418,Kunal Nair,Sous Chef,80.66
+STAFF419,Krishna Khan,Pastry Chef,43.25
+STAFF420,Kunal Gupta,Waiter,61.46
+STAFF421,Anaya Verma,Cleaner,74.67
+STAFF422,Kunal Reddy,Delivery Staff,56.89
+STAFF423,Vivaan Pillai,Delivery Staff,68.36
+STAFF424,Saanvi Singh,Sous Chef,63.73
+STAFF425,Kunal Desai,Manager,91.58
+STAFF426,Anaya Kulkarni,Delivery Staff,43.86
+STAFF427,Rakesh Reddy,Cashier,77.75
+STAFF428,Anaya Singh,Line Cook,52.09
+STAFF429,Navya Reddy,Assistant Manager,85.16
+STAFF430,Rohan Yadav,Hostess,97.43
+STAFF431,Saanvi Chopra,Cashier,70.87
+STAFF432,Rakesh Joshi,Sous Chef,75.68
+STAFF433,Rahul Singh,Senior Waiter,47.96
+STAFF434,Navya Malhotra,Floor Supervisor,63.85
+STAFF435,Aman Kulkarni,Sous Chef,82.81
+STAFF436,Pooja Singh,Delivery Staff,55.15
+STAFF437,Tara Mehta,Floor Supervisor,90.53
+STAFF438,Tara Reddy,Senior Waiter,72.74
+STAFF439,Reyansh Sharma,Head Chef,95.6
+STAFF440,Diya Gupta,Cashier,46.8
+STAFF441,Priya Verma,Waiter,55.5
+STAFF442,Meera Nair,Cleaner,85.83
+STAFF443,Vihaan Khan,Cleaner,66.39
+STAFF444,Saanvi Yadav,Floor Supervisor,90.9
+STAFF445,Simran Malhotra,Floor Supervisor,75.73
+STAFF446,Diya Ghosh,Assistant Manager,49.91
+STAFF447,Nikhil Joshi,Bartender,94.33
+STAFF448,Rakesh Gupta,Manager,84.88
+STAFF449,Aarav Reddy,Senior Waiter,59.34
+STAFF450,Aman Singh,Pastry Chef,60.06
+STAFF451,Meera Sharma,Pastry Chef,73.99
+STAFF452,Riya Kulkarni,Cashier,82.49
+STAFF453,Nikhil Bose,Senior Waiter,70.04
+STAFF454,Arjun Desai,Pastry Chef,75.07
+STAFF455,Aarav Reddy,Manager,67.8
+STAFF456,Arjun Gupta,Cashier,89.2
+STAFF457,Rakesh Bose,Pastry Chef,96.17
+STAFF458,Aman Chopra,Senior Waiter,71.95
+STAFF459,Reyansh Kapoor,Hostess,56.12
+STAFF460,Aman Sharma,Cleaner,80.84
+STAFF461,Krishna Nair,Waiter,83.1
+STAFF462,Simran Khan,Floor Supervisor,91.28
+STAFF463,Navya Singh,Sous Chef,52.6
+STAFF464,Simran Gupta,Hostess,52.7
+STAFF465,Rohan Kulkarni,Hostess,46.4
+STAFF466,Ishaan Singh,Line Cook,73.29
+STAFF467,Saanvi Pillai,Cashier,47.36
+STAFF468,Krishna Reddy,Delivery Staff,87.62
+STAFF469,Nikhil Joshi,Sous Chef,53.4
+STAFF470,Vihaan Ghosh,Assistant Manager,92.61
+STAFF471,Aisha Reddy,Waiter,65.67
+STAFF472,Ira Ghosh,Sous Chef,71.73
+STAFF473,Riya Gupta,Line Cook,53.74
+STAFF474,Rahul Bose,Waiter,49.35
+STAFF475,Ira Gupta,Cashier,75.95
+STAFF476,Meera Singh,Cashier,61.48
+STAFF477,Nikhil Joshi,Hostess,76.67
+STAFF478,Simran Ghosh,Hostess,79.51
+STAFF479,Meera Kapoor,Cleaner,89.92
+STAFF480,Nikhil Malhotra,Senior Waiter,97.15
+STAFF481,Aisha Chopra,Manager,43.05
+STAFF482,Rahul Desai,Manager,55.4
+STAFF483,Ira Bose,Bartender,51.84
+STAFF484,Ira Ghosh,Cashier,99.92
+STAFF485,Kunal Desai,Bartender,42.16
+STAFF486,Sneha Desai,Hostess,76.8
+STAFF487,Anaya Chopra,Manager,99.95
+STAFF488,Arjun Kulkarni,Senior Waiter,58.05
+STAFF489,Simran Singh,Hostess,82.0
+STAFF490,Anaya Patel,Hostess,64.64
+STAFF491,Simran Pillai,Head Chef,40.6
+STAFF492,Ira Pillai,Floor Supervisor,44.18
+STAFF493,Kiara Patel,Line Cook,88.24
+STAFF494,Ira Ghosh,Senior Waiter,68.78
+STAFF495,Vivaan Desai,Line Cook,49.87
+STAFF496,Aarav Ghosh,Assistant Manager,81.85
+STAFF497,Rakesh Joshi,Head Chef,45.69
+STAFF498,Kiara Nair,Waiter,80.04
+STAFF499,Nikhil Reddy,Sous Chef,97.3
+STAFF500,Priya Desai,Cleaner,52.13
+STAFF501,Sneha Malhotra,Assistant Manager,56.99
+STAFF502,Vivaan Chopra,Assistant Manager,77.11
+STAFF503,Vivaan Ghosh,Waiter,89.08
+STAFF504,Priya Sharma,Cleaner,99.28
+STAFF505,Rahul Patel,Head Chef,97.26
+STAFF506,Ira Yadav,Assistant Manager,67.65
+STAFF507,Rakesh Sharma,Floor Supervisor,70.39
+STAFF508,Vivaan Iyer,Delivery Staff,68.81
+STAFF509,Ira Joshi,Cleaner,49.92
+STAFF510,Reyansh Kapoor,Bartender,76.2
+STAFF511,Nikhil Nair,Manager,59.43
+STAFF512,Riya Malhotra,Bartender,84.13
+STAFF513,Aman Kulkarni,Delivery Staff,80.33
+STAFF514,Aisha Khan,Senior Waiter,48.84
+STAFF515,Aman Khan,Bartender,84.01
+STAFF516,Priya Pillai,Floor Supervisor,49.87
+STAFF517,Arjun Kulkarni,Assistant Manager,66.09
+STAFF518,Meera Khan,Waiter,96.56
+STAFF519,Pooja Iyer,Assistant Manager,59.11
+STAFF520,Rakesh Yadav,Senior Waiter,43.34
+STAFF521,Rakesh Ghosh,Assistant Manager,53.58
+STAFF522,Vihaan Nair,Hostess,78.08
+STAFF523,Kabir Desai,Manager,68.89
+STAFF524,Riya Kapoor,Floor Supervisor,41.01
+STAFF525,Aisha Iyer,Line Cook,68.54
+STAFF526,Aman Reddy,Bartender,96.04
+STAFF527,Aditya Khan,Sous Chef,42.96
+STAFF528,Riya Nair,Senior Waiter,70.56
+STAFF529,Ishaan Kulkarni,Pastry Chef,57.13
+STAFF530,Pooja Mehta,Head Chef,87.39
+STAFF531,Aisha Singh,Delivery Staff,71.01
+STAFF532,Aarav Yadav,Pastry Chef,58.34
+STAFF533,Riya Yadav,Floor Supervisor,77.33
+STAFF534,Nikhil Sharma,Manager,40.99
+STAFF535,Rohan Iyer,Manager,94.74
+STAFF536,Rohan Ghosh,Pastry Chef,95.55
+STAFF537,Tara Gupta,Delivery Staff,56.85
+STAFF538,Anaya Bose,Bartender,67.39
+STAFF539,Vivaan Yadav,Delivery Staff,95.33
+STAFF540,Rohan Joshi,Head Chef,46.13
+STAFF541,Rahul Kapoor,Hostess,48.38
+STAFF542,Meera Sharma,Sous Chef,95.41
+STAFF543,Aisha Patel,Bartender,55.16
+STAFF544,Rahul Yadav,Assistant Manager,91.39
+STAFF545,Riya Mehta,Hostess,76.95
+STAFF546,Kabir Iyer,Assistant Manager,71.67
+STAFF547,Tara Kulkarni,Waiter,59.89
+STAFF548,Anaya Verma,Head Chef,64.13
+STAFF549,Kiara Ghosh,Line Cook,43.67
+STAFF550,Saanvi Yadav,Head Chef,74.01
+STAFF551,Navya Gupta,Senior Waiter,89.39
+STAFF552,Neha Iyer,Line Cook,54.08
+STAFF553,Diya Singh,Floor Supervisor,89.95
+STAFF554,Krishna Reddy,Pastry Chef,50.73
+STAFF555,Tara Chopra,Waiter,66.45
+STAFF556,Kiara Verma,Line Cook,66.44
+STAFF557,Rahul Patel,Cashier,97.9
+STAFF558,Simran Malhotra,Sous Chef,98.77
+STAFF559,Kabir Chopra,Sous Chef,48.52
+STAFF560,Aman Reddy,Manager,57.07
+STAFF561,Kabir Pillai,Senior Waiter,55.94
+STAFF562,Kiara Joshi,Cashier,51.27
+STAFF563,Navya Ghosh,Manager,70.03
+STAFF564,Arjun Mehta,Delivery Staff,77.82
+STAFF565,Kiara Iyer,Waiter,70.82
+STAFF566,Rakesh Ghosh,Waiter,96.87
+STAFF567,Kiara Pillai,Manager,59.91
+STAFF568,Nikhil Singh,Waiter,47.74
+STAFF569,Rakesh Verma,Sous Chef,41.09
+STAFF570,Aman Sharma,Cashier,65.48
+STAFF571,Riya Singh,Sous Chef,85.78
+STAFF572,Meera Singh,Line Cook,81.36
+STAFF573,Aisha Gupta,Head Chef,67.3
+STAFF574,Aarav Gupta,Pastry Chef,94.44
+STAFF575,Kiara Sharma,Assistant Manager,71.5
+STAFF576,Arjun Joshi,Sous Chef,74.58
+STAFF577,Pooja Ghosh,Senior Waiter,72.14
+STAFF578,Saanvi Malhotra,Pastry Chef,81.54
+STAFF579,Sneha Iyer,Delivery Staff,95.23
+STAFF580,Priya Mehta,Assistant Manager,91.2
+STAFF581,Sneha Joshi,Cleaner,66.83
+STAFF582,Kunal Chopra,Delivery Staff,75.87
+STAFF583,Kabir Iyer,Cleaner,97.01
+STAFF584,Diya Chopra,Waiter,63.96
+STAFF585,Kunal Kapoor,Cashier,86.27
+STAFF586,Neha Chopra,Waiter,67.41
+STAFF587,Kiara Gupta,Cashier,81.21
+STAFF588,Aditya Verma,Delivery Staff,73.95
+STAFF589,Navya Yadav,Sous Chef,96.06
+STAFF590,Vivaan Sharma,Line Cook,49.32
+STAFF591,Neha Patel,Waiter,81.27
+STAFF592,Diya Mehta,Floor Supervisor,40.44
+STAFF593,Vivaan Malhotra,Assistant Manager,95.13
+STAFF594,Navya Reddy,Floor Supervisor,43.09
+STAFF595,Aditya Bose,Cashier,91.05
+STAFF596,Kunal Desai,Cleaner,71.16
+STAFF597,Anaya Iyer,Delivery Staff,52.09
+STAFF598,Ishaan Kapoor,Senior Waiter,96.63
+STAFF599,Krishna Kulkarni,Senior Waiter,81.56
+STAFF600,Simran Nair,Line Cook,60.78
+STAFF601,Tara Patel,Assistant Manager,98.36
+STAFF602,Rahul Kulkarni,Floor Supervisor,79.09
+STAFF603,Kunal Iyer,Hostess,48.44
+STAFF604,Kabir Sharma,Pastry Chef,85.38
+STAFF605,Ishaan Mehta,Line Cook,87.34
+STAFF606,Aisha Pillai,Sous Chef,91.32
+STAFF607,Neha Patel,Waiter,80.03
+STAFF608,Ishaan Pillai,Head Chef,82.99
+STAFF609,Neha Malhotra,Manager,50.63
+STAFF610,Priya Mehta,Manager,40.73
+STAFF611,Aisha Iyer,Assistant Manager,74.99
+STAFF612,Krishna Iyer,Floor Supervisor,81.35
+STAFF613,Rahul Malhotra,Cleaner,53.64
+STAFF614,Kiara Reddy,Cleaner,42.91
+STAFF615,Priya Sharma,Floor Supervisor,70.71
+STAFF616,Rahul Nair,Waiter,97.89
+STAFF617,Meera Malhotra,Senior Waiter,58.79
+STAFF618,Reyansh Kulkarni,Waiter,98.66
+STAFF619,Meera Malhotra,Sous Chef,63.74
+STAFF620,Ishaan Reddy,Assistant Manager,64.04
+STAFF621,Priya Khan,Head Chef,73.21
+STAFF622,Nikhil Verma,Assistant Manager,73.54
+STAFF623,Meera Singh,Hostess,48.66
+STAFF624,Ira Verma,Assistant Manager,97.19
+STAFF625,Rohan Kulkarni,Head Chef,94.25
+STAFF626,Diya Sharma,Cashier,85.12
+STAFF627,Kiara Nair,Hostess,57.48
+STAFF628,Simran Kapoor,Senior Waiter,41.75
+STAFF629,Nikhil Malhotra,Manager,65.27
+STAFF630,Sneha Bose,Delivery Staff,89.07
+STAFF631,Rakesh Reddy,Waiter,83.86
+STAFF632,Simran Kulkarni,Pastry Chef,42.45
+STAFF633,Kabir Malhotra,Senior Waiter,42.36
+STAFF634,Kabir Reddy,Assistant Manager,53.98
+STAFF635,Navya Patel,Waiter,73.25
+STAFF636,Ira Mehta,Pastry Chef,67.59
+STAFF637,Sneha Desai,Sous Chef,73.96
+STAFF638,Aman Desai,Hostess,68.93
+STAFF639,Aarav Khan,Pastry Chef,82.16
+STAFF640,Sneha Kulkarni,Line Cook,72.46
+STAFF641,Kabir Kapoor,Manager,90.39
+STAFF642,Rahul Iyer,Cleaner,73.11
+STAFF643,Neha Malhotra,Delivery Staff,90.58
+STAFF644,Aarav Iyer,Delivery Staff,40.3
+STAFF645,Aarav Bose,Bartender,70.32
+STAFF646,Aman Joshi,Bartender,98.04
+STAFF647,Tara Patel,Senior Waiter,56.95
+STAFF648,Arjun Reddy,Bartender,96.85
+STAFF649,Rahul Yadav,Pastry Chef,80.55
+STAFF650,Aditya Mehta,Line Cook,70.26
+STAFF651,Ishaan Chopra,Head Chef,44.09
+STAFF652,Ishaan Sharma,Senior Waiter,72.32
+STAFF653,Anaya Mehta,Delivery Staff,65.32
+STAFF654,Vihaan Kapoor,Waiter,81.43
+STAFF655,Saanvi Khan,Pastry Chef,55.17
+STAFF656,Tara Ghosh,Senior Waiter,83.84
+STAFF657,Kiara Iyer,Cleaner,64.95
+STAFF658,Rohan Desai,Manager,51.78
+STAFF659,Reyansh Gupta,Hostess,93.61
+STAFF660,Meera Patel,Cashier,48.21
+STAFF661,Nikhil Gupta,Waiter,63.28
+STAFF662,Navya Joshi,Assistant Manager,86.78
+STAFF663,Rahul Singh,Cleaner,97.41
+STAFF664,Saanvi Nair,Waiter,58.35
+STAFF665,Tara Singh,Manager,76.79
+STAFF666,Krishna Gupta,Waiter,94.06
+STAFF667,Arjun Malhotra,Senior Waiter,45.13
+STAFF668,Sneha Singh,Pastry Chef,69.1
+STAFF669,Kiara Gupta,Delivery Staff,81.24
+STAFF670,Arjun Bose,Cashier,85.02
+STAFF671,Aarav Chopra,Senior Waiter,44.13
+STAFF672,Rakesh Verma,Sous Chef,45.01
+STAFF673,Kabir Verma,Delivery Staff,40.98
+STAFF674,Tara Iyer,Head Chef,44.81
+STAFF675,Navya Gupta,Senior Waiter,71.34
+STAFF676,Rakesh Chopra,Line Cook,49.19
+STAFF677,Riya Kapoor,Pastry Chef,91.34
+STAFF678,Reyansh Joshi,Pastry Chef,40.19
+STAFF679,Aisha Ghosh,Head Chef,66.63
+STAFF680,Aman Singh,Sous Chef,94.44
+STAFF681,Diya Iyer,Senior Waiter,69.49
+STAFF682,Aditya Kapoor,Floor Supervisor,91.06
+STAFF683,Neha Mehta,Floor Supervisor,68.52
+STAFF684,Krishna Khan,Assistant Manager,51.61
+STAFF685,Nikhil Kulkarni,Cleaner,95.28
+STAFF686,Aarav Malhotra,Manager,67.7
+STAFF687,Navya Verma,Manager,71.64
+STAFF688,Krishna Pillai,Floor Supervisor,40.24
+STAFF689,Meera Verma,Senior Waiter,46.23
+STAFF690,Reyansh Malhotra,Delivery Staff,53.08
+STAFF691,Neha Malhotra,Line Cook,44.21
+STAFF692,Saanvi Iyer,Cashier,87.0
+STAFF693,Nikhil Chopra,Manager,97.76
+STAFF694,Riya Pillai,Assistant Manager,80.62
+STAFF695,Kiara Khan,Manager,71.79
+STAFF696,Neha Iyer,Manager,47.83
+STAFF697,Pooja Ghosh,Senior Waiter,70.85
+STAFF698,Neha Iyer,Line Cook,80.53
+STAFF699,Aarav Malhotra,Manager,41.23
+STAFF700,Krishna Joshi,Delivery Staff,68.9
+STAFF701,Meera Bose,Head Chef,95.95
+STAFF702,Vihaan Verma,Delivery Staff,58.83
+STAFF703,Ira Sharma,Assistant Manager,52.73
+STAFF704,Nikhil Singh,Sous Chef,52.15
+STAFF705,Kiara Joshi,Cleaner,49.32
+STAFF706,Vivaan Verma,Hostess,49.3
+STAFF707,Kunal Desai,Waiter,99.03
+STAFF708,Ira Patel,Senior Waiter,52.99
+STAFF709,Simran Mehta,Line Cook,79.74
+STAFF710,Meera Khan,Hostess,87.07
+STAFF711,Diya Mehta,Floor Supervisor,44.49
+STAFF712,Neha Patel,Senior Waiter,67.31
+STAFF713,Saanvi Verma,Bartender,98.51
+STAFF714,Meera Yadav,Pastry Chef,50.39
+STAFF715,Sneha Malhotra,Senior Waiter,94.82
+STAFF716,Kunal Patel,Line Cook,64.88
+STAFF717,Ishaan Malhotra,Sous Chef,64.48
+STAFF718,Simran Yadav,Head Chef,67.23
+STAFF719,Saanvi Malhotra,Pastry Chef,80.76
+STAFF720,Tara Sharma,Senior Waiter,60.65
+STAFF721,Saanvi Chopra,Delivery Staff,45.39
+STAFF722,Sneha Nair,Head Chef,92.94
+STAFF723,Aisha Singh,Senior Waiter,77.75
+STAFF724,Nikhil Joshi,Senior Waiter,40.42
+STAFF725,Krishna Ghosh,Waiter,84.23
+STAFF726,Neha Singh,Waiter,60.38
+STAFF727,Nikhil Reddy,Floor Supervisor,89.51
+STAFF728,Vihaan Singh,Hostess,51.37
+STAFF729,Vivaan Khan,Pastry Chef,81.58
+STAFF730,Ishaan Kapoor,Head Chef,95.13
+STAFF731,Priya Chopra,Manager,87.7
+STAFF732,Diya Khan,Sous Chef,50.55
+STAFF733,Tara Mehta,Delivery Staff,65.51
+STAFF734,Rahul Bose,Line Cook,90.49
+STAFF735,Saanvi Malhotra,Manager,46.39
+STAFF736,Meera Ghosh,Head Chef,99.83
+STAFF737,Aditya Nair,Head Chef,73.05
+STAFF738,Reyansh Pillai,Waiter,68.56
+STAFF739,Riya Kapoor,Head Chef,83.18
+STAFF740,Vihaan Nair,Sous Chef,79.7
+STAFF741,Navya Kapoor,Waiter,93.19
+STAFF742,Kunal Joshi,Waiter,89.25
+STAFF743,Aman Desai,Line Cook,73.6
+STAFF744,Tara Chopra,Line Cook,92.6
+STAFF745,Neha Singh,Assistant Manager,75.31
+STAFF746,Aditya Desai,Senior Waiter,50.7
+STAFF747,Arjun Yadav,Cleaner,91.96
+STAFF748,Reyansh Ghosh,Pastry Chef,80.9
+STAFF749,Reyansh Khan,Senior Waiter,84.29
+STAFF750,Rahul Sharma,Sous Chef,82.58
+STAFF751,Meera Sharma,Cashier,94.24
+STAFF752,Navya Mehta,Line Cook,92.44
+STAFF753,Ira Bose,Head Chef,40.08
+STAFF754,Neha Malhotra,Floor Supervisor,68.18
+STAFF755,Simran Kapoor,Delivery Staff,76.82
+STAFF756,Ishaan Singh,Floor Supervisor,75.04
+STAFF757,Aarav Verma,Delivery Staff,54.69
+STAFF758,Sneha Singh,Delivery Staff,80.87
+STAFF759,Simran Singh,Senior Waiter,54.83
+STAFF760,Diya Joshi,Senior Waiter,75.43
+STAFF761,Anaya Kulkarni,Hostess,70.24
+STAFF762,Priya Malhotra,Cleaner,64.42
+STAFF763,Diya Kulkarni,Head Chef,82.06
+STAFF764,Ira Bose,Cashier,44.66
+STAFF765,Rohan Singh,Waiter,51.16
+STAFF766,Priya Sharma,Assistant Manager,56.55
+STAFF767,Aman Malhotra,Pastry Chef,50.15
+STAFF768,Rakesh Khan,Hostess,56.31
+STAFF769,Reyansh Desai,Head Chef,40.93
+STAFF770,Simran Joshi,Waiter,66.07
+STAFF771,Vihaan Nair,Pastry Chef,46.79
+STAFF772,Rahul Nair,Hostess,50.39
+STAFF773,Anaya Desai,Cashier,51.79
+STAFF774,Tara Reddy,Sous Chef,86.83
+STAFF775,Ishaan Yadav,Cleaner,54.07
+STAFF776,Pooja Iyer,Sous Chef,47.59
+STAFF777,Simran Chopra,Senior Waiter,50.45
+STAFF778,Sneha Pillai,Line Cook,42.09
+STAFF779,Navya Kapoor,Delivery Staff,53.72
+STAFF780,Reyansh Mehta,Delivery Staff,64.24
+STAFF781,Kunal Gupta,Waiter,52.21
+STAFF782,Diya Kulkarni,Pastry Chef,70.69
+STAFF783,Anaya Joshi,Floor Supervisor,47.53
+STAFF784,Anaya Mehta,Hostess,80.2
+STAFF785,Rahul Bose,Floor Supervisor,88.61
+STAFF786,Simran Iyer,Hostess,56.61
+STAFF787,Saanvi Reddy,Bartender,92.59
+STAFF788,Kabir Singh,Bartender,66.49
+STAFF789,Kiara Reddy,Hostess,65.13
+STAFF790,Kabir Khan,Pastry Chef,88.94
+STAFF791,Rakesh Malhotra,Delivery Staff,63.66
+STAFF792,Meera Singh,Floor Supervisor,64.42
+STAFF793,Saanvi Singh,Senior Waiter,78.15
+STAFF794,Anaya Malhotra,Floor Supervisor,63.54
+STAFF795,Rakesh Mehta,Manager,72.15
+STAFF796,Kunal Yadav,Senior Waiter,66.02
+STAFF797,Priya Reddy,Sous Chef,61.89
+STAFF798,Neha Khan,Line Cook,77.66
+STAFF799,Neha Gupta,Manager,80.57
+STAFF800,Vivaan Sharma,Cleaner,96.07
+STAFF801,Nikhil Ghosh,Cleaner,51.78
+STAFF802,Rakesh Ghosh,Cleaner,44.67
+STAFF803,Kiara Khan,Floor Supervisor,91.31
+STAFF804,Sneha Patel,Hostess,51.0
+STAFF805,Aarav Singh,Floor Supervisor,43.55
+STAFF806,Kunal Verma,Line Cook,95.01
+STAFF807,Priya Kulkarni,Hostess,90.49
+STAFF808,Arjun Yadav,Waiter,89.11
+STAFF809,Tara Yadav,Line Cook,86.09
+STAFF810,Riya Nair,Sous Chef,55.02
+STAFF811,Krishna Nair,Head Chef,47.61
+STAFF812,Kabir Iyer,Senior Waiter,42.94
+STAFF813,Riya Ghosh,Pastry Chef,93.67
+STAFF814,Kiara Ghosh,Pastry Chef,68.91
+STAFF815,Tara Bose,Senior Waiter,82.84
+STAFF816,Priya Desai,Manager,78.45
+STAFF817,Vivaan Yadav,Sous Chef,67.53
+STAFF818,Rohan Nair,Waiter,62.27
+STAFF819,Sneha Desai,Line Cook,69.71
+STAFF820,Vivaan Desai,Line Cook,72.49
+STAFF821,Vihaan Kulkarni,Head Chef,72.61
+STAFF822,Ishaan Kulkarni,Head Chef,61.88
+STAFF823,Aman Nair,Line Cook,59.94
+STAFF824,Aisha Reddy,Assistant Manager,52.32
+STAFF825,Vihaan Iyer,Delivery Staff,59.46
+STAFF826,Kunal Bose,Pastry Chef,73.64
+STAFF827,Simran Gupta,Assistant Manager,54.52
+STAFF828,Vivaan Reddy,Pastry Chef,89.8
+STAFF829,Arjun Joshi,Assistant Manager,98.85
+STAFF830,Krishna Sharma,Pastry Chef,47.1
+STAFF831,Vivaan Reddy,Senior Waiter,45.55
+STAFF832,Rahul Kulkarni,Delivery Staff,88.07
+STAFF833,Priya Mehta,Cleaner,68.87
+STAFF834,Krishna Iyer,Pastry Chef,97.14
+STAFF835,Anaya Mehta,Assistant Manager,96.08
+STAFF836,Ishaan Ghosh,Senior Waiter,86.83
+STAFF837,Kiara Yadav,Senior Waiter,90.05
+STAFF838,Diya Mehta,Line Cook,45.88
+STAFF839,Kunal Mehta,Pastry Chef,79.34
+STAFF840,Saanvi Verma,Head Chef,57.11
+STAFF841,Saanvi Mehta,Cleaner,83.47
+STAFF842,Pooja Ghosh,Cleaner,83.8
+STAFF843,Priya Khan,Sous Chef,96.12
+STAFF844,Navya Desai,Cashier,97.27
+STAFF845,Krishna Chopra,Senior Waiter,65.63
+STAFF846,Vivaan Yadav,Assistant Manager,99.14
+STAFF847,Rahul Kapoor,Head Chef,71.76
+STAFF848,Navya Desai,Hostess,70.54
+STAFF849,Rahul Desai,Waiter,95.0
+STAFF850,Simran Bose,Cleaner,59.2
+STAFF851,Neha Kulkarni,Manager,59.72
+STAFF852,Vihaan Kulkarni,Manager,72.15
+STAFF853,Aisha Gupta,Delivery Staff,93.77
+STAFF854,Nikhil Chopra,Waiter,45.67
+STAFF855,Vivaan Ghosh,Delivery Staff,73.54
+STAFF856,Krishna Reddy,Sous Chef,77.69
+STAFF857,Kunal Nair,Line Cook,70.25
+STAFF858,Rahul Pillai,Sous Chef,62.9
+STAFF859,Aman Kapoor,Senior Waiter,74.3
+STAFF860,Sneha Singh,Senior Waiter,80.47
+STAFF861,Nikhil Kulkarni,Line Cook,61.12
+STAFF862,Sneha Ghosh,Cleaner,68.76
+STAFF863,Meera Mehta,Assistant Manager,81.1
+STAFF864,Meera Kulkarni,Cashier,55.91
+STAFF865,Kiara Ghosh,Hostess,62.57
+STAFF866,Priya Singh,Pastry Chef,76.92
+STAFF867,Anaya Nair,Manager,73.7
+STAFF868,Kunal Khan,Sous Chef,74.9
+STAFF869,Rakesh Joshi,Waiter,93.11
+STAFF870,Ira Khan,Line Cook,87.58
+STAFF871,Riya Verma,Line Cook,95.84
+STAFF872,Kiara Joshi,Head Chef,75.7
+STAFF873,Vihaan Verma,Delivery Staff,77.06
+STAFF874,Diya Malhotra,Hostess,77.86
+STAFF875,Saanvi Mehta,Cleaner,92.22
+STAFF876,Sneha Bose,Waiter,94.95
+STAFF877,Aisha Singh,Pastry Chef,56.59
+STAFF878,Vihaan Desai,Senior Waiter,53.02
+STAFF879,Vihaan Iyer,Pastry Chef,64.82
+STAFF880,Vivaan Reddy,Pastry Chef,68.84
+STAFF881,Neha Mehta,Delivery Staff,41.29
+STAFF882,Aisha Malhotra,Waiter,94.82
+STAFF883,Neha Verma,Manager,93.33
+STAFF884,Rakesh Patel,Cleaner,71.3
+STAFF885,Rahul Mehta,Waiter,60.92
+STAFF886,Pooja Reddy,Waiter,99.65
+STAFF887,Meera Chopra,Sous Chef,60.94
+STAFF888,Anaya Singh,Bartender,61.14
+STAFF889,Rahul Iyer,Head Chef,41.34
+STAFF890,Ira Iyer,Sous Chef,99.1
+STAFF891,Sneha Pillai,Senior Waiter,56.35
+STAFF892,Rohan Malhotra,Delivery Staff,52.59
+STAFF893,Arjun Gupta,Bartender,51.7
+STAFF894,Kabir Iyer,Line Cook,49.91
+STAFF895,Rohan Nair,Waiter,48.58
+STAFF896,Rakesh Kapoor,Head Chef,73.83
+STAFF897,Aisha Joshi,Cleaner,98.65
+STAFF898,Saanvi Desai,Assistant Manager,96.83
+STAFF899,Reyansh Yadav,Manager,46.22
+STAFF900,Ishaan Ghosh,Sous Chef,79.15
+STAFF901,Navya Joshi,Assistant Manager,83.55
+STAFF902,Kunal Sharma,Cleaner,98.04
+STAFF903,Rahul Iyer,Pastry Chef,84.05
+STAFF904,Navya Patel,Line Cook,86.25
+STAFF905,Nikhil Bose,Delivery Staff,56.11
+STAFF906,Reyansh Kulkarni,Floor Supervisor,82.56
+STAFF907,Kunal Iyer,Bartender,54.3
+STAFF908,Reyansh Bose,Floor Supervisor,97.69
+STAFF909,Aditya Nair,Pastry Chef,64.44
+STAFF910,Pooja Desai,Floor Supervisor,54.95
+STAFF911,Reyansh Chopra,Waiter,69.33
+STAFF912,Aditya Gupta,Assistant Manager,95.9
+STAFF913,Aarav Reddy,Floor Supervisor,61.44
+STAFF914,Navya Gupta,Cleaner,58.81
+STAFF915,Aisha Verma,Manager,47.62
+STAFF916,Aditya Iyer,Assistant Manager,56.22
+STAFF917,Pooja Kulkarni,Cashier,82.24
+STAFF918,Rakesh Joshi,Assistant Manager,48.6
+STAFF919,Reyansh Khan,Head Chef,80.09
+STAFF920,Simran Kapoor,Pastry Chef,47.79
+STAFF921,Pooja Desai,Manager,95.15
+STAFF922,Vihaan Mehta,Head Chef,42.6
+STAFF923,Rakesh Malhotra,Sous Chef,76.37
+STAFF924,Rohan Mehta,Line Cook,44.67
+STAFF925,Simran Ghosh,Pastry Chef,85.36
+STAFF926,Priya Joshi,Cleaner,70.96
+STAFF927,Vivaan Patel,Cashier,75.39
+STAFF928,Rakesh Kapoor,Bartender,88.85
+STAFF929,Kunal Mehta,Cashier,47.17
+STAFF930,Kabir Kulkarni,Assistant Manager,67.81
+STAFF931,Reyansh Khan,Hostess,54.82
+STAFF932,Vivaan Khan,Cleaner,64.02
+STAFF933,Reyansh Ghosh,Cashier,69.74
+STAFF934,Aisha Malhotra,Hostess,91.38
+STAFF935,Neha Yadav,Assistant Manager,72.64
+STAFF936,Rahul Patel,Delivery Staff,91.63
+STAFF937,Saanvi Pillai,Senior Waiter,42.97
+STAFF938,Vihaan Joshi,Sous Chef,97.4
+STAFF939,Diya Malhotra,Floor Supervisor,60.43
+STAFF940,Reyansh Reddy,Bartender,96.08
+STAFF941,Rahul Desai,Assistant Manager,77.05
+STAFF942,Neha Reddy,Sous Chef,60.98
+STAFF943,Ishaan Bose,Senior Waiter,50.48
+STAFF944,Vihaan Desai,Hostess,46.91
+STAFF945,Krishna Kapoor,Hostess,51.02
+STAFF946,Saanvi Chopra,Bartender,61.83
+STAFF947,Navya Sharma,Cashier,58.71
+STAFF948,Meera Nair,Pastry Chef,80.37
+STAFF949,Simran Kapoor,Pastry Chef,57.78
+STAFF950,Vivaan Reddy,Pastry Chef,71.98
+STAFF951,Rahul Bose,Cashier,50.76
+STAFF952,Saanvi Pillai,Waiter,50.8
+STAFF953,Kiara Reddy,Pastry Chef,75.4
+STAFF954,Ira Kapoor,Head Chef,96.18
+STAFF955,Aditya Patel,Cashier,62.85
+STAFF956,Aman Mehta,Line Cook,67.81
+STAFF957,Vivaan Joshi,Line Cook,51.54
+STAFF958,Nikhil Kapoor,Pastry Chef,53.21
+STAFF959,Reyansh Kulkarni,Senior Waiter,85.13
+STAFF960,Kiara Verma,Hostess,52.58
+STAFF961,Aditya Joshi,Line Cook,81.27
+STAFF962,Ishaan Gupta,Cleaner,53.06
+STAFF963,Ira Singh,Delivery Staff,49.44
+STAFF964,Neha Nair,Hostess,77.94
+STAFF965,Ishaan Singh,Head Chef,70.68
+STAFF966,Aarav Nair,Senior Waiter,82.04
+STAFF967,Aarav Yadav,Senior Waiter,74.99
+STAFF968,Sneha Chopra,Senior Waiter,53.19
+STAFF969,Kabir Bose,Bartender,76.7
+STAFF970,Neha Sharma,Cashier,93.72
+STAFF971,Saanvi Nair,Assistant Manager,94.06
+STAFF972,Rakesh Gupta,Floor Supervisor,93.71
+STAFF973,Vihaan Sharma,Delivery Staff,75.51
+STAFF974,Meera Kulkarni,Senior Waiter,96.44
+STAFF975,Priya Ghosh,Manager,68.54
+STAFF976,Rakesh Patel,Pastry Chef,60.88
+STAFF977,Nikhil Bose,Sous Chef,59.9
+STAFF978,Simran Mehta,Manager,48.74
+STAFF979,Meera Gupta,Pastry Chef,72.54
+STAFF980,Rakesh Iyer,Floor Supervisor,88.76
+STAFF981,Pooja Ghosh,Pastry Chef,70.7
+STAFF982,Riya Mehta,Floor Supervisor,77.58
+STAFF983,Navya Yadav,Floor Supervisor,72.23
+STAFF984,Simran Verma,Bartender,77.2
+STAFF985,Vivaan Ghosh,Assistant Manager,47.46
+STAFF986,Vivaan Ghosh,Manager,51.45
+STAFF987,Kabir Yadav,Senior Waiter,73.13
+STAFF988,Diya Desai,Delivery Staff,84.77
+STAFF989,Neha Gupta,Delivery Staff,78.69
+STAFF990,Riya Malhotra,Cleaner,85.05
+STAFF991,Ira Patel,Bartender,89.54
+STAFF992,Tara Reddy,Manager,98.44
+STAFF993,Aditya Patel,Senior Waiter,67.82
+STAFF994,Pooja Kulkarni,Assistant Manager,46.26
+STAFF995,Riya Patel,Senior Waiter,71.49
+STAFF996,Krishna Kapoor,Senior Waiter,85.53
+STAFF997,Kabir Kulkarni,Line Cook,73.92
+STAFF998,Anaya Mehta,Assistant Manager,95.67
+STAFF999,Kabir Bose,Waiter,80.33
+STAFF1000,Kunal Chopra,Bartender,69.92
+STAFF1001,Vivaan Malhotra,Cashier,55.47
+STAFF1002,Aditya Desai,Line Cook,56.88
+STAFF1003,Arjun Kulkarni,Bartender,95.2
+STAFF1004,Aarav Khan,Delivery Staff,84.74
+STAFF1005,Krishna Nair,Line Cook,59.37
+STAFF1006,Arjun Singh,Cashier,96.79
+STAFF1007,Kabir Khan,Head Chef,87.75
+STAFF1008,Rakesh Ghosh,Delivery Staff,49.06
+STAFF1009,Nikhil Reddy,Manager,98.47
+STAFF1010,Kabir Joshi,Pastry Chef,93.48
+STAFF1011,Neha Khan,Hostess,57.4
+STAFF1012,Aman Verma,Cashier,57.87
+STAFF1013,Aisha Singh,Floor Supervisor,86.96
+STAFF1014,Vihaan Nair,Line Cook,48.58
+STAFF1015,Aarav Yadav,Senior Waiter,87.85
+STAFF1016,Reyansh Reddy,Head Chef,69.29
+STAFF1017,Sneha Nair,Cleaner,69.2
+STAFF1018,Tara Nair,Cashier,76.17
+STAFF1019,Aisha Khan,Head Chef,43.14
+STAFF1020,Saanvi Kulkarni,Hostess,69.82
+STAFF1021,Arjun Patel,Waiter,49.7
+STAFF1022,Nikhil Ghosh,Assistant Manager,65.74
+STAFF1023,Navya Patel,Manager,64.16
+STAFF1024,Aarav Kulkarni,Assistant Manager,42.41
+STAFF1025,Simran Verma,Pastry Chef,99.96
+STAFF1026,Kiara Iyer,Sous Chef,68.85
+STAFF1027,Navya Bose,Cashier,81.76
+STAFF1028,Priya Khan,Cleaner,46.72
+STAFF1029,Meera Desai,Hostess,85.94
+STAFF1030,Simran Joshi,Assistant Manager,54.13
+STAFF1031,Diya Chopra,Floor Supervisor,87.82
+STAFF1032,Priya Mehta,Bartender,52.79
+STAFF1033,Riya Gupta,Waiter,90.74
+STAFF1034,Aarav Ghosh,Floor Supervisor,94.35
+STAFF1035,Kunal Bose,Head Chef,64.82
+STAFF1036,Navya Nair,Senior Waiter,42.17
+STAFF1037,Ira Khan,Hostess,43.38
+STAFF1038,Tara Malhotra,Delivery Staff,50.25
+STAFF1039,Aman Iyer,Floor Supervisor,84.12
+STAFF1040,Anaya Pillai,Senior Waiter,98.2
+STAFF1041,Rahul Bose,Cashier,99.28
+STAFF1042,Kunal Gupta,Pastry Chef,74.79
+STAFF1043,Neha Gupta,Bartender,55.37
+STAFF1044,Kunal Kulkarni,Cashier,76.3
+STAFF1045,Rakesh Verma,Delivery Staff,60.57
+STAFF1046,Riya Mehta,Sous Chef,58.26
+STAFF1047,Aarav Verma,Cleaner,79.25
+STAFF1048,Anaya Singh,Pastry Chef,46.58
+STAFF1049,Anaya Ghosh,Pastry Chef,67.6
+STAFF1050,Aditya Desai,Floor Supervisor,70.48
+STAFF1051,Nikhil Chopra,Senior Waiter,72.72
+STAFF1052,Saanvi Iyer,Waiter,88.59
+STAFF1053,Aarav Khan,Delivery Staff,88.44
+STAFF1054,Tara Mehta,Hostess,48.94
+STAFF1055,Rakesh Joshi,Head Chef,68.63
+STAFF1056,Rahul Desai,Bartender,59.41
+STAFF1057,Meera Ghosh,Manager,43.93
+STAFF1058,Kiara Mehta,Sous Chef,88.48
+STAFF1059,Rakesh Iyer,Delivery Staff,60.58
+STAFF1060,Reyansh Malhotra,Waiter,58.89
+STAFF1061,Aisha Joshi,Line Cook,40.79
+STAFF1062,Neha Reddy,Pastry Chef,48.58
+STAFF1063,Vivaan Desai,Cleaner,51.0
+STAFF1064,Ira Sharma,Manager,40.88
+STAFF1065,Navya Bose,Floor Supervisor,84.21
+STAFF1066,Aisha Chopra,Assistant Manager,53.74
+STAFF1067,Ira Verma,Head Chef,94.14
+STAFF1068,Krishna Gupta,Senior Waiter,95.85
+STAFF1069,Kabir Singh,Hostess,65.98
+STAFF1070,Ira Kapoor,Senior Waiter,87.1
+STAFF1071,Nikhil Bose,Floor Supervisor,74.0
+STAFF1072,Rakesh Kapoor,Pastry Chef,70.57
+STAFF1073,Priya Chopra,Sous Chef,72.98
+STAFF1074,Krishna Gupta,Hostess,99.0
+STAFF1075,Neha Singh,Delivery Staff,71.79
+STAFF1076,Kunal Singh,Bartender,71.12
+STAFF1077,Ira Bose,Cleaner,92.86
+STAFF1078,Riya Iyer,Cleaner,73.02
+STAFF1079,Kabir Malhotra,Hostess,80.05
+STAFF1080,Kiara Ghosh,Assistant Manager,63.6
+STAFF1081,Aisha Yadav,Waiter,98.37
+STAFF1082,Rahul Yadav,Hostess,84.64
+STAFF1083,Tara Reddy,Delivery Staff,87.26
+STAFF1084,Aman Mehta,Floor Supervisor,54.25
+STAFF1085,Meera Verma,Cashier,92.09
+STAFF1086,Tara Nair,Sous Chef,99.66
+STAFF1087,Kunal Pillai,Hostess,58.86
+STAFF1088,Neha Pillai,Delivery Staff,68.19
+STAFF1089,Rohan Gupta,Waiter,73.1
+STAFF1090,Tara Malhotra,Floor Supervisor,72.37
+STAFF1091,Pooja Khan,Bartender,43.11
+STAFF1092,Sneha Ghosh,Floor Supervisor,79.39
+STAFF1093,Rakesh Pillai,Waiter,72.55
+STAFF1094,Aman Yadav,Hostess,95.35
+STAFF1095,Diya Patel,Bartender,72.4
+STAFF1096,Vivaan Bose,Line Cook,58.5
+STAFF1097,Rakesh Kulkarni,Pastry Chef,70.72
+STAFF1098,Rohan Gupta,Assistant Manager,53.1
+STAFF1099,Rohan Joshi,Waiter,65.3
+STAFF1100,Aman Patel,Hostess,55.92
+STAFF1101,Kiara Pillai,Hostess,47.05
+STAFF1102,Arjun Nair,Cleaner,68.44
+STAFF1103,Kunal Kulkarni,Waiter,78.58
+STAFF1104,Aditya Pillai,Line Cook,84.88
+STAFF1105,Kiara Verma,Sous Chef,62.21
+STAFF1106,Riya Sharma,Pastry Chef,49.3
+STAFF1107,Rahul Chopra,Pastry Chef,98.47
+STAFF1108,Nikhil Malhotra,Assistant Manager,49.13
+STAFF1109,Ira Verma,Waiter,72.72
+STAFF1110,Pooja Yadav,Bartender,92.23
+STAFF1111,Pooja Gupta,Floor Supervisor,57.37
+STAFF1112,Aditya Joshi,Waiter,86.55
+STAFF1113,Reyansh Verma,Bartender,81.92
+STAFF1114,Aarav Kulkarni,Waiter,58.97
+STAFF1115,Aarav Patel,Waiter,93.42
+STAFF1116,Reyansh Khan,Bartender,72.94
+STAFF1117,Kunal Kapoor,Head Chef,49.58
+STAFF1118,Reyansh Yadav,Line Cook,99.69
+STAFF1119,Aman Kapoor,Floor Supervisor,61.13
+STAFF1120,Vihaan Singh,Assistant Manager,51.93
+STAFF1121,Kabir Nair,Pastry Chef,43.73
+STAFF1122,Tara Kulkarni,Hostess,53.23
+STAFF1123,Rohan Kulkarni,Pastry Chef,65.49
+STAFF1124,Nikhil Nair,Senior Waiter,65.53
+STAFF1125,Krishna Joshi,Delivery Staff,85.29
+STAFF1126,Kabir Yadav,Waiter,96.5
+STAFF1127,Krishna Ghosh,Floor Supervisor,68.67
+STAFF1128,Saanvi Khan,Waiter,43.27
+STAFF1129,Simran Singh,Senior Waiter,60.27
+STAFF1130,Navya Bose,Assistant Manager,67.19
+STAFF1131,Arjun Sharma,Cashier,70.07
+STAFF1132,Aarav Reddy,Delivery Staff,72.66
+STAFF1133,Reyansh Desai,Sous Chef,69.84
+STAFF1134,Sneha Kulkarni,Cashier,75.84
+STAFF1135,Pooja Desai,Sous Chef,94.18
+STAFF1136,Saanvi Chopra,Delivery Staff,65.49
+STAFF1137,Aditya Ghosh,Bartender,55.52
+STAFF1138,Anaya Chopra,Assistant Manager,60.48
+STAFF1139,Diya Desai,Waiter,95.25
+STAFF1140,Arjun Singh,Manager,86.07
+STAFF1141,Tara Chopra,Pastry Chef,50.98
+STAFF1142,Kunal Pillai,Assistant Manager,89.42
+STAFF1143,Reyansh Verma,Bartender,54.65
+STAFF1144,Rohan Reddy,Senior Waiter,82.3
+STAFF1145,Neha Iyer,Sous Chef,45.73
+STAFF1146,Priya Kulkarni,Manager,77.71
+STAFF1147,Nikhil Reddy,Assistant Manager,55.08
+STAFF1148,Sneha Iyer,Senior Waiter,49.51
+STAFF1149,Ishaan Verma,Senior Waiter,86.47
+STAFF1150,Aarav Verma,Waiter,48.1
+STAFF1151,Meera Iyer,Cashier,94.04
+STAFF1152,Sneha Kulkarni,Pastry Chef,88.54
+STAFF1153,Vivaan Khan,Cleaner,68.91
+STAFF1154,Sneha Gupta,Delivery Staff,51.55
+STAFF1155,Saanvi Gupta,Line Cook,83.38
+STAFF1156,Kiara Nair,Cleaner,99.08
+STAFF1157,Kunal Mehta,Pastry Chef,72.87
+STAFF1158,Aditya Joshi,Sous Chef,43.05
+STAFF1159,Diya Joshi,Cleaner,86.4
+STAFF1160,Rakesh Khan,Senior Waiter,63.73
+STAFF1161,Rakesh Sharma,Delivery Staff,94.31
+STAFF1162,Nikhil Joshi,Delivery Staff,82.55
+STAFF1163,Aman Patel,Pastry Chef,48.45
+STAFF1164,Kunal Ghosh,Floor Supervisor,75.8
+STAFF1165,Nikhil Mehta,Hostess,49.3
+STAFF1166,Kabir Kapoor,Assistant Manager,50.71
+STAFF1167,Kunal Kulkarni,Head Chef,58.33
+STAFF1168,Saanvi Chopra,Delivery Staff,91.91
+STAFF1169,Aarav Sharma,Senior Waiter,66.59
+STAFF1170,Diya Mehta,Pastry Chef,74.26
+STAFF1171,Vihaan Chopra,Floor Supervisor,42.12
+STAFF1172,Aisha Sharma,Head Chef,65.24
+STAFF1173,Diya Reddy,Bartender,48.1
+STAFF1174,Ira Ghosh,Line Cook,85.82
+STAFF1175,Aman Singh,Bartender,78.25
+STAFF1176,Aisha Desai,Manager,80.46
+STAFF1177,Kunal Pillai,Cashier,74.62
+STAFF1178,Diya Kapoor,Head Chef,86.88
+STAFF1179,Simran Kulkarni,Manager,42.48
+STAFF1180,Sneha Mehta,Waiter,94.99
+STAFF1181,Arjun Iyer,Assistant Manager,95.45
+STAFF1182,Simran Yadav,Senior Waiter,75.06
+STAFF1183,Rahul Ghosh,Line Cook,99.59
+STAFF1184,Ira Khan,Cashier,72.4
+STAFF1185,Reyansh Khan,Sous Chef,88.21
+STAFF1186,Kiara Bose,Bartender,96.24
+STAFF1187,Simran Singh,Manager,56.81
+STAFF1188,Reyansh Gupta,Senior Waiter,52.37
+STAFF1189,Reyansh Malhotra,Head Chef,43.79
+STAFF1190,Sneha Sharma,Line Cook,40.61
+STAFF1191,Aarav Yadav,Line Cook,55.04
+STAFF1192,Ira Malhotra,Waiter,48.86
+STAFF1193,Aisha Singh,Sous Chef,77.0
+STAFF1194,Ishaan Pillai,Cleaner,53.51
+STAFF1195,Riya Nair,Head Chef,40.25
+STAFF1196,Riya Gupta,Senior Waiter,91.28
+STAFF1197,Tara Iyer,Assistant Manager,75.77
+STAFF1198,Saanvi Chopra,Hostess,95.16
+STAFF1199,Arjun Iyer,Head Chef,40.96
+STAFF1200,Vivaan Reddy,Pastry Chef,52.56
+STAFF1201,Meera Reddy,Sous Chef,93.01
+STAFF1202,Neha Joshi,Sous Chef,58.27
+STAFF1203,Anaya Yadav,Senior Waiter,57.77
+STAFF1204,Saanvi Pillai,Floor Supervisor,76.2
+STAFF1205,Arjun Desai,Sous Chef,92.16
+STAFF1206,Kunal Pillai,Waiter,78.09
+STAFF1207,Arjun Joshi,Pastry Chef,91.76
+STAFF1208,Pooja Reddy,Bartender,79.51
+STAFF1209,Simran Joshi,Delivery Staff,73.05
+STAFF1210,Rahul Chopra,Sous Chef,54.59
+STAFF1211,Tara Khan,Sous Chef,48.04
+STAFF1212,Meera Patel,Sous Chef,78.96
+STAFF1213,Ishaan Desai,Floor Supervisor,42.51
+STAFF1214,Saanvi Mehta,Sous Chef,81.22
+STAFF1215,Aditya Gupta,Floor Supervisor,64.88
+STAFF1216,Simran Iyer,Cleaner,57.16
+STAFF1217,Vihaan Malhotra,Assistant Manager,80.73
+STAFF1218,Ira Yadav,Cleaner,84.47
+STAFF1219,Ira Desai,Waiter,96.33
+STAFF1220,Priya Sharma,Sous Chef,56.64
+STAFF1221,Aditya Khan,Hostess,90.77
+STAFF1222,Rakesh Joshi,Senior Waiter,98.49
+STAFF1223,Reyansh Chopra,Manager,69.55
+STAFF1224,Aarav Kapoor,Head Chef,52.03
+STAFF1225,Rakesh Chopra,Hostess,77.08
+STAFF1226,Kunal Verma,Delivery Staff,62.63
+STAFF1227,Diya Sharma,Senior Waiter,95.88
+STAFF1228,Diya Bose,Head Chef,50.89
+STAFF1229,Aditya Mehta,Waiter,45.73
+STAFF1230,Reyansh Verma,Waiter,59.01
+STAFF1231,Priya Verma,Floor Supervisor,43.03
+STAFF1232,Simran Gupta,Pastry Chef,71.33
+STAFF1233,Sneha Pillai,Manager,76.27
+STAFF1234,Saanvi Singh,Assistant Manager,55.15
+STAFF1235,Kunal Sharma,Pastry Chef,66.95
+STAFF1236,Krishna Mehta,Pastry Chef,79.08
+STAFF1237,Priya Desai,Senior Waiter,54.36
+STAFF1238,Kunal Bose,Assistant Manager,42.98
+STAFF1239,Meera Gupta,Manager,87.99
+STAFF1240,Arjun Nair,Head Chef,76.77
+STAFF1241,Diya Ghosh,Cashier,74.1
+STAFF1242,Anaya Yadav,Cashier,75.66
+STAFF1243,Riya Pillai,Senior Waiter,68.79
+STAFF1244,Kabir Reddy,Waiter,66.64
+STAFF1245,Krishna Nair,Senior Waiter,66.5
+STAFF1246,Priya Chopra,Line Cook,57.06
+STAFF1247,Ira Nair,Delivery Staff,83.95
+STAFF1248,Krishna Joshi,Sous Chef,76.07
+STAFF1249,Ishaan Kapoor,Head Chef,44.47
+STAFF1250,Vivaan Desai,Cashier,87.56
+STAFF1251,Ira Kapoor,Delivery Staff,90.18
+STAFF1252,Rahul Desai,Bartender,99.6
+STAFF1253,Kiara Malhotra,Hostess,99.14
+STAFF1254,Simran Kulkarni,Delivery Staff,49.09
+STAFF1255,Ira Bose,Line Cook,93.85
+STAFF1256,Rohan Pillai,Assistant Manager,58.58
+STAFF1257,Saanvi Bose,Line Cook,60.84
+STAFF1258,Vihaan Kulkarni,Manager,74.68
+STAFF1259,Aman Reddy,Delivery Staff,69.3
+STAFF1260,Aarav Gupta,Cleaner,49.15
+STAFF1261,Ishaan Reddy,Line Cook,90.85
+STAFF1262,Simran Yadav,Delivery Staff,46.16
+STAFF1263,Krishna Verma,Cleaner,52.2
+STAFF1264,Vihaan Chopra,Assistant Manager,61.13
+STAFF1265,Arjun Sharma,Floor Supervisor,71.69
+STAFF1266,Kunal Kapoor,Cleaner,42.55
+STAFF1267,Navya Malhotra,Pastry Chef,61.08
+STAFF1268,Priya Chopra,Senior Waiter,51.98
+STAFF1269,Reyansh Singh,Senior Waiter,60.76
+STAFF1270,Ishaan Kapoor,Pastry Chef,94.72
+STAFF1271,Ira Kulkarni,Delivery Staff,57.35
+STAFF1272,Anaya Gupta,Senior Waiter,73.4
+STAFF1273,Neha Singh,Floor Supervisor,64.17
+STAFF1274,Krishna Kapoor,Cashier,96.84
+STAFF1275,Anaya Reddy,Hostess,68.02
+STAFF1276,Ira Bose,Assistant Manager,46.63
+STAFF1277,Riya Mehta,Assistant Manager,95.62
+STAFF1278,Aman Sharma,Sous Chef,89.83
+STAFF1279,Vihaan Malhotra,Line Cook,88.5
+STAFF1280,Arjun Pillai,Line Cook,43.67
+STAFF1281,Simran Reddy,Line Cook,72.52
+STAFF1282,Nikhil Desai,Senior Waiter,62.5
+STAFF1283,Pooja Iyer,Cleaner,64.88
+STAFF1284,Aarav Joshi,Waiter,48.15
+STAFF1285,Rohan Chopra,Head Chef,70.67
+STAFF1286,Kabir Patel,Waiter,99.36
+STAFF1287,Kabir Mehta,Delivery Staff,73.27
+STAFF1288,Kabir Kapoor,Cleaner,70.22
+STAFF1289,Simran Chopra,Senior Waiter,71.18
+STAFF1290,Rohan Bose,Bartender,86.34
+STAFF1291,Krishna Reddy,Waiter,70.45
+STAFF1292,Simran Iyer,Sous Chef,52.41
+STAFF1293,Priya Sharma,Assistant Manager,95.04
+STAFF1294,Saanvi Joshi,Floor Supervisor,59.61
+STAFF1295,Ira Yadav,Assistant Manager,71.18
+STAFF1296,Nikhil Reddy,Line Cook,78.39
+STAFF1297,Kunal Malhotra,Hostess,50.14
+STAFF1298,Krishna Reddy,Pastry Chef,76.84
+STAFF1299,Ira Reddy,Cashier,90.12
+STAFF1300,Pooja Reddy,Cashier,75.69
+STAFF1301,Kunal Malhotra,Assistant Manager,41.75
+STAFF1302,Kiara Gupta,Delivery Staff,40.54
+STAFF1303,Reyansh Patel,Waiter,88.63
+STAFF1304,Vivaan Bose,Manager,46.97
+STAFF1305,Saanvi Chopra,Cleaner,77.6
+STAFF1306,Riya Malhotra,Sous Chef,90.81
+STAFF1307,Rahul Verma,Pastry Chef,93.34
+STAFF1308,Krishna Yadav,Sous Chef,95.04
+STAFF1309,Neha Malhotra,Assistant Manager,57.51
+STAFF1310,Diya Bose,Cashier,86.78
+STAFF1311,Priya Desai,Head Chef,68.08
+STAFF1312,Reyansh Mehta,Delivery Staff,55.13
+STAFF1313,Vivaan Yadav,Line Cook,98.57
+STAFF1314,Diya Malhotra,Head Chef,75.58
+STAFF1315,Aditya Desai,Cashier,51.16
+STAFF1316,Ishaan Kapoor,Senior Waiter,56.56
+STAFF1317,Aarav Malhotra,Cleaner,88.68
+STAFF1318,Sneha Iyer,Manager,84.02
+STAFF1319,Ira Kapoor,Manager,60.32
+STAFF1320,Neha Malhotra,Bartender,71.82
+STAFF1321,Rakesh Iyer,Cleaner,97.61
+STAFF1322,Navya Pillai,Pastry Chef,41.24
+STAFF1323,Kunal Chopra,Waiter,57.48
+STAFF1324,Kunal Desai,Assistant Manager,95.12
+STAFF1325,Aarav Singh,Bartender,55.42
+STAFF1326,Simran Gupta,Pastry Chef,70.18
+STAFF1327,Rakesh Patel,Line Cook,91.05
+STAFF1328,Priya Bose,Floor Supervisor,98.83
+STAFF1329,Aisha Singh,Pastry Chef,72.47
+STAFF1330,Sneha Joshi,Manager,81.32
+STAFF1331,Sneha Yadav,Bartender,48.14
+STAFF1332,Kabir Joshi,Assistant Manager,92.65
+STAFF1333,Nikhil Reddy,Sous Chef,81.59
+STAFF1334,Aditya Nair,Delivery Staff,75.89
+STAFF1335,Saanvi Desai,Head Chef,53.04
+STAFF1336,Vihaan Nair,Head Chef,81.45
+STAFF1337,Krishna Reddy,Pastry Chef,91.31
+STAFF1338,Rahul Sharma,Hostess,71.57
+STAFF1339,Arjun Gupta,Senior Waiter,61.78
+STAFF1340,Meera Yadav,Bartender,41.29
+STAFF1341,Ira Joshi,Delivery Staff,96.08
+STAFF1342,Aarav Reddy,Floor Supervisor,46.88
+STAFF1343,Neha Chopra,Floor Supervisor,63.26
+STAFF1344,Sneha Verma,Line Cook,69.47
+STAFF1345,Rahul Ghosh,Delivery Staff,72.05
+STAFF1346,Kiara Pillai,Floor Supervisor,66.52
+STAFF1347,Ishaan Verma,Senior Waiter,56.6
+STAFF1348,Arjun Pillai,Waiter,58.33
+STAFF1349,Meera Iyer,Sous Chef,51.68
+STAFF1350,Rakesh Malhotra,Cleaner,98.84
+STAFF1351,Vihaan Gupta,Delivery Staff,60.31
+STAFF1352,Ira Kapoor,Senior Waiter,87.21
+STAFF1353,Reyansh Singh,Delivery Staff,42.52
+STAFF1354,Kiara Gupta,Assistant Manager,81.18
+STAFF1355,Kiara Kulkarni,Pastry Chef,80.43
+STAFF1356,Ira Verma,Pastry Chef,72.93
+STAFF1357,Vihaan Malhotra,Bartender,97.05
+STAFF1358,Rohan Desai,Floor Supervisor,47.14
+STAFF1359,Simran Gupta,Head Chef,69.52
+STAFF1360,Reyansh Khan,Waiter,52.15
+STAFF1361,Diya Verma,Delivery Staff,55.93
+STAFF1362,Reyansh Iyer,Bartender,63.68
+STAFF1363,Riya Ghosh,Line Cook,74.99
+STAFF1364,Aman Ghosh,Delivery Staff,96.42
+STAFF1365,Saanvi Joshi,Head Chef,92.89
+STAFF1366,Ira Patel,Hostess,80.71
+STAFF1367,Simran Malhotra,Head Chef,79.63
+STAFF1368,Rohan Chopra,Senior Waiter,63.33
+STAFF1369,Aman Desai,Senior Waiter,51.66
+STAFF1370,Ira Reddy,Cleaner,80.62
+STAFF1371,Tara Yadav,Head Chef,78.44
+STAFF1372,Kiara Ghosh,Manager,87.49
+STAFF1373,Aisha Nair,Bartender,75.15
+STAFF1374,Aisha Kapoor,Sous Chef,84.07
+STAFF1375,Vihaan Singh,Cleaner,93.18
+STAFF1376,Tara Desai,Sous Chef,95.91
+STAFF1377,Navya Verma,Head Chef,88.83
+STAFF1378,Priya Malhotra,Manager,68.1
+STAFF1379,Sneha Reddy,Waiter,55.09
+STAFF1380,Vihaan Kulkarni,Hostess,49.56
+STAFF1381,Priya Yadav,Delivery Staff,69.23
+STAFF1382,Ishaan Bose,Sous Chef,97.63
+STAFF1383,Rahul Kulkarni,Senior Waiter,75.65
+STAFF1384,Riya Desai,Head Chef,51.41
+STAFF1385,Aditya Khan,Pastry Chef,66.67
+STAFF1386,Rohan Iyer,Line Cook,78.04
+STAFF1387,Vihaan Reddy,Pastry Chef,64.96
+STAFF1388,Diya Kapoor,Sous Chef,73.82
+STAFF1389,Rakesh Kulkarni,Manager,79.11
+STAFF1390,Aman Sharma,Cleaner,70.39
+STAFF1391,Ishaan Gupta,Waiter,42.14
+STAFF1392,Sneha Singh,Floor Supervisor,58.75
+STAFF1393,Aarav Verma,Waiter,89.52
+STAFF1394,Rahul Verma,Cleaner,81.84
+STAFF1395,Vivaan Sharma,Manager,65.47
+STAFF1396,Kabir Singh,Assistant Manager,62.1
+STAFF1397,Tara Gupta,Cleaner,66.97
+STAFF1398,Diya Gupta,Assistant Manager,61.65
+STAFF1399,Diya Iyer,Bartender,91.88
+STAFF1400,Tara Reddy,Manager,68.86
+STAFF1401,Sneha Ghosh,Assistant Manager,95.53
+STAFF1402,Rakesh Desai,Floor Supervisor,75.47
+STAFF1403,Rahul Khan,Hostess,49.49
+STAFF1404,Aarav Iyer,Pastry Chef,51.77
+STAFF1405,Neha Iyer,Cashier,41.3
+STAFF1406,Saanvi Sharma,Floor Supervisor,64.18
+STAFF1407,Meera Mehta,Manager,43.49
+STAFF1408,Vihaan Chopra,Waiter,86.78
+STAFF1409,Neha Gupta,Floor Supervisor,84.36
+STAFF1410,Kiara Pillai,Hostess,93.66
+STAFF1411,Ira Kulkarni,Delivery Staff,94.77
+STAFF1412,Aisha Pillai,Waiter,67.37
+STAFF1413,Vihaan Kulkarni,Floor Supervisor,90.66
+STAFF1414,Rahul Sharma,Sous Chef,46.61
+STAFF1415,Riya Reddy,Cleaner,50.35
+STAFF1416,Neha Gupta,Assistant Manager,70.43
+STAFF1417,Aarav Yadav,Hostess,86.31
+STAFF1418,Arjun Nair,Delivery Staff,74.72
+STAFF1419,Pooja Mehta,Head Chef,53.1
+STAFF1420,Nikhil Pillai,Assistant Manager,50.29
+STAFF1421,Priya Sharma,Assistant Manager,69.93
+STAFF1422,Priya Desai,Manager,43.26
+STAFF1423,Rohan Patel,Cashier,91.57
+STAFF1424,Reyansh Pillai,Cashier,65.02
+STAFF1425,Aisha Nair,Waiter,69.67
+STAFF1426,Kunal Sharma,Cashier,57.66
+STAFF1427,Rohan Reddy,Floor Supervisor,85.77
+STAFF1428,Priya Malhotra,Waiter,40.95
+STAFF1429,Anaya Malhotra,Line Cook,50.87
+STAFF1430,Neha Khan,Bartender,49.74
+STAFF1431,Ishaan Mehta,Line Cook,48.27
+STAFF1432,Saanvi Singh,Senior Waiter,81.22
+STAFF1433,Kabir Verma,Cleaner,82.39
+STAFF1434,Reyansh Singh,Delivery Staff,60.68
+STAFF1435,Kunal Nair,Assistant Manager,59.96
+STAFF1436,Riya Nair,Pastry Chef,95.83
+STAFF1437,Kiara Sharma,Manager,70.38
+STAFF1438,Neha Reddy,Manager,70.58
+STAFF1439,Kiara Bose,Assistant Manager,59.97
+STAFF1440,Vivaan Nair,Head Chef,69.76
+STAFF1441,Arjun Desai,Waiter,44.83
+STAFF1442,Krishna Patel,Sous Chef,66.67
+STAFF1443,Meera Kapoor,Cashier,81.38
+STAFF1444,Neha Bose,Senior Waiter,81.2
+STAFF1445,Anaya Kapoor,Pastry Chef,56.02
+STAFF1446,Ira Joshi,Delivery Staff,43.02
+STAFF1447,Neha Pillai,Delivery Staff,87.57
+STAFF1448,Nikhil Mehta,Waiter,86.01
+STAFF1449,Nikhil Khan,Floor Supervisor,44.58
+STAFF1450,Meera Kapoor,Head Chef,84.79
+STAFF1451,Vivaan Sharma,Floor Supervisor,87.2
+STAFF1452,Meera Kapoor,Bartender,41.63
+STAFF1453,Rohan Kulkarni,Line Cook,52.6
+STAFF1454,Ira Patel,Line Cook,51.69
+STAFF1455,Aman Iyer,Waiter,76.55
+STAFF1456,Tara Bose,Cleaner,61.0
+STAFF1457,Vihaan Khan,Manager,58.13
+STAFF1458,Saanvi Iyer,Senior Waiter,51.97
+STAFF1459,Tara Kapoor,Senior Waiter,62.29
+STAFF1460,Riya Khan,Assistant Manager,97.28
+STAFF1461,Arjun Sharma,Waiter,64.14
+STAFF1462,Vihaan Khan,Senior Waiter,74.88
+STAFF1463,Neha Yadav,Hostess,57.8
+STAFF1464,Vihaan Reddy,Delivery Staff,63.72
+STAFF1465,Pooja Kulkarni,Manager,45.54
+STAFF1466,Vivaan Bose,Delivery Staff,61.57
+STAFF1467,Navya Patel,Sous Chef,74.26
+STAFF1468,Aditya Patel,Senior Waiter,93.33
+STAFF1469,Vivaan Malhotra,Cleaner,52.66
+STAFF1470,Tara Sharma,Hostess,61.06
+STAFF1471,Navya Iyer,Senior Waiter,55.2
+STAFF1472,Aisha Sharma,Pastry Chef,95.76
+STAFF1473,Meera Singh,Floor Supervisor,40.46
+STAFF1474,Rohan Ghosh,Delivery Staff,57.2
+STAFF1475,Riya Mehta,Assistant Manager,96.63
+STAFF1476,Saanvi Ghosh,Cashier,75.87
+STAFF1477,Neha Desai,Cleaner,73.53
+STAFF1478,Aditya Chopra,Assistant Manager,97.47
+STAFF1479,Navya Malhotra,Pastry Chef,57.99
+STAFF1480,Riya Kulkarni,Delivery Staff,68.34
+STAFF1481,Aditya Iyer,Pastry Chef,46.53
+STAFF1482,Simran Gupta,Assistant Manager,47.95
+STAFF1483,Vivaan Desai,Hostess,48.23
+STAFF1484,Rohan Mehta,Assistant Manager,73.74
+STAFF1485,Ishaan Khan,Hostess,90.25
+STAFF1486,Pooja Bose,Sous Chef,93.33
+STAFF1487,Nikhil Verma,Manager,89.59
+STAFF1488,Aditya Ghosh,Sous Chef,86.1
+STAFF1489,Kabir Bose,Waiter,47.42
+STAFF1490,Neha Ghosh,Waiter,59.49
+STAFF1491,Tara Joshi,Bartender,72.27
+STAFF1492,Navya Kulkarni,Waiter,48.34
+STAFF1493,Krishna Malhotra,Senior Waiter,77.06
+STAFF1494,Neha Pillai,Pastry Chef,69.89
+STAFF1495,Aarav Khan,Head Chef,46.05
+STAFF1496,Kiara Nair,Bartender,55.9
+STAFF1497,Vivaan Desai,Line Cook,90.4
+STAFF1498,Kiara Iyer,Line Cook,88.13
+STAFF1499,Ishaan Kapoor,Bartender,47.9
+STAFF1500,Vivaan Sharma,Sous Chef,54.95
+STAFF1501,Neha Pillai,Sous Chef,93.32
+STAFF1502,Rakesh Bose,Senior Waiter,64.84
+STAFF1503,Riya Bose,Senior Waiter,50.61
+STAFF1504,Vihaan Pillai,Floor Supervisor,69.6
+STAFF1505,Diya Gupta,Manager,53.67
+STAFF1506,Krishna Iyer,Hostess,46.88
+STAFF1507,Diya Mehta,Floor Supervisor,54.64
+STAFF1508,Reyansh Gupta,Line Cook,50.33
+STAFF1509,Kiara Chopra,Floor Supervisor,46.46
+STAFF1510,Kiara Reddy,Floor Supervisor,77.66
+STAFF1511,Tara Chopra,Hostess,81.47
+STAFF1512,Rakesh Khan,Sous Chef,92.58
+STAFF1513,Ishaan Kulkarni,Manager,56.28
+STAFF1514,Diya Khan,Pastry Chef,56.29
+STAFF1515,Priya Ghosh,Hostess,40.29
+STAFF1516,Sneha Desai,Head Chef,41.33
+STAFF1517,Tara Chopra,Delivery Staff,45.55
+STAFF1518,Ishaan Chopra,Manager,54.73
+STAFF1519,Neha Gupta,Senior Waiter,57.04
+STAFF1520,Tara Malhotra,Cleaner,55.28
+STAFF1521,Anaya Sharma,Senior Waiter,89.79
+STAFF1522,Kiara Desai,Floor Supervisor,44.0
+STAFF1523,Riya Yadav,Head Chef,63.92
+STAFF1524,Reyansh Singh,Sous Chef,69.04
+STAFF1525,Aarav Sharma,Hostess,50.61
+STAFF1526,Vihaan Patel,Head Chef,71.64
+STAFF1527,Vivaan Kulkarni,Floor Supervisor,40.16
+STAFF1528,Kunal Yadav,Head Chef,92.22
+STAFF1529,Saanvi Khan,Manager,67.39
+STAFF1530,Navya Iyer,Senior Waiter,86.02
+STAFF1531,Ira Ghosh,Senior Waiter,96.25
+STAFF1532,Sneha Ghosh,Sous Chef,86.25
+STAFF1533,Neha Joshi,Sous Chef,61.97
+STAFF1534,Riya Patel,Cashier,68.87
+STAFF1535,Sneha Iyer,Cashier,61.48
+STAFF1536,Ira Khan,Delivery Staff,56.89
+STAFF1537,Neha Pillai,Hostess,68.68
+STAFF1538,Arjun Patel,Floor Supervisor,99.08
+STAFF1539,Kabir Joshi,Pastry Chef,98.15
+STAFF1540,Rohan Mehta,Senior Waiter,91.88
+STAFF1541,Ishaan Nair,Cashier,46.06
+STAFF1542,Aditya Desai,Floor Supervisor,67.99
+STAFF1543,Aarav Yadav,Delivery Staff,88.45
+STAFF1544,Anaya Reddy,Head Chef,95.46
+STAFF1545,Aditya Reddy,Senior Waiter,86.37
+STAFF1546,Anaya Singh,Floor Supervisor,73.6
+STAFF1547,Arjun Chopra,Sous Chef,45.92
+STAFF1548,Neha Pillai,Head Chef,42.5
+STAFF1549,Simran Ghosh,Floor Supervisor,50.88
+STAFF1550,Diya Sharma,Manager,71.59
+STAFF1551,Rohan Desai,Line Cook,54.05
+STAFF1552,Kabir Nair,Pastry Chef,96.36
+STAFF1553,Meera Sharma,Pastry Chef,96.25
+STAFF1554,Neha Kapoor,Assistant Manager,45.45
+STAFF1555,Arjun Gupta,Head Chef,95.39
+STAFF1556,Rakesh Nair,Hostess,92.67
+STAFF1557,Ishaan Iyer,Pastry Chef,92.41
+STAFF1558,Kabir Yadav,Hostess,77.3
+STAFF1559,Riya Patel,Cashier,98.08
+STAFF1560,Krishna Patel,Pastry Chef,97.22
+STAFF1561,Diya Bose,Floor Supervisor,58.38
+STAFF1562,Riya Patel,Line Cook,53.59
+STAFF1563,Priya Yadav,Pastry Chef,71.63
+STAFF1564,Aman Ghosh,Cleaner,83.83
+STAFF1565,Neha Khan,Line Cook,95.91
+STAFF1566,Navya Bose,Waiter,77.46
+STAFF1567,Aisha Pillai,Floor Supervisor,54.62
+STAFF1568,Anaya Pillai,Line Cook,49.46
+STAFF1569,Neha Iyer,Hostess,52.44
+STAFF1570,Riya Khan,Line Cook,79.63
+STAFF1571,Navya Singh,Hostess,65.6
+STAFF1572,Arjun Gupta,Senior Waiter,85.22
+STAFF1573,Ira Ghosh,Line Cook,40.08
+STAFF1574,Ishaan Joshi,Delivery Staff,94.48
+STAFF1575,Aisha Malhotra,Manager,81.34
+STAFF1576,Aisha Desai,Cleaner,75.36
+STAFF1577,Aditya Kulkarni,Cashier,44.47
+STAFF1578,Pooja Verma,Senior Waiter,58.94
+STAFF1579,Riya Kapoor,Senior Waiter,59.84
+STAFF1580,Anaya Gupta,Bartender,78.59
+STAFF1581,Arjun Chopra,Sous Chef,60.05
+STAFF1582,Reyansh Gupta,Pastry Chef,75.02
+STAFF1583,Krishna Chopra,Cleaner,74.57
+STAFF1584,Aditya Reddy,Assistant Manager,63.43
+STAFF1585,Pooja Yadav,Pastry Chef,72.74
+STAFF1586,Kiara Khan,Hostess,47.65
+STAFF1587,Kabir Singh,Sous Chef,64.94
+STAFF1588,Reyansh Verma,Bartender,52.02
+STAFF1589,Priya Kapoor,Assistant Manager,64.01
+STAFF1590,Saanvi Nair,Delivery Staff,60.93
+STAFF1591,Vihaan Reddy,Cleaner,95.49
+STAFF1592,Neha Patel,Senior Waiter,60.27
+STAFF1593,Meera Malhotra,Manager,86.6
+STAFF1594,Rahul Malhotra,Cleaner,63.7
+STAFF1595,Ira Verma,Head Chef,46.13
+STAFF1596,Vihaan Ghosh,Pastry Chef,50.11
+STAFF1597,Anaya Mehta,Assistant Manager,95.24
+STAFF1598,Neha Sharma,Waiter,40.11
+STAFF1599,Kabir Gupta,Line Cook,43.77
+STAFF1600,Aisha Reddy,Hostess,99.29
+STAFF1601,Vivaan Yadav,Floor Supervisor,49.37
+STAFF1602,Krishna Malhotra,Bartender,55.29
+STAFF1603,Riya Sharma,Senior Waiter,93.62
+STAFF1604,Saanvi Verma,Pastry Chef,55.36
+STAFF1605,Anaya Sharma,Bartender,54.41
+STAFF1606,Neha Mehta,Cashier,57.48
+STAFF1607,Reyansh Khan,Pastry Chef,46.41
+STAFF1608,Riya Joshi,Delivery Staff,57.74
+STAFF1609,Priya Ghosh,Floor Supervisor,82.28
+STAFF1610,Rahul Pillai,Manager,40.1
+STAFF1611,Aisha Khan,Senior Waiter,67.78
+STAFF1612,Aditya Joshi,Line Cook,55.1
+STAFF1613,Anaya Patel,Floor Supervisor,58.77
+STAFF1614,Reyansh Sharma,Pastry Chef,53.76
+STAFF1615,Krishna Patel,Line Cook,48.47
+STAFF1616,Reyansh Singh,Sous Chef,66.95
+STAFF1617,Anaya Ghosh,Senior Waiter,46.15
+STAFF1618,Aarav Malhotra,Assistant Manager,61.95
+STAFF1619,Nikhil Pillai,Assistant Manager,90.34
+STAFF1620,Aditya Iyer,Bartender,50.08
+STAFF1621,Vihaan Kapoor,Senior Waiter,67.81
+STAFF1622,Aman Singh,Line Cook,88.23
+STAFF1623,Reyansh Gupta,Assistant Manager,86.85
+STAFF1624,Aarav Reddy,Senior Waiter,51.97
+STAFF1625,Aarav Desai,Floor Supervisor,83.66
+STAFF1626,Rahul Chopra,Sous Chef,66.51
+STAFF1627,Meera Desai,Senior Waiter,62.89
+STAFF1628,Sneha Pillai,Floor Supervisor,46.12
+STAFF1629,Diya Kapoor,Line Cook,86.73
+STAFF1630,Reyansh Khan,Senior Waiter,65.09
+STAFF1631,Riya Iyer,Waiter,83.26
+STAFF1632,Rohan Sharma,Bartender,84.63
+STAFF1633,Simran Bose,Manager,53.57
+STAFF1634,Ishaan Pillai,Cleaner,72.5
+STAFF1635,Vihaan Joshi,Cleaner,99.94
+STAFF1636,Priya Bose,Cashier,71.09
+STAFF1637,Aditya Gupta,Senior Waiter,57.33
+STAFF1638,Kunal Mehta,Cashier,79.26
+STAFF1639,Rohan Sharma,Line Cook,47.1
+STAFF1640,Aditya Kulkarni,Delivery Staff,83.46
+STAFF1641,Ira Malhotra,Line Cook,71.88
+STAFF1642,Pooja Ghosh,Cleaner,94.52
+STAFF1643,Krishna Mehta,Manager,77.19
+STAFF1644,Aman Iyer,Cashier,73.91
+STAFF1645,Aarav Kulkarni,Cleaner,52.24
+STAFF1646,Saanvi Gupta,Hostess,78.96
+STAFF1647,Anaya Singh,Cashier,64.7
+STAFF1648,Reyansh Iyer,Bartender,74.05
+STAFF1649,Diya Gupta,Pastry Chef,91.12
+STAFF1650,Priya Pillai,Floor Supervisor,82.03
+STAFF1651,Priya Reddy,Assistant Manager,98.75
+STAFF1652,Kabir Mehta,Assistant Manager,50.35
+STAFF1653,Rakesh Kulkarni,Cleaner,85.03
+STAFF1654,Navya Gupta,Head Chef,82.13
+STAFF1655,Vihaan Joshi,Senior Waiter,72.14
+STAFF1656,Ishaan Gupta,Floor Supervisor,44.13
+STAFF1657,Riya Gupta,Delivery Staff,58.18
+STAFF1658,Vivaan Kapoor,Waiter,83.32
+STAFF1659,Vivaan Sharma,Sous Chef,72.15
+STAFF1660,Sneha Kapoor,Cleaner,80.77
+STAFF1661,Navya Verma,Bartender,79.44
+STAFF1662,Aman Khan,Waiter,54.74
+STAFF1663,Neha Pillai,Senior Waiter,70.72
+STAFF1664,Meera Mehta,Cleaner,88.3
+STAFF1665,Anaya Ghosh,Head Chef,65.6
+STAFF1666,Sneha Desai,Manager,83.98
+STAFF1667,Aditya Iyer,Bartender,44.1
+STAFF1668,Navya Mehta,Delivery Staff,46.71
+STAFF1669,Aman Desai,Waiter,86.86
+STAFF1670,Aditya Reddy,Waiter,40.52
+STAFF1671,Vivaan Chopra,Cashier,75.23
+STAFF1672,Aarav Sharma,Delivery Staff,93.72
+STAFF1673,Vihaan Ghosh,Floor Supervisor,72.65
+STAFF1674,Aarav Yadav,Floor Supervisor,51.68
+STAFF1675,Riya Ghosh,Floor Supervisor,85.8
+STAFF1676,Simran Chopra,Floor Supervisor,91.16
+STAFF1677,Meera Joshi,Delivery Staff,57.04
+STAFF1678,Neha Pillai,Assistant Manager,54.11
+STAFF1679,Saanvi Nair,Pastry Chef,72.39
+STAFF1680,Navya Chopra,Line Cook,90.17
+STAFF1681,Saanvi Verma,Sous Chef,72.67
+STAFF1682,Rakesh Joshi,Hostess,75.75
+STAFF1683,Nikhil Verma,Cashier,53.93
+STAFF1684,Rahul Kulkarni,Pastry Chef,83.99
+STAFF1685,Ira Bose,Pastry Chef,98.39
+STAFF1686,Tara Yadav,Assistant Manager,98.67
+STAFF1687,Kiara Iyer,Head Chef,57.33
+STAFF1688,Aisha Mehta,Sous Chef,78.61
+STAFF1689,Sneha Iyer,Waiter,95.94
+STAFF1690,Pooja Kapoor,Hostess,80.22
+STAFF1691,Ira Kapoor,Line Cook,50.72
+STAFF1692,Saanvi Mehta,Cleaner,46.68
+STAFF1693,Nikhil Desai,Waiter,67.89
+STAFF1694,Vihaan Chopra,Line Cook,40.46
+STAFF1695,Meera Yadav,Floor Supervisor,45.71
+STAFF1696,Aarav Sharma,Sous Chef,63.65
+STAFF1697,Krishna Bose,Cleaner,66.04
+STAFF1698,Riya Ghosh,Bartender,60.72
+STAFF1699,Rohan Singh,Bartender,99.81
+STAFF1700,Meera Joshi,Cashier,94.09
+STAFF1701,Priya Malhotra,Cleaner,77.82
+STAFF1702,Sneha Khan,Delivery Staff,54.22
+STAFF1703,Rohan Reddy,Head Chef,57.68
+STAFF1704,Aman Yadav,Floor Supervisor,41.87
+STAFF1705,Vivaan Desai,Head Chef,78.36
+STAFF1706,Aisha Singh,Assistant Manager,96.14
+STAFF1707,Saanvi Sharma,Floor Supervisor,95.52
+STAFF1708,Anaya Mehta,Head Chef,54.08
+STAFF1709,Aman Kulkarni,Bartender,54.81
+STAFF1710,Arjun Kapoor,Waiter,47.44
+STAFF1711,Priya Pillai,Hostess,71.32
+STAFF1712,Aarav Iyer,Pastry Chef,53.13
+STAFF1713,Navya Yadav,Hostess,51.39
+STAFF1714,Anaya Reddy,Assistant Manager,42.16
+STAFF1715,Rohan Reddy,Cleaner,94.73
+STAFF1716,Diya Nair,Cleaner,46.97
+STAFF1717,Kiara Verma,Bartender,86.0
+STAFF1718,Aisha Gupta,Assistant Manager,80.98
+STAFF1719,Tara Desai,Cleaner,99.13
+STAFF1720,Vihaan Singh,Waiter,77.69
+STAFF1721,Aditya Nair,Floor Supervisor,65.51
+STAFF1722,Saanvi Malhotra,Head Chef,76.38
+STAFF1723,Kunal Reddy,Manager,64.12
+STAFF1724,Aman Bose,Pastry Chef,60.24
+STAFF1725,Tara Bose,Hostess,69.24
+STAFF1726,Aditya Yadav,Bartender,99.29
+STAFF1727,Neha Pillai,Delivery Staff,60.88
+STAFF1728,Meera Desai,Sous Chef,75.6
+STAFF1729,Priya Pillai,Delivery Staff,57.57
+STAFF1730,Rahul Mehta,Hostess,85.33
+STAFF1731,Aditya Reddy,Line Cook,59.45
+STAFF1732,Anaya Bose,Pastry Chef,89.26
+STAFF1733,Arjun Chopra,Sous Chef,46.71
+STAFF1734,Ishaan Yadav,Manager,99.71
+STAFF1735,Riya Reddy,Waiter,71.06
+STAFF1736,Rakesh Verma,Sous Chef,71.81
+STAFF1737,Pooja Khan,Waiter,75.97
+STAFF1738,Rahul Chopra,Line Cook,96.41
+STAFF1739,Ishaan Nair,Floor Supervisor,45.47
+STAFF1740,Kunal Kulkarni,Assistant Manager,60.84
+STAFF1741,Riya Reddy,Hostess,48.37
+STAFF1742,Kabir Chopra,Manager,78.11
+STAFF1743,Sneha Bose,Head Chef,62.74
+STAFF1744,Rakesh Kulkarni,Floor Supervisor,83.21
+STAFF1745,Aditya Chopra,Senior Waiter,72.94
+STAFF1746,Aarav Iyer,Manager,63.05
+STAFF1747,Nikhil Reddy,Waiter,45.02
+STAFF1748,Anaya Malhotra,Bartender,63.58
+STAFF1749,Kunal Khan,Bartender,67.43
+STAFF1750,Rohan Mehta,Hostess,80.59
+STAFF1751,Kabir Ghosh,Delivery Staff,53.17
+STAFF1752,Priya Chopra,Hostess,42.56
+STAFF1753,Kunal Malhotra,Cleaner,76.49
+STAFF1754,Vivaan Verma,Assistant Manager,86.96
+STAFF1755,Priya Iyer,Cleaner,45.87
+STAFF1756,Tara Ghosh,Bartender,66.28
+STAFF1757,Priya Joshi,Head Chef,63.28
+STAFF1758,Riya Gupta,Cashier,82.35
+STAFF1759,Vivaan Kulkarni,Cleaner,67.7
+STAFF1760,Aarav Gupta,Pastry Chef,71.21
+STAFF1761,Tara Pillai,Sous Chef,45.24
+STAFF1762,Kunal Sharma,Bartender,42.74
+STAFF1763,Anaya Khan,Bartender,95.81
+STAFF1764,Nikhil Chopra,Line Cook,74.33
+STAFF1765,Aarav Kapoor,Senior Waiter,42.7
+STAFF1766,Tara Verma,Waiter,91.28
+STAFF1767,Rakesh Singh,Sous Chef,74.76
+STAFF1768,Simran Verma,Line Cook,49.28
+STAFF1769,Rohan Chopra,Bartender,90.45
+STAFF1770,Tara Desai,Cashier,94.79
+STAFF1771,Simran Malhotra,Cashier,50.99
+STAFF1772,Rohan Ghosh,Sous Chef,59.96
+STAFF1773,Arjun Iyer,Manager,77.68
+STAFF1774,Sneha Reddy,Assistant Manager,45.18
+STAFF1775,Anaya Mehta,Manager,47.44
+STAFF1776,Kiara Bose,Waiter,50.69
+STAFF1777,Simran Iyer,Bartender,52.13
+STAFF1778,Diya Mehta,Head Chef,79.51
+STAFF1779,Reyansh Patel,Senior Waiter,46.72
+STAFF1780,Rahul Kulkarni,Pastry Chef,43.32
+STAFF1781,Kunal Mehta,Cleaner,43.98
+STAFF1782,Anaya Chopra,Cashier,94.68
+STAFF1783,Aarav Nair,Assistant Manager,50.04
+STAFF1784,Krishna Desai,Cashier,66.31
+STAFF1785,Riya Patel,Pastry Chef,78.04
+STAFF1786,Meera Gupta,Cashier,57.49
+STAFF1787,Priya Sharma,Senior Waiter,66.2
+STAFF1788,Tara Kulkarni,Assistant Manager,64.4
+STAFF1789,Anaya Ghosh,Bartender,90.82
+STAFF1790,Aditya Chopra,Senior Waiter,91.05
+STAFF1791,Arjun Bose,Delivery Staff,81.25
+STAFF1792,Anaya Sharma,Head Chef,45.61
+STAFF1793,Kabir Singh,Floor Supervisor,44.76
+STAFF1794,Nikhil Reddy,Cleaner,59.3
+STAFF1795,Krishna Kulkarni,Line Cook,82.31
+STAFF1796,Aman Pillai,Floor Supervisor,86.75
+STAFF1797,Arjun Mehta,Pastry Chef,54.91
+STAFF1798,Vihaan Singh,Manager,81.59
+STAFF1799,Rakesh Khan,Floor Supervisor,56.78
+STAFF1800,Aarav Verma,Hostess,73.88
+STAFF1801,Neha Kapoor,Floor Supervisor,71.61
+STAFF1802,Rakesh Mehta,Floor Supervisor,83.23
+STAFF1803,Rohan Nair,Waiter,44.22
+STAFF1804,Kiara Desai,Cashier,57.5
+STAFF1805,Krishna Ghosh,Head Chef,86.66
+STAFF1806,Pooja Kulkarni,Hostess,66.61
+STAFF1807,Vivaan Desai,Senior Waiter,40.4
+STAFF1808,Rakesh Mehta,Hostess,94.83
+STAFF1809,Navya Sharma,Manager,59.09
+STAFF1810,Aditya Verma,Delivery Staff,71.43
+STAFF1811,Kiara Joshi,Senior Waiter,72.41
+STAFF1812,Rohan Nair,Line Cook,87.68
+STAFF1813,Aarav Desai,Floor Supervisor,67.54
+STAFF1814,Vivaan Mehta,Hostess,95.2
+STAFF1815,Aisha Sharma,Assistant Manager,89.81
+STAFF1816,Ira Kapoor,Head Chef,99.13
+STAFF1817,Rahul Yadav,Waiter,67.78
+STAFF1818,Meera Bose,Sous Chef,53.01
+STAFF1819,Simran Patel,Manager,94.76
+STAFF1820,Kabir Iyer,Bartender,89.24
+STAFF1821,Saanvi Joshi,Hostess,75.26
+STAFF1822,Kiara Yadav,Head Chef,81.99
+STAFF1823,Rahul Reddy,Bartender,58.46
+STAFF1824,Vivaan Kapoor,Senior Waiter,96.32
+STAFF1825,Diya Singh,Delivery Staff,58.74
+STAFF1826,Rohan Singh,Cashier,95.69
+STAFF1827,Simran Mehta,Senior Waiter,91.41
+STAFF1828,Vihaan Ghosh,Hostess,84.95
+STAFF1829,Diya Malhotra,Hostess,75.5
+STAFF1830,Simran Pillai,Hostess,86.76
+STAFF1831,Rakesh Nair,Waiter,65.89
+STAFF1832,Sneha Joshi,Hostess,51.96
+STAFF1833,Kabir Reddy,Assistant Manager,95.61
+STAFF1834,Aditya Yadav,Floor Supervisor,91.29
+STAFF1835,Aisha Mehta,Sous Chef,80.94
+STAFF1836,Kunal Gupta,Cleaner,49.59
+STAFF1837,Meera Iyer,Manager,61.63
+STAFF1838,Vivaan Malhotra,Waiter,67.94
+STAFF1839,Reyansh Singh,Hostess,71.15
+STAFF1840,Anaya Chopra,Manager,78.57
+STAFF1841,Kunal Singh,Waiter,99.32
+STAFF1842,Kunal Malhotra,Senior Waiter,75.86
+STAFF1843,Neha Pillai,Hostess,96.67
+STAFF1844,Diya Iyer,Waiter,64.35
+STAFF1845,Meera Yadav,Hostess,61.1
+STAFF1846,Diya Verma,Manager,99.14
+STAFF1847,Aarav Verma,Manager,57.86
+STAFF1848,Kunal Malhotra,Waiter,61.51
+STAFF1849,Arjun Mehta,Senior Waiter,94.29
+STAFF1850,Priya Khan,Head Chef,98.48
+STAFF1851,Rakesh Joshi,Senior Waiter,65.81
+STAFF1852,Rahul Malhotra,Delivery Staff,95.68
+STAFF1853,Rahul Iyer,Line Cook,41.33
+STAFF1854,Meera Chopra,Hostess,52.27
+STAFF1855,Kiara Verma,Manager,53.37
+STAFF1856,Kiara Iyer,Pastry Chef,91.25
+STAFF1857,Kabir Joshi,Cleaner,90.65
+STAFF1858,Krishna Singh,Cashier,70.67
+STAFF1859,Ishaan Ghosh,Line Cook,79.77
+STAFF1860,Arjun Bose,Floor Supervisor,63.15
+STAFF1861,Aarav Gupta,Head Chef,54.31
+STAFF1862,Kunal Mehta,Bartender,81.42
+STAFF1863,Aman Singh,Floor Supervisor,77.06
+STAFF1864,Arjun Kulkarni,Pastry Chef,73.75
+STAFF1865,Krishna Chopra,Floor Supervisor,42.87
+STAFF1866,Rakesh Singh,Cashier,96.73
+STAFF1867,Tara Ghosh,Delivery Staff,77.6
+STAFF1868,Diya Joshi,Floor Supervisor,82.72
+STAFF1869,Kiara Kulkarni,Waiter,63.54
+STAFF1870,Aman Patel,Sous Chef,48.3
+STAFF1871,Navya Mehta,Pastry Chef,72.12
+STAFF1872,Diya Singh,Delivery Staff,57.9
+STAFF1873,Aditya Bose,Line Cook,50.37
+STAFF1874,Sneha Desai,Head Chef,71.07
+STAFF1875,Vivaan Kulkarni,Cleaner,99.28
+STAFF1876,Aditya Patel,Sous Chef,81.02
+STAFF1877,Arjun Singh,Delivery Staff,45.1
+STAFF1878,Pooja Sharma,Waiter,48.94
+STAFF1879,Kiara Nair,Hostess,69.97
+STAFF1880,Navya Bose,Waiter,52.37
+STAFF1881,Simran Kapoor,Sous Chef,73.79
+STAFF1882,Reyansh Nair,Senior Waiter,90.64
+STAFF1883,Neha Sharma,Delivery Staff,49.82
+STAFF1884,Meera Mehta,Floor Supervisor,90.08
+STAFF1885,Aarav Patel,Senior Waiter,49.6
+STAFF1886,Reyansh Gupta,Manager,84.68
+STAFF1887,Simran Ghosh,Cleaner,82.69
+STAFF1888,Aarav Verma,Delivery Staff,96.45
+STAFF1889,Ishaan Gupta,Line Cook,63.45
+STAFF1890,Aditya Kapoor,Assistant Manager,65.71
+STAFF1891,Saanvi Kapoor,Manager,91.77
+STAFF1892,Kabir Yadav,Head Chef,77.79
+STAFF1893,Krishna Verma,Line Cook,48.74
+STAFF1894,Krishna Pillai,Floor Supervisor,44.21
+STAFF1895,Sneha Bose,Cashier,47.38
+STAFF1896,Kiara Malhotra,Pastry Chef,81.59
+STAFF1897,Aditya Reddy,Delivery Staff,95.18
+STAFF1898,Arjun Gupta,Sous Chef,40.65
+STAFF1899,Aditya Joshi,Assistant Manager,97.89
+STAFF1900,Saanvi Pillai,Pastry Chef,40.22
+STAFF1901,Neha Patel,Floor Supervisor,93.24
+STAFF1902,Anaya Kulkarni,Delivery Staff,93.6
+STAFF1903,Nikhil Khan,Waiter,56.86
+STAFF1904,Reyansh Gupta,Cashier,61.83
+STAFF1905,Kabir Yadav,Line Cook,56.9
+STAFF1906,Pooja Desai,Head Chef,57.86
+STAFF1907,Kabir Yadav,Assistant Manager,85.87
+STAFF1908,Neha Joshi,Pastry Chef,69.53
+STAFF1909,Krishna Khan,Head Chef,58.44
+STAFF1910,Diya Reddy,Waiter,53.46
+STAFF1911,Rahul Khan,Sous Chef,86.79
+STAFF1912,Neha Malhotra,Assistant Manager,89.89
+STAFF1913,Arjun Bose,Waiter,41.53
+STAFF1914,Aarav Pillai,Waiter,60.53
+STAFF1915,Reyansh Singh,Head Chef,93.39
+STAFF1916,Nikhil Singh,Head Chef,49.0
+STAFF1917,Arjun Singh,Sous Chef,46.54
+STAFF1918,Aisha Malhotra,Hostess,72.68
+STAFF1919,Neha Verma,Line Cook,48.18
+STAFF1920,Sneha Nair,Head Chef,76.41
+STAFF1921,Meera Singh,Hostess,71.28
+STAFF1922,Aisha Verma,Bartender,44.93
+STAFF1923,Krishna Patel,Bartender,75.89
+STAFF1924,Sneha Desai,Hostess,69.58
+STAFF1925,Sneha Singh,Cashier,46.33
+STAFF1926,Saanvi Kapoor,Assistant Manager,98.73
+STAFF1927,Nikhil Mehta,Waiter,46.36
+STAFF1928,Neha Kulkarni,Line Cook,94.37
+STAFF1929,Riya Singh,Senior Waiter,62.11
+STAFF1930,Kabir Gupta,Manager,89.53
+STAFF1931,Saanvi Pillai,Delivery Staff,44.1
+STAFF1932,Pooja Malhotra,Assistant Manager,50.8
+STAFF1933,Rohan Kulkarni,Head Chef,82.01
+STAFF1934,Simran Sharma,Waiter,63.83
+STAFF1935,Saanvi Patel,Bartender,65.97
+STAFF1936,Meera Pillai,Waiter,66.29
+STAFF1937,Neha Patel,Senior Waiter,75.24
+STAFF1938,Aisha Bose,Cleaner,69.01
+STAFF1939,Tara Sharma,Sous Chef,88.71
+STAFF1940,Diya Iyer,Delivery Staff,57.13
+STAFF1941,Kabir Kapoor,Waiter,52.44
+STAFF1942,Meera Nair,Assistant Manager,42.93
+STAFF1943,Sneha Reddy,Hostess,51.4
+STAFF1944,Anaya Khan,Waiter,47.54
+STAFF1945,Krishna Verma,Sous Chef,41.33
+STAFF1946,Pooja Patel,Cashier,51.63
+STAFF1947,Arjun Bose,Head Chef,88.02
+STAFF1948,Aditya Patel,Manager,42.75
+STAFF1949,Saanvi Sharma,Cleaner,97.51
+STAFF1950,Navya Desai,Floor Supervisor,86.25
+STAFF1951,Ishaan Pillai,Floor Supervisor,53.68
+STAFF1952,Nikhil Desai,Pastry Chef,42.12
+STAFF1953,Navya Verma,Hostess,65.16
+STAFF1954,Kunal Kulkarni,Delivery Staff,54.53
+STAFF1955,Aman Bose,Bartender,56.14
+STAFF1956,Rakesh Chopra,Hostess,72.23
+STAFF1957,Meera Gupta,Manager,65.79
+STAFF1958,Sneha Nair,Line Cook,80.95
+STAFF1959,Kiara Desai,Cleaner,82.92
+STAFF1960,Aman Sharma,Sous Chef,55.58
+STAFF1961,Nikhil Patel,Senior Waiter,63.66
+STAFF1962,Krishna Singh,Manager,90.95
+STAFF1963,Arjun Reddy,Waiter,58.41
+STAFF1964,Aarav Patel,Pastry Chef,54.0
+STAFF1965,Vivaan Reddy,Sous Chef,91.41
+STAFF1966,Rohan Patel,Cleaner,93.74
+STAFF1967,Priya Bose,Sous Chef,88.88
+STAFF1968,Rahul Yadav,Line Cook,52.59
+STAFF1969,Nikhil Ghosh,Line Cook,79.6
+STAFF1970,Sneha Mehta,Cashier,76.53
+STAFF1971,Pooja Khan,Bartender,58.1
+STAFF1972,Neha Kulkarni,Bartender,52.42
+STAFF1973,Saanvi Chopra,Pastry Chef,88.94
+STAFF1974,Krishna Chopra,Waiter,87.31
+STAFF1975,Krishna Gupta,Senior Waiter,84.64
+STAFF1976,Kiara Yadav,Head Chef,66.05
+STAFF1977,Kiara Verma,Floor Supervisor,87.94
+STAFF1978,Meera Bose,Manager,49.38
+STAFF1979,Anaya Bose,Senior Waiter,87.95
+STAFF1980,Sneha Chopra,Line Cook,99.7
+STAFF1981,Rakesh Khan,Sous Chef,64.02
+STAFF1982,Saanvi Nair,Cashier,85.35
+STAFF1983,Aman Kulkarni,Floor Supervisor,58.26
+STAFF1984,Rahul Khan,Manager,63.15
+STAFF1985,Pooja Joshi,Head Chef,54.17
+STAFF1986,Rohan Singh,Bartender,69.13
+STAFF1987,Ishaan Sharma,Cleaner,54.1
+STAFF1988,Ishaan Patel,Cleaner,59.51
+STAFF1989,Aarav Desai,Hostess,64.51
+STAFF1990,Saanvi Mehta,Hostess,99.39
+STAFF1991,Aisha Patel,Head Chef,83.69
+STAFF1992,Aarav Khan,Line Cook,86.34
+STAFF1993,Ira Reddy,Bartender,74.34
+STAFF1994,Arjun Iyer,Head Chef,62.99
+STAFF1995,Rakesh Kulkarni,Floor Supervisor,70.25
+STAFF1996,Ishaan Singh,Senior Waiter,47.47
+STAFF1997,Pooja Kulkarni,Waiter,44.48
+STAFF1998,Diya Pillai,Waiter,79.14
+STAFF1999,Aarav Kapoor,Cashier,82.13
+STAFF2000,Diya Patel,Delivery Staff,69.84

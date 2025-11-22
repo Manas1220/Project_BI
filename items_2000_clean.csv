@@ -1,0 +1,2001 @@
+item_id,Item_Name,category,price,cost,profit_margin
+ITEM1,Value Indian Thali Combo,Combo,350.0,238.0,32.0
+ITEM2,Double Scoop Red Velvet Pastry,Dessert,125.0,81.0,35.2
+ITEM3,Spicy Coleslaw,Side,158.0,106.0,32.91
+ITEM4,Signature Tiramisu Jar,Dessert,159.0,67.0,57.86
+ITEM5,Tandoori Veg Kebab Platter,Starter,210.0,122.0,41.9
+ITEM6,Large Herbal Tea,Beverage,248.0,166.0,33.06
+ITEM7,Family Pack Red Velvet Pastry,Dessert,141.0,64.0,54.61
+ITEM8,Large Fresh Lime Soda,Beverage,239.0,110.0,53.97
+ITEM9,Tandoori Tandoori Momos,Starter,238.0,100.0,57.98
+ITEM10,Party Pack Veg Spring Rolls,Starter,290.0,131.0,54.83
+ITEM11,Chef Special Stuffed Paratha Platter,Main Course,333.0,144.0,56.76
+ITEM12,Crispy Veg Kebab Platter,Starter,363.0,132.0,63.64
+ITEM13,Regular Cheese Balls,Starter,240.0,132.0,45.0
+ITEM14,Jumbo Pasta Arrabiata,Main Course,532.0,352.0,33.83
+ITEM15,Jumbo Dal Makhani with Rice,Main Course,387.0,266.0,31.27
+ITEM16,Tandoori Paneer Tikka,Starter,302.0,140.0,53.64
+ITEM17,Large Espresso Shot,Beverage,131.0,82.0,37.4
+ITEM18,Family Pack Indian Thali Combo,Combo,535.0,318.0,40.56
+ITEM19,Cheesy Peri Peri Fries,Side,235.0,156.0,33.62
+ITEM20,Jumbo Chicken Biryani,Main Course,276.0,160.0,42.03
+ITEM21,Family Pack Pasta Arrabiata,Main Course,327.0,182.0,44.34
+ITEM22,Regular Peri Peri Fries,Side,142.0,51.0,64.08
+ITEM23,Regular Paneer Tikka,Starter,307.0,190.0,38.11
+ITEM24,Large Orange Juice,Beverage,179.0,114.0,36.31
+ITEM25,Family Pack Gulab Jamun,Dessert,273.0,114.0,58.24
+ITEM26,Spicy Cheesy Garlic Bread,Side,214.0,76.0,64.49
+ITEM27,Family Pack Red Velvet Pastry,Dessert,202.0,139.0,31.19
+ITEM28,Large Cheesy Garlic Bread,Side,214.0,123.0,42.52
+ITEM29,Regular BBQ Chicken Pizza,Main Course,505.0,258.0,48.91
+ITEM30,Large Indian Thali Combo,Combo,586.0,279.0,52.39
+ITEM31,Family Pack Veg Lasagna,Main Course,457.0,206.0,54.92
+ITEM32,Crispy Crispy Corn,Starter,366.0,204.0,44.26
+ITEM33,Large Mojito,Beverage,236.0,126.0,46.61
+ITEM34,Cheesy Butter Naan,Side,179.0,66.0,63.13
+ITEM35,Spicy Sauteed Veggies,Side,171.0,78.0,54.39
+ITEM36,Regular Onion Rings,Side,248.0,89.0,64.11
+ITEM37,Party Pack Cheese Balls,Starter,392.0,166.0,57.65
+ITEM38,Premium Burger Fries Combo,Combo,376.0,254.0,32.45
+ITEM39,Large Masala Chai,Beverage,177.0,107.0,39.55
+ITEM40,Family Pack Gulab Jamun,Dessert,308.0,189.0,38.64
+ITEM41,Regular Garlic Bread Sticks,Starter,223.0,119.0,46.64
+ITEM42,Classic Butter Naan,Side,206.0,89.0,56.8
+ITEM43,Chef Special Veg Burger Meal,Main Course,373.0,190.0,49.06
+ITEM44,Mint Salted Lassi,Beverage,122.0,82.0,32.79
+ITEM45,Mini Tiramisu Jar,Dessert,196.0,95.0,51.53
+ITEM46,Premium Soup Salad Combo,Combo,617.0,231.0,62.56
+ITEM47,Regular BBQ Chicken Pizza,Main Course,528.0,338.0,35.98
+ITEM48,Classic Cold Coffee,Beverage,145.0,68.0,53.1
+ITEM49,Double Scoop Rasmalai,Dessert,258.0,103.0,60.08
+ITEM50,Mini Brownie with Ice Cream,Dessert,370.0,170.0,54.05
+ITEM51,Double Scoop Mousse Cup,Dessert,130.0,76.0,41.54
+ITEM52,Large Soup Salad Combo,Combo,619.0,424.0,31.5
+ITEM53,Mini Ice Cream Sundae,Dessert,243.0,139.0,42.8
+ITEM54,Cheesy French Fries,Side,148.0,99.0,33.11
+ITEM55,Classic Herbal Tea,Beverage,256.0,132.0,48.44
+ITEM56,Large Cappuccino,Beverage,223.0,108.0,51.57
+ITEM57,Family Pack Starter Platter Combo,Combo,402.0,202.0,49.75
+ITEM58,Classic Herb Rice,Side,168.0,94.0,44.05
+ITEM59,Classic Herb Rice,Side,216.0,144.0,33.33
+ITEM60,Regular Biryani Raita Combo,Combo,497.0,174.0,64.99
+ITEM61,Large Hot Coffee,Beverage,79.0,38.0,51.9
+ITEM62,Family Pack Gulab Jamun,Dessert,368.0,223.0,39.4
+ITEM63,Chef Special Pasta Alfredo,Main Course,311.0,167.0,46.3
+ITEM64,Classic Cheesy Garlic Bread,Side,212.0,132.0,37.74
+ITEM65,Mint Buttermilk,Beverage,94.0,48.0,48.94
+ITEM66,Crispy Chicken Wings,Starter,400.0,170.0,57.5
+ITEM67,Classic Orange Juice,Beverage,159.0,81.0,49.06
+ITEM68,Double Scoop Fruit Custard,Dessert,285.0,186.0,34.74
+ITEM69,Value Soup Salad Combo,Combo,477.0,183.0,61.64
+ITEM70,Regular Veg Kebab Platter,Starter,281.0,115.0,59.07
+ITEM71,Single Scoop Tiramisu Jar,Dessert,186.0,87.0,53.23
+ITEM72,Classic Tandoori Roti,Side,236.0,142.0,39.83
+ITEM73,Chef Special BBQ Chicken Pizza,Main Course,364.0,154.0,57.69
+ITEM74,Regular Tandoori Momos,Starter,346.0,194.0,43.93
+ITEM75,Cheesy Peri Peri Fries,Side,171.0,81.0,52.63
+ITEM76,Double Scoop Chocolate Brownie,Dessert,227.0,154.0,32.16
+ITEM77,Classic Chicken Tikka,Starter,316.0,133.0,57.91
+ITEM78,Regular Garlic Bread Sticks,Starter,222.0,100.0,54.95
+ITEM79,Large Sweet Lassi,Beverage,163.0,65.0,60.12
+ITEM80,Large Sauteed Veggies,Side,211.0,83.0,60.66
+ITEM81,Value Indian Thali Combo,Combo,359.0,226.0,37.05
+ITEM82,Classic Chicken Wings,Starter,155.0,74.0,52.26
+ITEM83,Regular Margherita Pizza,Main Course,230.0,116.0,49.57
+ITEM84,Chef Special Grilled Chicken Steak,Main Course,544.0,303.0,44.3
+ITEM85,Large Sweet Lassi,Beverage,168.0,115.0,31.55
+ITEM86,Party Pack Masala Nachos,Starter,203.0,105.0,48.28
+ITEM87,Lemon Buttermilk,Beverage,241.0,164.0,31.95
+ITEM88,Large Hot Coffee,Beverage,240.0,106.0,55.83
+ITEM89,Regular Hot Coffee,Beverage,137.0,93.0,32.12
+ITEM90,Family Pack Pizza Garlic Bread Combo,Combo,521.0,229.0,56.05
+ITEM91,Classic Chicken Tikka,Starter,176.0,92.0,47.73
+ITEM92,Tandoori Garlic Bread Sticks,Starter,297.0,148.0,50.17
+ITEM93,Mini Chocolate Brownie,Dessert,263.0,173.0,34.22
+ITEM94,Lemon Masala Chai,Beverage,189.0,101.0,46.56
+ITEM95,Mint Cold Coffee,Beverage,156.0,87.0,44.23
+ITEM96,Mint Espresso Shot,Beverage,106.0,42.0,60.38
+ITEM97,Large Orange Juice,Beverage,230.0,90.0,60.87
+ITEM98,Large Veg Lasagna,Main Course,353.0,206.0,41.64
+ITEM99,Classic Tandoori Momos,Starter,346.0,163.0,52.89
+ITEM100,Mint Cold Coffee,Beverage,120.0,43.0,64.17
+ITEM101,Tandoori Paneer Tikka,Starter,331.0,213.0,35.65
+ITEM102,Cheesy Butter Naan,Side,127.0,70.0,44.88
+ITEM103,Mint Green Tea,Beverage,115.0,46.0,60.0
+ITEM104,Tandoori Chicken Tikka,Starter,411.0,270.0,34.31
+ITEM105,Regular Pizza Garlic Bread Combo,Combo,352.0,189.0,46.31
+ITEM106,Double Scoop Tiramisu Jar,Dessert,159.0,65.0,59.12
+ITEM107,Large Buttermilk,Beverage,164.0,57.0,65.24
+ITEM108,Classic Tandoori Roti,Side,201.0,88.0,56.22
+ITEM109,Lemon Salted Lassi,Beverage,141.0,53.0,62.41
+ITEM110,Classic Garlic Bread Sticks,Starter,224.0,78.0,65.18
+ITEM111,Value Burger Fries Combo,Combo,425.0,173.0,59.29
+ITEM112,Family Pack BBQ Chicken Pizza,Main Course,304.0,163.0,46.38
+ITEM113,Premium Burger Fries Combo,Combo,527.0,290.0,44.97
+ITEM114,Regular Margherita Pizza,Main Course,446.0,266.0,40.36
+ITEM115,Family Pack Biryani Raita Combo,Combo,477.0,319.0,33.12
+ITEM116,Classic Green Tea,Beverage,153.0,99.0,35.29
+ITEM117,Regular Veg Burger Meal,Main Course,282.0,129.0,54.26
+ITEM118,Crispy Paneer Tikka,Starter,228.0,82.0,64.04
+ITEM119,Regular Biryani Raita Combo,Combo,446.0,301.0,32.51
+ITEM120,Party Pack Cheese Balls,Starter,280.0,195.0,30.36
+ITEM121,Jumbo Veg Burger Meal,Main Course,400.0,187.0,53.25
+ITEM122,Mint Espresso Shot,Beverage,84.0,32.0,61.9
+ITEM123,Value Pasta Garlic Bread Combo,Combo,457.0,311.0,31.95
+ITEM124,Party Pack Veg Spring Rolls,Starter,307.0,141.0,54.07
+ITEM125,Classic Green Tea,Beverage,186.0,108.0,41.94
+ITEM126,Large Tandoori Roti,Side,218.0,126.0,42.2
+ITEM127,Value Pasta Garlic Bread Combo,Combo,517.0,339.0,34.43
+ITEM128,Spicy Butter Naan,Side,222.0,91.0,59.01
+ITEM129,Classic Veg Spring Rolls,Starter,153.0,99.0,35.29
+ITEM130,Classic Cheesy Garlic Bread,Side,182.0,105.0,42.31
+ITEM131,Large Herb Rice,Side,143.0,59.0,58.74
+ITEM132,Large Salted Lassi,Beverage,236.0,141.0,40.25
+ITEM133,Regular Coleslaw,Side,120.0,81.0,32.5
+ITEM134,Classic Latte,Beverage,228.0,153.0,32.89
+ITEM135,Large Pasta Alfredo,Main Course,241.0,108.0,55.19
+ITEM136,Premium Starter Platter Combo,Combo,630.0,318.0,49.52
+ITEM137,Cheesy Peri Peri Fries,Side,229.0,114.0,50.22
+ITEM138,Regular French Fries,Side,130.0,83.0,36.15
+ITEM139,Cheesy Butter Naan,Side,141.0,54.0,61.7
+ITEM140,Classic Coleslaw,Side,176.0,111.0,36.93
+ITEM141,Family Pack Veg Burger Meal,Main Course,371.0,233.0,37.2
+ITEM142,Family Pack Pasta Alfredo,Main Course,498.0,292.0,41.37
+ITEM143,Party Pack Bruschetta,Starter,164.0,113.0,31.1
+ITEM144,Chef Special Chicken Biryani,Main Course,459.0,290.0,36.82
+ITEM145,Jumbo Stuffed Paratha Platter,Main Course,331.0,171.0,48.34
+ITEM146,Large French Fries,Side,242.0,151.0,37.6
+ITEM147,Signature Red Velvet Pastry,Dessert,170.0,104.0,38.82
+ITEM148,Signature Ice Cream Sundae,Dessert,166.0,82.0,50.6
+ITEM149,Family Pack Pasta Garlic Bread Combo,Combo,598.0,259.0,56.69
+ITEM150,Large Burger Fries Combo,Combo,457.0,225.0,50.77
+ITEM151,Large Veg Biryani,Main Course,454.0,271.0,40.31
+ITEM152,Tandoori Bruschetta,Starter,297.0,115.0,61.28
+ITEM153,Family Pack Farmhouse Pizza,Main Course,359.0,179.0,50.14
+ITEM154,Double Scoop Hot Chocolate Fudge,Dessert,249.0,171.0,31.33
+ITEM155,Cheesy Mashed Potatoes,Side,128.0,70.0,45.31
+ITEM156,Regular Green Salad,Side,146.0,77.0,47.26
+ITEM157,Regular Hummus with Pita,Starter,279.0,135.0,51.61
+ITEM158,Signature Fruit Custard,Dessert,332.0,166.0,50.0
+ITEM159,Classic Watermelon Cooler,Beverage,203.0,129.0,36.45
+ITEM160,Tandoori Cheese Balls,Starter,245.0,116.0,52.65
+ITEM161,Premium Pasta Garlic Bread Combo,Combo,475.0,314.0,33.89
+ITEM162,Regular Tandoori Roti,Side,239.0,100.0,58.16
+ITEM163,Large Watermelon Cooler,Beverage,110.0,72.0,34.55
+ITEM164,Tandoori Crispy Corn,Starter,268.0,125.0,53.36
+ITEM165,Party Pack Crispy Corn,Starter,193.0,68.0,64.77
+ITEM166,Regular Dal Makhani with Rice,Main Course,287.0,139.0,51.57
+ITEM167,Classic Cheese Balls,Starter,260.0,104.0,60.0
+ITEM168,Lemon Cold Coffee,Beverage,126.0,84.0,33.33
+ITEM169,Tandoori Cheese Balls,Starter,259.0,120.0,53.67
+ITEM170,Regular Veg Lasagna,Main Course,465.0,194.0,58.28
+ITEM171,Premium Biryani Raita Combo,Combo,458.0,241.0,47.38
+ITEM172,Regular Veg Spring Rolls,Starter,303.0,117.0,61.39
+ITEM173,Family Pack Fruit Custard,Dessert,344.0,224.0,34.88
+ITEM174,Large Starter Platter Combo,Combo,597.0,280.0,53.1
+ITEM175,Double Scoop Fruit Custard,Dessert,290.0,163.0,43.79
+ITEM176,Mini Cheesecake Slice,Dessert,335.0,117.0,65.07
+ITEM177,Regular Indian Thali Combo,Combo,535.0,325.0,39.25
+ITEM178,Party Pack Hummus with Pita,Starter,389.0,245.0,37.02
+ITEM179,Classic Masala Chai,Beverage,104.0,44.0,57.69
+ITEM180,Mini Fruit Custard,Dessert,170.0,95.0,44.12
+ITEM181,Lemon Salted Lassi,Beverage,187.0,109.0,41.71
+ITEM182,Classic Chicken Tikka,Starter,361.0,227.0,37.12
+ITEM183,Crispy Bruschetta,Starter,323.0,114.0,64.71
+ITEM184,Classic Hot Coffee,Beverage,244.0,104.0,57.38
+ITEM185,Lemon Sweet Lassi,Beverage,213.0,103.0,51.64
+ITEM186,Family Pack Cheesecake Slice,Dessert,189.0,74.0,60.85
+ITEM187,Spicy Cheesy Garlic Bread,Side,181.0,95.0,47.51
+ITEM188,Large Paneer Butter Masala,Main Course,346.0,177.0,48.84
+ITEM189,Large Masala Chai,Beverage,84.0,47.0,44.05
+ITEM190,Mini Gulab Jamun,Dessert,207.0,95.0,54.11
+ITEM191,Lemon Espresso Shot,Beverage,208.0,143.0,31.25
+ITEM192,Regular Coffee Dessert Combo,Combo,615.0,289.0,53.01
+ITEM193,Signature Chocolate Brownie,Dessert,212.0,86.0,59.43
+ITEM194,Single Scoop Tiramisu Jar,Dessert,283.0,118.0,58.3
+ITEM195,Large Mojito,Beverage,225.0,131.0,41.78
+ITEM196,Crispy Hummus with Pita,Starter,323.0,138.0,57.28
+ITEM197,Large Lemon Iced Tea,Beverage,79.0,31.0,60.76
+ITEM198,Regular Tandoori Momos,Starter,321.0,205.0,36.14
+ITEM199,Classic Green Tea,Beverage,176.0,78.0,55.68
+ITEM200,Mint Green Tea,Beverage,135.0,51.0,62.22
+ITEM201,Large Latte,Beverage,241.0,120.0,50.21
+ITEM202,Regular Soup Salad Combo,Combo,360.0,159.0,55.83
+ITEM203,Classic Cappuccino,Beverage,189.0,129.0,31.75
+ITEM204,Family Pack Margherita Pizza,Main Course,320.0,187.0,41.56
+ITEM205,Family Pack Chicken Biryani,Main Course,288.0,187.0,35.07
+ITEM206,Regular Coleslaw,Side,203.0,134.0,33.99
+ITEM207,Spicy Tandoori Roti,Side,209.0,78.0,62.68
+ITEM208,Premium Biryani Raita Combo,Combo,482.0,274.0,43.15
+ITEM209,Large Chicken Burger Meal,Main Course,484.0,330.0,31.82
+ITEM210,Regular Grilled Chicken Steak,Main Course,475.0,293.0,38.32
+ITEM211,Large French Fries,Side,239.0,118.0,50.63
+ITEM212,Classic Hummus with Pita,Starter,286.0,135.0,52.8
+ITEM213,Double Scoop Fruit Custard,Dessert,238.0,158.0,33.61
+ITEM214,Premium Pasta Garlic Bread Combo,Combo,599.0,391.0,34.72
+ITEM215,Classic Veg Kebab Platter,Starter,204.0,96.0,52.94
+ITEM216,Regular Coffee Dessert Combo,Combo,491.0,311.0,36.66
+ITEM217,Large Butter Naan,Side,247.0,98.0,60.32
+ITEM218,Regular Bruschetta,Starter,295.0,116.0,60.68
+ITEM219,Large Salted Lassi,Beverage,138.0,49.0,64.49
+ITEM220,Spicy Peri Peri Fries,Side,224.0,84.0,62.5
+ITEM221,Signature Hot Chocolate Fudge,Dessert,210.0,102.0,51.43
+ITEM222,Signature Gulab Jamun,Dessert,269.0,186.0,30.86
+ITEM223,Regular Peri Peri Fries,Side,250.0,130.0,48.0
+ITEM224,Mint Masala Chai,Beverage,230.0,141.0,38.7
+ITEM225,Family Pack Margherita Pizza,Main Course,274.0,186.0,32.12
+ITEM226,Lemon Masala Chai,Beverage,255.0,161.0,36.86
+ITEM227,Mint Cappuccino,Beverage,99.0,51.0,48.48
+ITEM228,Double Scoop Chocolate Brownie,Dessert,375.0,241.0,35.73
+ITEM229,Regular Sandwich Fries Combo,Combo,613.0,352.0,42.58
+ITEM230,Regular Veg Kebab Platter,Starter,314.0,182.0,42.04
+ITEM231,Regular Soup Salad Combo,Combo,528.0,251.0,52.46
+ITEM232,Regular Hummus with Pita,Starter,374.0,183.0,51.07
+ITEM233,Classic Chicken Tikka,Starter,302.0,170.0,43.71
+ITEM234,Double Scoop Gulab Jamun,Dessert,300.0,149.0,50.33
+ITEM235,Single Scoop Fruit Custard,Dessert,280.0,158.0,43.57
+ITEM236,Regular Pizza Garlic Bread Combo,Combo,531.0,220.0,58.57
+ITEM237,Signature Rasmalai,Dessert,211.0,101.0,52.13
+ITEM238,Family Pack Veg Burger Meal,Main Course,360.0,162.0,55.0
+ITEM239,Premium Biryani Raita Combo,Combo,632.0,412.0,34.81
+ITEM240,Chef Special Chicken Burger Meal,Main Course,466.0,239.0,48.71
+ITEM241,Crispy Chicken Wings,Starter,254.0,145.0,42.91
+ITEM242,Large Latte,Beverage,134.0,72.0,46.27
+ITEM243,Mint Cold Coffee,Beverage,121.0,77.0,36.36
+ITEM244,Mint Mojito,Beverage,122.0,45.0,63.11
+ITEM245,Crispy Hummus with Pita,Starter,344.0,153.0,55.52
+ITEM246,Mint Salted Lassi,Beverage,119.0,52.0,56.3
+ITEM247,Tandoori Masala Nachos,Starter,168.0,65.0,61.31
+ITEM248,Single Scoop Tiramisu Jar,Dessert,178.0,92.0,48.31
+ITEM249,Spicy French Fries,Side,239.0,102.0,57.32
+ITEM250,Value Sandwich Fries Combo,Combo,637.0,409.0,35.79
+ITEM251,Regular Crispy Corn,Starter,324.0,224.0,30.86
+ITEM252,Jumbo Stuffed Paratha Platter,Main Course,435.0,212.0,51.26
+ITEM253,Tandoori Veg Spring Rolls,Starter,322.0,143.0,55.59
+ITEM254,Cheesy French Fries,Side,224.0,78.0,65.18
+ITEM255,Mini Ice Cream Sundae,Dessert,225.0,129.0,42.67
+ITEM256,Jumbo Veg Burger Meal,Main Course,549.0,315.0,42.62
+ITEM257,Premium Biryani Raita Combo,Combo,500.0,237.0,52.6
+ITEM258,Regular Garlic Bread Sticks,Starter,419.0,258.0,38.42
+ITEM259,Signature Red Velvet Pastry,Dessert,211.0,79.0,62.56
+ITEM260,Spicy Herb Rice,Side,122.0,46.0,62.3
+ITEM261,Spicy Peri Peri Fries,Side,171.0,108.0,36.84
+ITEM262,Classic Mashed Potatoes,Side,228.0,103.0,54.82
+ITEM263,Large Herbal Tea,Beverage,190.0,115.0,39.47
+ITEM264,Regular Cappuccino,Beverage,193.0,123.0,36.27
+ITEM265,Tandoori Garlic Bread Sticks,Starter,258.0,127.0,50.78
+ITEM266,Regular Onion Rings,Side,179.0,90.0,49.72
+ITEM267,Premium Pizza Garlic Bread Combo,Combo,536.0,205.0,61.75
+ITEM268,Chef Special Veg Lasagna,Main Course,522.0,266.0,49.04
+ITEM269,Family Pack Burger Fries Combo,Combo,573.0,283.0,50.61
+ITEM270,Regular Peri Peri Fries,Side,194.0,120.0,38.14
+ITEM271,Regular Biryani Raita Combo,Combo,477.0,329.0,31.03
+ITEM272,Large Veg Lasagna,Main Course,346.0,140.0,59.54
+ITEM273,Family Pack Chicken Biryani,Main Course,284.0,175.0,38.38
+ITEM274,Jumbo Pasta Arrabiata,Main Course,295.0,195.0,33.9
+ITEM275,Crispy Veg Kebab Platter,Starter,165.0,88.0,46.67
+ITEM276,Large Grilled Chicken Steak,Main Course,545.0,339.0,37.8
+ITEM277,Large Sauteed Veggies,Side,142.0,50.0,64.79
+ITEM278,Regular Cold Coffee,Beverage,80.0,52.0,35.0
+ITEM279,Double Scoop Tiramisu Jar,Dessert,286.0,118.0,58.74
+ITEM280,Value Pizza Garlic Bread Combo,Combo,380.0,246.0,35.26
+ITEM281,Large Green Salad,Side,132.0,74.0,43.94
+ITEM282,Large Coffee Dessert Combo,Combo,490.0,200.0,59.18
+ITEM283,Family Pack Pasta Alfredo,Main Course,382.0,214.0,43.98
+ITEM284,Tandoori Paneer Tikka,Starter,258.0,103.0,60.08
+ITEM285,Mini Mousse Cup,Dessert,267.0,102.0,61.8
+ITEM286,Mini Brownie with Ice Cream,Dessert,206.0,75.0,63.59
+ITEM287,Single Scoop Brownie with Ice Cream,Dessert,224.0,125.0,44.2
+ITEM288,Family Pack Ice Cream Sundae,Dessert,208.0,106.0,49.04
+ITEM289,Large Buttermilk,Beverage,243.0,96.0,60.49
+ITEM290,Double Scoop Mousse Cup,Dessert,254.0,108.0,57.48
+ITEM291,Crispy Chicken Wings,Starter,274.0,122.0,55.47
+ITEM292,Jumbo Veg Lasagna,Main Course,474.0,254.0,46.41
+ITEM293,Classic Onion Rings,Side,150.0,58.0,61.33
+ITEM294,Crispy Veg Spring Rolls,Starter,331.0,142.0,57.1
+ITEM295,Premium Starter Platter Combo,Combo,602.0,382.0,36.54
+ITEM296,Family Pack Sandwich Fries Combo,Combo,459.0,283.0,38.34
+ITEM297,Tandoori Chicken Wings,Starter,233.0,82.0,64.81
+ITEM298,Mini Tiramisu Jar,Dessert,327.0,161.0,50.76
+ITEM299,Chef Special Dal Makhani with Rice,Main Course,295.0,124.0,57.97
+ITEM300,Lemon Buttermilk,Beverage,135.0,92.0,31.85
+ITEM301,Party Pack Chicken Tikka,Starter,292.0,202.0,30.82
+ITEM302,Mint Latte,Beverage,167.0,82.0,50.9
+ITEM303,Premium Burger Fries Combo,Combo,563.0,301.0,46.54
+ITEM304,Mint Lemon Iced Tea,Beverage,239.0,155.0,35.15
+ITEM305,Large Pizza Garlic Bread Combo,Combo,540.0,366.0,32.22
+ITEM306,Lemon Lemon Iced Tea,Beverage,200.0,123.0,38.5
+ITEM307,Value Indian Thali Combo,Combo,488.0,187.0,61.68
+ITEM308,Classic Crispy Corn,Starter,297.0,109.0,63.3
+ITEM309,Value Coffee Dessert Combo,Combo,406.0,255.0,37.19
+ITEM310,Tandoori Garlic Bread Sticks,Starter,293.0,165.0,43.69
+ITEM311,Regular Cheese Balls,Starter,192.0,76.0,60.42
+ITEM312,Mint Espresso Shot,Beverage,197.0,86.0,56.35
+ITEM313,Value Pasta Garlic Bread Combo,Combo,631.0,344.0,45.48
+ITEM314,Crispy Tandoori Momos,Starter,375.0,149.0,60.27
+ITEM315,Tandoori Hummus with Pita,Starter,266.0,180.0,32.33
+ITEM316,Large Coffee Dessert Combo,Combo,402.0,162.0,59.7
+ITEM317,Value Biryani Raita Combo,Combo,596.0,300.0,49.66
+ITEM318,Double Scoop Red Velvet Pastry,Dessert,358.0,202.0,43.58
+ITEM319,Regular Starter Platter Combo,Combo,475.0,235.0,50.53
+ITEM320,Party Pack Bruschetta,Starter,367.0,164.0,55.31
+ITEM321,Large Indian Thali Combo,Combo,406.0,277.0,31.77
+ITEM322,Jumbo BBQ Chicken Pizza,Main Course,489.0,219.0,55.21
+ITEM323,Chef Special Grilled Chicken Steak,Main Course,461.0,305.0,33.84
+ITEM324,Large Cheesy Garlic Bread,Side,189.0,76.0,59.79
+ITEM325,Signature Mousse Cup,Dessert,170.0,113.0,33.53
+ITEM326,Classic Cappuccino,Beverage,176.0,63.0,64.2
+ITEM327,Regular Paneer Butter Masala,Main Course,356.0,203.0,42.98
+ITEM328,Large Green Salad,Side,259.0,112.0,56.76
+ITEM329,Mini Cheesecake Slice,Dessert,330.0,186.0,43.64
+ITEM330,Mini Rasmalai,Dessert,183.0,119.0,34.97
+ITEM331,Family Pack Soup Salad Combo,Combo,453.0,246.0,45.7
+ITEM332,Party Pack Veg Kebab Platter,Starter,328.0,211.0,35.67
+ITEM333,Jumbo Chicken Biryani,Main Course,360.0,187.0,48.06
+ITEM334,Family Pack BBQ Chicken Pizza,Main Course,369.0,257.0,30.35
+ITEM335,Single Scoop Gulab Jamun,Dessert,213.0,95.0,55.4
+ITEM336,Regular Starter Platter Combo,Combo,634.0,283.0,55.36
+ITEM337,Value Starter Platter Combo,Combo,453.0,172.0,62.03
+ITEM338,Value Coffee Dessert Combo,Combo,379.0,176.0,53.56
+ITEM339,Spicy French Fries,Side,194.0,125.0,35.57
+ITEM340,Party Pack Bruschetta,Starter,404.0,150.0,62.87
+ITEM341,Regular Chicken Tikka,Starter,384.0,256.0,33.33
+ITEM342,Premium Indian Thali Combo,Combo,482.0,215.0,55.39
+ITEM343,Mint Espresso Shot,Beverage,255.0,109.0,57.25
+ITEM344,Mini Tiramisu Jar,Dessert,360.0,173.0,51.94
+ITEM345,Large Sauteed Veggies,Side,144.0,69.0,52.08
+ITEM346,Signature Rasmalai,Dessert,244.0,131.0,46.31
+ITEM347,Premium Coffee Dessert Combo,Combo,624.0,268.0,57.05
+ITEM348,Regular Veg Spring Rolls,Starter,364.0,226.0,37.91
+ITEM349,Regular Farmhouse Pizza,Main Course,448.0,277.0,38.17
+ITEM350,Regular Cold Coffee,Beverage,192.0,105.0,45.31
+ITEM351,Party Pack Chicken Tikka,Starter,354.0,187.0,47.18
+ITEM352,Large Cappuccino,Beverage,84.0,57.0,32.14
+ITEM353,Regular Pasta Alfredo,Main Course,353.0,240.0,32.01
+ITEM354,Chef Special Veg Burger Meal,Main Course,532.0,279.0,47.56
+ITEM355,Large Pasta Garlic Bread Combo,Combo,400.0,202.0,49.5
+ITEM356,Family Pack Burger Fries Combo,Combo,503.0,234.0,53.48
+ITEM357,Tandoori Veg Spring Rolls,Starter,208.0,144.0,30.77
+ITEM358,Cheesy Sauteed Veggies,Side,182.0,106.0,41.76
+ITEM359,Lemon Lemon Iced Tea,Beverage,76.0,40.0,47.37
+ITEM360,Single Scoop Cheesecake Slice,Dessert,311.0,182.0,41.48
+ITEM361,Family Pack Gulab Jamun,Dessert,218.0,133.0,38.99
+ITEM362,Premium Soup Salad Combo,Combo,355.0,203.0,42.82
+ITEM363,Regular Veg Biryani,Main Course,258.0,129.0,50.0
+ITEM364,Single Scoop Cheesecake Slice,Dessert,159.0,77.0,51.57
+ITEM365,Classic Fresh Lime Soda,Beverage,253.0,171.0,32.41
+ITEM366,Single Scoop Brownie with Ice Cream,Dessert,232.0,86.0,62.93
+ITEM367,Family Pack Chicken Burger Meal,Main Course,470.0,304.0,35.32
+ITEM368,Family Pack Tiramisu Jar,Dessert,131.0,88.0,32.82
+ITEM369,Crispy Tandoori Momos,Starter,359.0,183.0,49.03
+ITEM370,Family Pack Grilled Chicken Steak,Main Course,340.0,220.0,35.29
+ITEM371,Large Mojito,Beverage,77.0,50.0,35.06
+ITEM372,Regular Bruschetta,Starter,158.0,79.0,50.0
+ITEM373,Regular Masala Chai,Beverage,246.0,97.0,60.57
+ITEM374,Regular Farmhouse Pizza,Main Course,548.0,322.0,41.24
+ITEM375,Mini Cheesecake Slice,Dessert,246.0,159.0,35.37
+ITEM376,Large Green Tea,Beverage,97.0,59.0,39.18
+ITEM377,Large Indian Thali Combo,Combo,582.0,245.0,57.9
+ITEM378,Classic Green Tea,Beverage,195.0,97.0,50.26
+ITEM379,Cheesy Green Salad,Side,156.0,88.0,43.59
+ITEM380,Family Pack Pasta Arrabiata,Main Course,271.0,154.0,43.17
+ITEM381,Family Pack Biryani Raita Combo,Combo,597.0,288.0,51.76
+ITEM382,Value Biryani Raita Combo,Combo,625.0,410.0,34.4
+ITEM383,Large Stuffed Paratha Platter,Main Course,246.0,126.0,48.78
+ITEM384,Large Farmhouse Pizza,Main Course,282.0,116.0,58.87
+ITEM385,Classic Orange Juice,Beverage,220.0,120.0,45.45
+ITEM386,Regular Veg Kebab Platter,Starter,371.0,140.0,62.26
+ITEM387,Large Pasta Alfredo,Main Course,274.0,134.0,51.09
+ITEM388,Double Scoop Fruit Custard,Dessert,373.0,217.0,41.82
+ITEM389,Regular Paneer Tikka,Starter,184.0,86.0,53.26
+ITEM390,Premium Starter Platter Combo,Combo,416.0,154.0,62.98
+ITEM391,Lemon Masala Chai,Beverage,168.0,75.0,55.36
+ITEM392,Regular Dal Makhani with Rice,Main Course,232.0,99.0,57.33
+ITEM393,Regular Butter Naan,Side,207.0,115.0,44.44
+ITEM394,Jumbo Margherita Pizza,Main Course,280.0,173.0,38.21
+ITEM395,Regular Herb Rice,Side,247.0,157.0,36.44
+ITEM396,Tandoori Crispy Corn,Starter,171.0,101.0,40.94
+ITEM397,Lemon Mojito,Beverage,155.0,54.0,65.16
+ITEM398,Premium Sandwich Fries Combo,Combo,647.0,285.0,55.95
+ITEM399,Party Pack Garlic Bread Sticks,Starter,343.0,153.0,55.39
+ITEM400,Jumbo Pasta Arrabiata,Main Course,266.0,159.0,40.23
+ITEM401,Family Pack Stuffed Paratha Platter,Main Course,456.0,160.0,64.91
+ITEM402,Tandoori Paneer Tikka,Starter,365.0,214.0,41.37
+ITEM403,Classic Peri Peri Fries,Side,225.0,113.0,49.78
+ITEM404,Regular Bruschetta,Starter,225.0,128.0,43.11
+ITEM405,Premium Starter Platter Combo,Combo,515.0,240.0,53.4
+ITEM406,Cheesy Butter Naan,Side,138.0,51.0,63.04
+ITEM407,Regular Sweet Lassi,Beverage,129.0,63.0,51.16
+ITEM408,Large French Fries,Side,145.0,88.0,39.31
+ITEM409,Jumbo Margherita Pizza,Main Course,509.0,328.0,35.56
+ITEM410,Jumbo Grilled Chicken Steak,Main Course,289.0,105.0,63.67
+ITEM411,Large Cheesy Garlic Bread,Side,220.0,127.0,42.27
+ITEM412,Large Grilled Chicken Steak,Main Course,315.0,175.0,44.44
+ITEM413,Classic Masala Chai,Beverage,172.0,111.0,35.47
+ITEM414,Tandoori Chicken Tikka,Starter,396.0,158.0,60.1
+ITEM415,Large Pasta Garlic Bread Combo,Combo,545.0,248.0,54.5
+ITEM416,Regular Peri Peri Fries,Side,153.0,61.0,60.13
+ITEM417,Family Pack Brownie with Ice Cream,Dessert,156.0,94.0,39.74
+ITEM418,Large Dal Makhani with Rice,Main Course,514.0,231.0,55.06
+ITEM419,Family Pack Veg Lasagna,Main Course,546.0,337.0,38.28
+ITEM420,Party Pack Garlic Bread Sticks,Starter,274.0,158.0,42.34
+ITEM421,Tandoori Cheese Balls,Starter,236.0,99.0,58.05
+ITEM422,Large Peri Peri Fries,Side,151.0,61.0,59.6
+ITEM423,Family Pack Mousse Cup,Dessert,242.0,157.0,35.12
+ITEM424,Regular Pizza Garlic Bread Combo,Combo,513.0,189.0,63.16
+ITEM425,Large Masala Chai,Beverage,161.0,69.0,57.14
+ITEM426,Premium Pasta Garlic Bread Combo,Combo,382.0,139.0,63.61
+ITEM427,Regular Indian Thali Combo,Combo,572.0,261.0,54.37
+ITEM428,Single Scoop Rasmalai,Dessert,186.0,124.0,33.33
+ITEM429,Mini Tiramisu Jar,Dessert,128.0,69.0,46.09
+ITEM430,Signature Brownie with Ice Cream,Dessert,168.0,64.0,61.9
+ITEM431,Regular Salted Lassi,Beverage,187.0,104.0,44.39
+ITEM432,Crispy Chicken Tikka,Starter,166.0,62.0,62.65
+ITEM433,Classic Hot Coffee,Beverage,244.0,116.0,52.46
+ITEM434,Value Pizza Garlic Bread Combo,Combo,549.0,246.0,55.19
+ITEM435,Crispy Chicken Wings,Starter,399.0,212.0,46.87
+ITEM436,Lemon Orange Juice,Beverage,235.0,118.0,49.79
+ITEM437,Signature Tiramisu Jar,Dessert,244.0,110.0,54.92
+ITEM438,Mint Espresso Shot,Beverage,138.0,78.0,43.48
+ITEM439,Regular Chicken Wings,Starter,189.0,91.0,51.85
+ITEM440,Tandoori Chicken Wings,Starter,418.0,172.0,58.85
+ITEM441,Family Pack Biryani Raita Combo,Combo,430.0,231.0,46.28
+ITEM442,Large Veg Biryani,Main Course,300.0,196.0,34.67
+ITEM443,Family Pack Veg Burger Meal,Main Course,454.0,316.0,30.4
+ITEM444,Mini Hot Chocolate Fudge,Dessert,288.0,139.0,51.74
+ITEM445,Regular Green Tea,Beverage,242.0,93.0,61.57
+ITEM446,Mini Rasmalai,Dessert,255.0,95.0,62.75
+ITEM447,Classic Garlic Bread Sticks,Starter,259.0,116.0,55.21
+ITEM448,Mint Espresso Shot,Beverage,97.0,62.0,36.08
+ITEM449,Single Scoop Cheesecake Slice,Dessert,337.0,135.0,59.94
+ITEM450,Double Scoop Fruit Custard,Dessert,262.0,102.0,61.07
+ITEM451,Regular Tandoori Momos,Starter,308.0,212.0,31.17
+ITEM452,Regular Masala Nachos,Starter,281.0,188.0,33.1
+ITEM453,Double Scoop Brownie with Ice Cream,Dessert,353.0,164.0,53.54
+ITEM454,Large Green Salad,Side,175.0,88.0,49.71
+ITEM455,Value Soup Salad Combo,Combo,428.0,244.0,42.99
+ITEM456,Regular Cheesy Garlic Bread,Side,127.0,50.0,60.63
+ITEM457,Single Scoop Hot Chocolate Fudge,Dessert,185.0,122.0,34.05
+ITEM458,Lemon Green Tea,Beverage,248.0,154.0,37.9
+ITEM459,Regular Pizza Garlic Bread Combo,Combo,397.0,231.0,41.81
+ITEM460,Spicy Sauteed Veggies,Side,217.0,83.0,61.75
+ITEM461,Regular Chicken Burger Meal,Main Course,252.0,96.0,61.9
+ITEM462,Mini Tiramisu Jar,Dessert,224.0,88.0,60.71
+ITEM463,Chef Special Chicken Burger Meal,Main Course,222.0,132.0,40.54
+ITEM464,Signature Tiramisu Jar,Dessert,262.0,94.0,64.12
+ITEM465,Regular Onion Rings,Side,200.0,92.0,54.0
+ITEM466,Classic Espresso Shot,Beverage,148.0,91.0,38.51
+ITEM467,Lemon Fresh Lime Soda,Beverage,244.0,146.0,40.16
+ITEM468,Jumbo Stuffed Paratha Platter,Main Course,436.0,232.0,46.79
+ITEM469,Value Coffee Dessert Combo,Combo,512.0,332.0,35.16
+ITEM470,Premium Biryani Raita Combo,Combo,393.0,191.0,51.4
+ITEM471,Large Pasta Arrabiata,Main Course,537.0,363.0,32.4
+ITEM472,Double Scoop Mousse Cup,Dessert,312.0,136.0,56.41
+ITEM473,Chef Special Stuffed Paratha Platter,Main Course,243.0,113.0,53.5
+ITEM474,Large Chicken Biryani,Main Course,415.0,236.0,43.13
+ITEM475,Spicy Coleslaw,Side,158.0,105.0,33.54
+ITEM476,Regular Starter Platter Combo,Combo,636.0,417.0,34.43
+ITEM477,Lemon Green Tea,Beverage,244.0,129.0,47.13
+ITEM478,Mini Cheesecake Slice,Dessert,184.0,93.0,49.46
+ITEM479,Classic Tandoori Roti,Side,258.0,141.0,45.35
+ITEM480,Regular Espresso Shot,Beverage,136.0,79.0,41.91
+ITEM481,Large Masala Chai,Beverage,213.0,91.0,57.28
+ITEM482,Tandoori Garlic Bread Sticks,Starter,385.0,242.0,37.14
+ITEM483,Party Pack Veg Kebab Platter,Starter,336.0,148.0,55.95
+ITEM484,Large Veg Burger Meal,Main Course,512.0,197.0,61.52
+ITEM485,Family Pack Pasta Alfredo,Main Course,480.0,299.0,37.71
+ITEM486,Regular Garlic Bread Sticks,Starter,391.0,149.0,61.89
+ITEM487,Regular Green Salad,Side,200.0,101.0,49.5
+ITEM488,Family Pack Rasmalai,Dessert,363.0,127.0,65.01
+ITEM489,Regular Mashed Potatoes,Side,194.0,116.0,40.21
+ITEM490,Classic Latte,Beverage,241.0,156.0,35.27
+ITEM491,Lemon Fresh Lime Soda,Beverage,249.0,155.0,37.75
+ITEM492,Classic Coleslaw,Side,156.0,74.0,52.56
+ITEM493,Chef Special Pasta Alfredo,Main Course,280.0,117.0,58.21
+ITEM494,Large Latte,Beverage,200.0,134.0,33.0
+ITEM495,Cheesy Onion Rings,Side,247.0,117.0,52.63
+ITEM496,Crispy Paneer Tikka,Starter,360.0,230.0,36.11
+ITEM497,Signature Ice Cream Sundae,Dessert,324.0,156.0,51.85
+ITEM498,Regular Herb Rice,Side,231.0,93.0,59.74
+ITEM499,Premium Pizza Garlic Bread Combo,Combo,371.0,170.0,54.18
+ITEM500,Mini Mousse Cup,Dessert,251.0,161.0,35.86
+ITEM501,Family Pack BBQ Chicken Pizza,Main Course,340.0,201.0,40.88
+ITEM502,Large Cheesy Garlic Bread,Side,213.0,85.0,60.09
+ITEM503,Regular Stuffed Paratha Platter,Main Course,525.0,276.0,47.43
+ITEM504,Regular Watermelon Cooler,Beverage,156.0,100.0,35.9
+ITEM505,Family Pack Pizza Garlic Bread Combo,Combo,361.0,158.0,56.23
+ITEM506,Double Scoop Red Velvet Pastry,Dessert,173.0,64.0,63.01
+ITEM507,Mini Rasmalai,Dessert,347.0,231.0,33.43
+ITEM508,Large Mojito,Beverage,113.0,68.0,39.82
+ITEM509,Spicy Mashed Potatoes,Side,193.0,129.0,33.16
+ITEM510,Regular Bruschetta,Starter,189.0,125.0,33.86
+ITEM511,Regular Paneer Tikka,Starter,365.0,220.0,39.73
+ITEM512,Regular Pasta Garlic Bread Combo,Combo,506.0,347.0,31.42
+ITEM513,Signature Mousse Cup,Dessert,300.0,128.0,57.33
+ITEM514,Regular Green Salad,Side,255.0,147.0,42.35
+ITEM515,Single Scoop Rasmalai,Dessert,158.0,107.0,32.28
+ITEM516,Mini Hot Chocolate Fudge,Dessert,196.0,131.0,33.16
+ITEM517,Chef Special Grilled Chicken Steak,Main Course,535.0,348.0,34.95
+ITEM518,Tandoori Masala Nachos,Starter,208.0,116.0,44.23
+ITEM519,Spicy Onion Rings,Side,233.0,152.0,34.76
+ITEM520,Regular Starter Platter Combo,Combo,566.0,304.0,46.29
+ITEM521,Mini Cheesecake Slice,Dessert,143.0,51.0,64.34
+ITEM522,Classic Peri Peri Fries,Side,174.0,61.0,64.94
+ITEM523,Family Pack Burger Fries Combo,Combo,362.0,148.0,59.12
+ITEM524,Classic Sauteed Veggies,Side,250.0,90.0,64.0
+ITEM525,Spicy Herb Rice,Side,255.0,122.0,52.16
+ITEM526,Classic Garlic Bread Sticks,Starter,180.0,108.0,40.0
+ITEM527,Lemon Lemon Iced Tea,Beverage,189.0,109.0,42.33
+ITEM528,Classic Chicken Wings,Starter,224.0,100.0,55.36
+ITEM529,Regular Sauteed Veggies,Side,232.0,117.0,49.57
+ITEM530,Classic Tandoori Momos,Starter,186.0,98.0,47.31
+ITEM531,Regular Pizza Garlic Bread Combo,Combo,499.0,226.0,54.71
+ITEM532,Large Biryani Raita Combo,Combo,480.0,248.0,48.33
+ITEM533,Large Chicken Biryani,Main Course,241.0,87.0,63.9
+ITEM534,Classic Garlic Bread Sticks,Starter,172.0,102.0,40.7
+ITEM535,Large Peri Peri Fries,Side,159.0,83.0,47.8
+ITEM536,Premium Coffee Dessert Combo,Combo,480.0,195.0,59.38
+ITEM537,Party Pack Garlic Bread Sticks,Starter,175.0,81.0,53.71
+ITEM538,Regular Paneer Butter Masala,Main Course,325.0,165.0,49.23
+ITEM539,Regular Veg Lasagna,Main Course,325.0,184.0,43.38
+ITEM540,Party Pack Paneer Tikka,Starter,410.0,195.0,52.44
+ITEM541,Regular Cheesy Garlic Bread,Side,206.0,115.0,44.17
+ITEM542,Regular Green Salad,Side,193.0,75.0,61.14
+ITEM543,Family Pack Red Velvet Pastry,Dessert,225.0,138.0,38.67
+ITEM544,Regular Mashed Potatoes,Side,146.0,59.0,59.59
+ITEM545,Premium Pasta Garlic Bread Combo,Combo,633.0,386.0,39.02
+ITEM546,Classic Herbal Tea,Beverage,184.0,85.0,53.8
+ITEM547,Value Coffee Dessert Combo,Combo,446.0,289.0,35.2
+ITEM548,Cheesy Sauteed Veggies,Side,133.0,58.0,56.39
+ITEM549,Classic Cappuccino,Beverage,111.0,43.0,61.26
+ITEM550,Mint Green Tea,Beverage,230.0,118.0,48.7
+ITEM551,Family Pack Chocolate Brownie,Dessert,164.0,93.0,43.29
+ITEM552,Value Soup Salad Combo,Combo,597.0,305.0,48.91
+ITEM553,Mini Ice Cream Sundae,Dessert,340.0,142.0,58.24
+ITEM554,Spicy Herb Rice,Side,220.0,132.0,40.0
+ITEM555,Regular Tandoori Roti,Side,154.0,64.0,58.44
+ITEM556,Classic Fresh Lime Soda,Beverage,177.0,67.0,62.15
+ITEM557,Double Scoop Red Velvet Pastry,Dessert,205.0,137.0,33.17
+ITEM558,Signature Fruit Custard,Dessert,306.0,143.0,53.27
+ITEM559,Regular Cheesy Garlic Bread,Side,226.0,127.0,43.81
+ITEM560,Jumbo Veg Lasagna,Main Course,487.0,179.0,63.24
+ITEM561,Chef Special BBQ Chicken Pizza,Main Course,385.0,198.0,48.57
+ITEM562,Regular Indian Thali Combo,Combo,514.0,279.0,45.72
+ITEM563,Family Pack Farmhouse Pizza,Main Course,335.0,206.0,38.51
+ITEM564,Signature Cheesecake Slice,Dessert,141.0,66.0,53.19
+ITEM565,Jumbo Farmhouse Pizza,Main Course,330.0,211.0,36.06
+ITEM566,Regular Biryani Raita Combo,Combo,364.0,174.0,52.2
+ITEM567,Premium Pizza Garlic Bread Combo,Combo,467.0,198.0,57.6
+ITEM568,Jumbo Pasta Arrabiata,Main Course,238.0,91.0,61.76
+ITEM569,Spicy Sauteed Veggies,Side,169.0,70.0,58.58
+ITEM570,Large Green Salad,Side,225.0,108.0,52.0
+ITEM571,Classic Cheese Balls,Starter,270.0,182.0,32.59
+ITEM572,Chef Special BBQ Chicken Pizza,Main Course,232.0,129.0,44.4
+ITEM573,Classic Orange Juice,Beverage,243.0,131.0,46.09
+ITEM574,Regular Paneer Butter Masala,Main Course,390.0,161.0,58.72
+ITEM575,Regular Paneer Butter Masala,Main Course,515.0,327.0,36.5
+ITEM576,Family Pack Biryani Raita Combo,Combo,634.0,266.0,58.04
+ITEM577,Premium Pasta Garlic Bread Combo,Combo,396.0,240.0,39.39
+ITEM578,Family Pack Dal Makhani with Rice,Main Course,529.0,360.0,31.95
+ITEM579,Large Pasta Alfredo,Main Course,423.0,224.0,47.04
+ITEM580,Regular Sauteed Veggies,Side,156.0,58.0,62.82
+ITEM581,Large Green Salad,Side,125.0,66.0,47.2
+ITEM582,Chef Special Margherita Pizza,Main Course,526.0,357.0,32.13
+ITEM583,Tandoori Bruschetta,Starter,189.0,68.0,64.02
+ITEM584,Tandoori Bruschetta,Starter,168.0,77.0,54.17
+ITEM585,Regular Pasta Alfredo,Main Course,276.0,142.0,48.55
+ITEM586,Lemon Masala Chai,Beverage,252.0,132.0,47.62
+ITEM587,Premium Burger Fries Combo,Combo,551.0,254.0,53.9
+ITEM588,Value Soup Salad Combo,Combo,630.0,410.0,34.92
+ITEM589,Regular Green Salad,Side,257.0,119.0,53.7
+ITEM590,Premium Sandwich Fries Combo,Combo,480.0,220.0,54.17
+ITEM591,Signature Cheesecake Slice,Dessert,343.0,125.0,63.56
+ITEM592,Regular Green Tea,Beverage,173.0,63.0,63.58
+ITEM593,Regular Pizza Garlic Bread Combo,Combo,371.0,228.0,38.54
+ITEM594,Family Pack Coffee Dessert Combo,Combo,606.0,279.0,53.96
+ITEM595,Large French Fries,Side,213.0,137.0,35.68
+ITEM596,Family Pack Ice Cream Sundae,Dessert,290.0,196.0,32.41
+ITEM597,Large Starter Platter Combo,Combo,434.0,235.0,45.85
+ITEM598,Family Pack Pasta Garlic Bread Combo,Combo,534.0,306.0,42.7
+ITEM599,Party Pack Veg Kebab Platter,Starter,323.0,160.0,50.46
+ITEM600,Large Soup Salad Combo,Combo,532.0,336.0,36.84
+ITEM601,Regular Biryani Raita Combo,Combo,517.0,331.0,35.98
+ITEM602,Classic Veg Spring Rolls,Starter,303.0,159.0,47.52
+ITEM603,Spicy Peri Peri Fries,Side,123.0,51.0,58.54
+ITEM604,Spicy Cheesy Garlic Bread,Side,168.0,60.0,64.29
+ITEM605,Signature Ice Cream Sundae,Dessert,189.0,110.0,41.8
+ITEM606,Crispy Veg Kebab Platter,Starter,418.0,286.0,31.58
+ITEM607,Value Pizza Garlic Bread Combo,Combo,464.0,183.0,60.56
+ITEM608,Premium Starter Platter Combo,Combo,589.0,310.0,47.37
+ITEM609,Large Latte,Beverage,151.0,69.0,54.3
+ITEM610,Classic Veg Kebab Platter,Starter,352.0,183.0,48.01
+ITEM611,Mini Gulab Jamun,Dessert,163.0,83.0,49.08
+ITEM612,Tandoori Masala Nachos,Starter,266.0,158.0,40.6
+ITEM613,Mint Espresso Shot,Beverage,173.0,116.0,32.95
+ITEM614,Tandoori Masala Nachos,Starter,366.0,199.0,45.63
+ITEM615,Lemon Herbal Tea,Beverage,132.0,74.0,43.94
+ITEM616,Large Margherita Pizza,Main Course,327.0,172.0,47.4
+ITEM617,Classic Orange Juice,Beverage,232.0,81.0,65.09
+ITEM618,Premium Burger Fries Combo,Combo,498.0,184.0,63.05
+ITEM619,Lemon Cold Coffee,Beverage,135.0,57.0,57.78
+ITEM620,Large Tandoori Roti,Side,123.0,57.0,53.66
+ITEM621,Value Pizza Garlic Bread Combo,Combo,443.0,226.0,48.98
+ITEM622,Tandoori Cheese Balls,Starter,233.0,130.0,44.21
+ITEM623,Classic Veg Kebab Platter,Starter,182.0,72.0,60.44
+ITEM624,Classic French Fries,Side,152.0,64.0,57.89
+ITEM625,Party Pack Cheese Balls,Starter,350.0,179.0,48.86
+ITEM626,Large Stuffed Paratha Platter,Main Course,532.0,192.0,63.91
+ITEM627,Signature Cheesecake Slice,Dessert,121.0,70.0,42.15
+ITEM628,Regular Chicken Tikka,Starter,399.0,177.0,55.64
+ITEM629,Classic Buttermilk,Beverage,257.0,178.0,30.74
+ITEM630,Chef Special Pasta Arrabiata,Main Course,428.0,283.0,33.88
+ITEM631,Value Burger Fries Combo,Combo,383.0,241.0,37.08
+ITEM632,Large Salted Lassi,Beverage,103.0,51.0,50.49
+ITEM633,Regular Starter Platter Combo,Combo,562.0,325.0,42.17
+ITEM634,Mint Latte,Beverage,125.0,84.0,32.8
+ITEM635,Regular Pasta Arrabiata,Main Course,449.0,265.0,40.98
+ITEM636,Large Stuffed Paratha Platter,Main Course,258.0,167.0,35.27
+ITEM637,Party Pack Chicken Wings,Starter,319.0,159.0,50.16
+ITEM638,Family Pack Rasmalai,Dessert,194.0,103.0,46.91
+ITEM639,Lemon Salted Lassi,Beverage,189.0,77.0,59.26
+ITEM640,Premium Soup Salad Combo,Combo,548.0,350.0,36.13
+ITEM641,Regular Espresso Shot,Beverage,247.0,121.0,51.01
+ITEM642,Premium Soup Salad Combo,Combo,400.0,213.0,46.75
+ITEM643,Jumbo Pasta Arrabiata,Main Course,280.0,163.0,41.79
+ITEM644,Double Scoop Cheesecake Slice,Dessert,149.0,68.0,54.36
+ITEM645,Family Pack Indian Thali Combo,Combo,553.0,225.0,59.31
+ITEM646,Large Salted Lassi,Beverage,212.0,110.0,48.11
+ITEM647,Jumbo Chicken Burger Meal,Main Course,432.0,213.0,50.69
+ITEM648,Crispy Cheese Balls,Starter,237.0,152.0,35.86
+ITEM649,Crispy Masala Nachos,Starter,154.0,57.0,62.99
+ITEM650,Large Coleslaw,Side,199.0,117.0,41.21
+ITEM651,Spicy Mashed Potatoes,Side,123.0,47.0,61.79
+ITEM652,Regular Starter Platter Combo,Combo,624.0,380.0,39.1
+ITEM653,Crispy Tandoori Momos,Starter,157.0,81.0,48.41
+ITEM654,Regular BBQ Chicken Pizza,Main Course,496.0,261.0,47.38
+ITEM655,Jumbo Grilled Chicken Steak,Main Course,340.0,158.0,53.53
+ITEM656,Large Green Salad,Side,248.0,132.0,46.77
+ITEM657,Mini Gulab Jamun,Dessert,171.0,77.0,54.97
+ITEM658,Premium Indian Thali Combo,Combo,579.0,203.0,64.94
+ITEM659,Classic Chicken Wings,Starter,275.0,111.0,59.64
+ITEM660,Premium Burger Fries Combo,Combo,460.0,222.0,51.74
+ITEM661,Signature Mousse Cup,Dessert,203.0,114.0,43.84
+ITEM662,Value Indian Thali Combo,Combo,554.0,222.0,59.93
+ITEM663,Classic Green Salad,Side,238.0,140.0,41.18
+ITEM664,Family Pack Tiramisu Jar,Dessert,265.0,150.0,43.4
+ITEM665,Large Margherita Pizza,Main Course,456.0,279.0,38.82
+ITEM666,Regular Watermelon Cooler,Beverage,100.0,35.0,65.0
+ITEM667,Classic Watermelon Cooler,Beverage,170.0,101.0,40.59
+ITEM668,Mini Rasmalai,Dessert,252.0,104.0,58.73
+ITEM669,Regular Cold Coffee,Beverage,208.0,109.0,47.6
+ITEM670,Signature Hot Chocolate Fudge,Dessert,267.0,96.0,64.04
+ITEM671,Party Pack Crispy Corn,Starter,369.0,241.0,34.69
+ITEM672,Regular Green Salad,Side,191.0,99.0,48.17
+ITEM673,Family Pack Red Velvet Pastry,Dessert,200.0,128.0,36.0
+ITEM674,Regular Soup Salad Combo,Combo,532.0,361.0,32.14
+ITEM675,Value Pasta Garlic Bread Combo,Combo,443.0,178.0,59.82
+ITEM676,Family Pack Paneer Butter Masala,Main Course,445.0,264.0,40.67
+ITEM677,Value Starter Platter Combo,Combo,597.0,294.0,50.75
+ITEM678,Spicy Herb Rice,Side,253.0,95.0,62.45
+ITEM679,Jumbo Grilled Chicken Steak,Main Course,234.0,152.0,35.04
+ITEM680,Value Pasta Garlic Bread Combo,Combo,631.0,298.0,52.77
+ITEM681,Regular Masala Chai,Beverage,247.0,123.0,50.2
+ITEM682,Party Pack Veg Kebab Platter,Starter,160.0,84.0,47.5
+ITEM683,Premium Coffee Dessert Combo,Combo,484.0,292.0,39.67
+ITEM684,Mint Sweet Lassi,Beverage,213.0,146.0,31.46
+ITEM685,Crispy Crispy Corn,Starter,163.0,80.0,50.92
+ITEM686,Large Burger Fries Combo,Combo,369.0,157.0,57.45
+ITEM687,Single Scoop Red Velvet Pastry,Dessert,259.0,172.0,33.59
+ITEM688,Large Herb Rice,Side,218.0,114.0,47.71
+ITEM689,Regular Margherita Pizza,Main Course,431.0,237.0,45.01
+ITEM690,Mini Mousse Cup,Dessert,158.0,79.0,50.0
+ITEM691,Regular Soup Salad Combo,Combo,465.0,199.0,57.2
+ITEM692,Premium Starter Platter Combo,Combo,575.0,366.0,36.35
+ITEM693,Chef Special Pasta Alfredo,Main Course,362.0,204.0,43.65
+ITEM694,Tandoori Veg Spring Rolls,Starter,248.0,171.0,31.05
+ITEM695,Family Pack Farmhouse Pizza,Main Course,537.0,311.0,42.09
+ITEM696,Value Pasta Garlic Bread Combo,Combo,395.0,177.0,55.19
+ITEM697,Regular Masala Chai,Beverage,104.0,60.0,42.31
+ITEM698,Large Veg Burger Meal,Main Course,452.0,268.0,40.71
+ITEM699,Tandoori Masala Nachos,Starter,199.0,123.0,38.19
+ITEM700,Value Soup Salad Combo,Combo,433.0,272.0,37.18
+ITEM701,Chef Special Grilled Chicken Steak,Main Course,237.0,121.0,48.95
+ITEM702,Spicy Butter Naan,Side,140.0,69.0,50.71
+ITEM703,Classic Tandoori Momos,Starter,259.0,125.0,51.74
+ITEM704,Large Tandoori Roti,Side,202.0,103.0,49.01
+ITEM705,Single Scoop Ice Cream Sundae,Dessert,330.0,195.0,40.91
+ITEM706,Classic Peri Peri Fries,Side,138.0,84.0,39.13
+ITEM707,Mini Fruit Custard,Dessert,266.0,164.0,38.35
+ITEM708,Classic Crispy Corn,Starter,383.0,159.0,58.49
+ITEM709,Large Chicken Biryani,Main Course,261.0,163.0,37.55
+ITEM710,Classic Hummus with Pita,Starter,300.0,153.0,49.0
+ITEM711,Lemon Orange Juice,Beverage,225.0,112.0,50.22
+ITEM712,Party Pack Chicken Wings,Starter,163.0,57.0,65.03
+ITEM713,Classic Masala Nachos,Starter,352.0,190.0,46.02
+ITEM714,Premium Sandwich Fries Combo,Combo,505.0,260.0,48.51
+ITEM715,Large Sweet Lassi,Beverage,90.0,52.0,42.22
+ITEM716,Regular Latte,Beverage,150.0,71.0,52.67
+ITEM717,Regular Sandwich Fries Combo,Combo,646.0,241.0,62.69
+ITEM718,Tandoori Crispy Corn,Starter,396.0,142.0,64.14
+ITEM719,Large Starter Platter Combo,Combo,619.0,257.0,58.48
+ITEM720,Mint Cold Coffee,Beverage,230.0,105.0,54.35
+ITEM721,Premium Biryani Raita Combo,Combo,644.0,273.0,57.61
+ITEM722,Regular Sandwich Fries Combo,Combo,450.0,305.0,32.22
+ITEM723,Regular Chicken Wings,Starter,414.0,196.0,52.66
+ITEM724,Classic Chicken Wings,Starter,322.0,193.0,40.06
+ITEM725,Regular Sweet Lassi,Beverage,222.0,100.0,54.95
+ITEM726,Double Scoop Chocolate Brownie,Dessert,207.0,101.0,51.21
+ITEM727,Large Hot Coffee,Beverage,74.0,43.0,41.89
+ITEM728,Large Paneer Butter Masala,Main Course,549.0,303.0,44.81
+ITEM729,Family Pack Brownie with Ice Cream,Dessert,321.0,192.0,40.19
+ITEM730,Jumbo Veg Lasagna,Main Course,292.0,175.0,40.07
+ITEM731,Lemon Lemon Iced Tea,Beverage,114.0,48.0,57.89
+ITEM732,Lemon Mojito,Beverage,107.0,41.0,61.68
+ITEM733,Classic Cheese Balls,Starter,337.0,227.0,32.64
+ITEM734,Family Pack Paneer Butter Masala,Main Course,326.0,147.0,54.91
+ITEM735,Lemon Lemon Iced Tea,Beverage,126.0,87.0,30.95
+ITEM736,Classic Espresso Shot,Beverage,254.0,121.0,52.36
+ITEM737,Classic Latte,Beverage,259.0,145.0,44.02
+ITEM738,Large Coffee Dessert Combo,Combo,507.0,268.0,47.14
+ITEM739,Chef Special Farmhouse Pizza,Main Course,237.0,103.0,56.54
+ITEM740,Large Orange Juice,Beverage,218.0,122.0,44.04
+ITEM741,Cheesy Green Salad,Side,221.0,133.0,39.82
+ITEM742,Spicy Green Salad,Side,231.0,155.0,32.9
+ITEM743,Large Herbal Tea,Beverage,133.0,67.0,49.62
+ITEM744,Mini Mousse Cup,Dessert,170.0,86.0,49.41
+ITEM745,Family Pack Coffee Dessert Combo,Combo,419.0,251.0,40.1
+ITEM746,Regular Veg Biryani,Main Course,413.0,236.0,42.86
+ITEM747,Value Pizza Garlic Bread Combo,Combo,444.0,195.0,56.08
+ITEM748,Premium Coffee Dessert Combo,Combo,455.0,233.0,48.79
+ITEM749,Classic Garlic Bread Sticks,Starter,402.0,190.0,52.74
+ITEM750,Large Starter Platter Combo,Combo,479.0,244.0,49.06
+ITEM751,Mini Tiramisu Jar,Dessert,194.0,98.0,49.48
+ITEM752,Large Peri Peri Fries,Side,204.0,135.0,33.82
+ITEM753,Chef Special Pasta Arrabiata,Main Course,515.0,253.0,50.87
+ITEM754,Classic Veg Spring Rolls,Starter,171.0,79.0,53.8
+ITEM755,Regular Herb Rice,Side,203.0,139.0,31.53
+ITEM756,Large Buttermilk,Beverage,97.0,45.0,53.61
+ITEM757,Classic Hot Coffee,Beverage,152.0,75.0,50.66
+ITEM758,Tandoori Chicken Tikka,Starter,210.0,78.0,62.86
+ITEM759,Family Pack Stuffed Paratha Platter,Main Course,422.0,264.0,37.44
+ITEM760,Regular Hummus with Pita,Starter,220.0,89.0,59.55
+ITEM761,Party Pack Chicken Tikka,Starter,364.0,214.0,41.21
+ITEM762,Single Scoop Fruit Custard,Dessert,315.0,195.0,38.1
+ITEM763,Classic Watermelon Cooler,Beverage,204.0,109.0,46.57
+ITEM764,Lemon Lemon Iced Tea,Beverage,164.0,73.0,55.49
+ITEM765,Spicy Cheesy Garlic Bread,Side,255.0,170.0,33.33
+ITEM766,Family Pack Fruit Custard,Dessert,152.0,95.0,37.5
+ITEM767,Lemon Fresh Lime Soda,Beverage,222.0,129.0,41.89
+ITEM768,Family Pack Ice Cream Sundae,Dessert,328.0,159.0,51.52
+ITEM769,Chef Special Farmhouse Pizza,Main Course,290.0,124.0,57.24
+ITEM770,Single Scoop Rasmalai,Dessert,138.0,53.0,61.59
+ITEM771,Regular Hot Coffee,Beverage,211.0,143.0,32.23
+ITEM772,Regular Pasta Garlic Bread Combo,Combo,549.0,354.0,35.52
+ITEM773,Party Pack Chicken Wings,Starter,329.0,131.0,60.18
+ITEM774,Large Farmhouse Pizza,Main Course,306.0,176.0,42.48
+ITEM775,Family Pack Sandwich Fries Combo,Combo,401.0,217.0,45.89
+ITEM776,Jumbo Stuffed Paratha Platter,Main Course,549.0,287.0,47.72
+ITEM777,Large Buttermilk,Beverage,190.0,120.0,36.84
+ITEM778,Premium Biryani Raita Combo,Combo,586.0,321.0,45.22
+ITEM779,Family Pack Tiramisu Jar,Dessert,125.0,58.0,53.6
+ITEM780,Regular Soup Salad Combo,Combo,476.0,285.0,40.13
+ITEM781,Crispy Masala Nachos,Starter,169.0,102.0,39.64
+ITEM782,Lemon Sweet Lassi,Beverage,141.0,89.0,36.88
+ITEM783,Family Pack BBQ Chicken Pizza,Main Course,404.0,199.0,50.74
+ITEM784,Family Pack Veg Biryani,Main Course,373.0,229.0,38.61
+ITEM785,Regular Veg Biryani,Main Course,412.0,152.0,63.11
+ITEM786,Large Margherita Pizza,Main Course,281.0,150.0,46.62
+ITEM787,Jumbo Chicken Burger Meal,Main Course,467.0,294.0,37.04
+ITEM788,Single Scoop Fruit Custard,Dessert,240.0,85.0,64.58
+ITEM789,Classic Masala Nachos,Starter,167.0,60.0,64.07
+ITEM790,Signature Chocolate Brownie,Dessert,183.0,65.0,64.48
+ITEM791,Premium Burger Fries Combo,Combo,626.0,383.0,38.82
+ITEM792,Crispy Cheese Balls,Starter,279.0,97.0,65.23
+ITEM793,Family Pack Hot Chocolate Fudge,Dessert,218.0,117.0,46.33
+ITEM794,Lemon Herbal Tea,Beverage,147.0,56.0,61.9
+ITEM795,Regular Chicken Burger Meal,Main Course,303.0,135.0,55.45
+ITEM796,Regular Cold Coffee,Beverage,133.0,78.0,41.35
+ITEM797,Party Pack Chicken Wings,Starter,288.0,136.0,52.78
+ITEM798,Tandoori Veg Kebab Platter,Starter,294.0,135.0,54.08
+ITEM799,Large Sauteed Veggies,Side,218.0,84.0,61.47
+ITEM800,Large Farmhouse Pizza,Main Course,429.0,262.0,38.93
+ITEM801,Jumbo Chicken Burger Meal,Main Course,324.0,185.0,42.9
+ITEM802,Party Pack Cheese Balls,Starter,324.0,214.0,33.95
+ITEM803,Large Green Salad,Side,177.0,69.0,61.02
+ITEM804,Regular Pasta Alfredo,Main Course,230.0,145.0,36.96
+ITEM805,Family Pack Stuffed Paratha Platter,Main Course,462.0,202.0,56.28
+ITEM806,Mint Salted Lassi,Beverage,246.0,138.0,43.9
+ITEM807,Family Pack Ice Cream Sundae,Dessert,352.0,198.0,43.75
+ITEM808,Regular Herb Rice,Side,242.0,122.0,49.59
+ITEM809,Large Indian Thali Combo,Combo,585.0,297.0,49.23
+ITEM810,Tandoori Chicken Tikka,Starter,255.0,162.0,36.47
+ITEM811,Double Scoop Rasmalai,Dessert,293.0,193.0,34.13
+ITEM812,Mint Hot Coffee,Beverage,86.0,33.0,61.63
+ITEM813,Crispy Garlic Bread Sticks,Starter,248.0,96.0,61.29
+ITEM814,Tandoori Hummus with Pita,Starter,283.0,101.0,64.31
+ITEM815,Mint Cappuccino,Beverage,80.0,47.0,41.25
+ITEM816,Family Pack Burger Fries Combo,Combo,490.0,171.0,65.1
+ITEM817,Large Starter Platter Combo,Combo,608.0,313.0,48.52
+ITEM818,Regular Chicken Burger Meal,Main Course,251.0,138.0,45.02
+ITEM819,Premium Biryani Raita Combo,Combo,607.0,221.0,63.59
+ITEM820,Large Chicken Biryani,Main Course,422.0,285.0,32.46
+ITEM821,Mini Tiramisu Jar,Dessert,153.0,57.0,62.75
+ITEM822,Family Pack Biryani Raita Combo,Combo,612.0,338.0,44.77
+ITEM823,Large Herb Rice,Side,135.0,78.0,42.22
+ITEM824,Regular Pasta Alfredo,Main Course,512.0,338.0,33.98
+ITEM825,Classic Green Salad,Side,122.0,67.0,45.08
+ITEM826,Crispy Chicken Tikka,Starter,274.0,126.0,54.01
+ITEM827,Classic Latte,Beverage,147.0,63.0,57.14
+ITEM828,Signature Red Velvet Pastry,Dessert,200.0,93.0,53.5
+ITEM829,Chef Special Pasta Arrabiata,Main Course,248.0,89.0,64.11
+ITEM830,Family Pack Red Velvet Pastry,Dessert,294.0,156.0,46.94
+ITEM831,Regular Tandoori Roti,Side,244.0,158.0,35.25
+ITEM832,Premium Indian Thali Combo,Combo,634.0,394.0,37.85
+ITEM833,Premium Indian Thali Combo,Combo,393.0,187.0,52.42
+ITEM834,Regular Orange Juice,Beverage,177.0,66.0,62.71
+ITEM835,Regular Peri Peri Fries,Side,239.0,96.0,59.83
+ITEM836,Single Scoop Fruit Custard,Dessert,159.0,70.0,55.97
+ITEM837,Tandoori Paneer Tikka,Starter,226.0,151.0,33.19
+ITEM838,Regular Pizza Garlic Bread Combo,Combo,601.0,350.0,41.76
+ITEM839,Party Pack Chicken Tikka,Starter,361.0,220.0,39.06
+ITEM840,Spicy French Fries,Side,131.0,87.0,33.59
+ITEM841,Large Mojito,Beverage,248.0,160.0,35.48
+ITEM842,Regular Coleslaw,Side,195.0,131.0,32.82
+ITEM843,Regular Grilled Chicken Steak,Main Course,376.0,251.0,33.24
+ITEM844,Lemon Lemon Iced Tea,Beverage,129.0,59.0,54.26
+ITEM845,Large Green Tea,Beverage,259.0,116.0,55.21
+ITEM846,Spicy Peri Peri Fries,Side,167.0,90.0,46.11
+ITEM847,Regular Herbal Tea,Beverage,199.0,136.0,31.66
+ITEM848,Tandoori Garlic Bread Sticks,Starter,165.0,91.0,44.85
+ITEM849,Signature Fruit Custard,Dessert,202.0,80.0,60.4
+ITEM850,Party Pack Veg Spring Rolls,Starter,289.0,133.0,53.98
+ITEM851,Regular Latte,Beverage,214.0,95.0,55.61
+ITEM852,Mini Gulab Jamun,Dessert,295.0,171.0,42.03
+ITEM853,Chef Special BBQ Chicken Pizza,Main Course,284.0,110.0,61.27
+ITEM854,Large French Fries,Side,228.0,79.0,65.35
+ITEM855,Value Pizza Garlic Bread Combo,Combo,431.0,253.0,41.3
+ITEM856,Mint Lemon Iced Tea,Beverage,246.0,156.0,36.59
+ITEM857,Spicy Coleslaw,Side,130.0,79.0,39.23
+ITEM858,Value Biryani Raita Combo,Combo,540.0,343.0,36.48
+ITEM859,Signature Chocolate Brownie,Dessert,291.0,126.0,56.7
+ITEM860,Spicy Green Salad,Side,196.0,97.0,50.51
+ITEM861,Large Sandwich Fries Combo,Combo,435.0,214.0,50.8
+ITEM862,Regular Salted Lassi,Beverage,127.0,65.0,48.82
+ITEM863,Lemon Latte,Beverage,110.0,47.0,57.27
+ITEM864,Classic Crispy Corn,Starter,228.0,104.0,54.39
+ITEM865,Cheesy Mashed Potatoes,Side,192.0,87.0,54.69
+ITEM866,Spicy Sauteed Veggies,Side,238.0,84.0,64.71
+ITEM867,Classic Crispy Corn,Starter,270.0,164.0,39.26
+ITEM868,Crispy Chicken Tikka,Starter,232.0,129.0,44.4
+ITEM869,Regular Soup Salad Combo,Combo,558.0,208.0,62.72
+ITEM870,Cheesy Mashed Potatoes,Side,244.0,103.0,57.79
+ITEM871,Signature Hot Chocolate Fudge,Dessert,304.0,184.0,39.47
+ITEM872,Family Pack Chocolate Brownie,Dessert,229.0,157.0,31.44
+ITEM873,Large Chicken Biryani,Main Course,492.0,297.0,39.63
+ITEM874,Classic Bruschetta,Starter,410.0,218.0,46.83
+ITEM875,Single Scoop Fruit Custard,Dessert,338.0,191.0,43.49
+ITEM876,Mint Hot Coffee,Beverage,90.0,54.0,40.0
+ITEM877,Large Cold Coffee,Beverage,182.0,125.0,31.32
+ITEM878,Crispy Masala Nachos,Starter,157.0,95.0,39.49
+ITEM879,Value Indian Thali Combo,Combo,594.0,232.0,60.94
+ITEM880,Classic Mojito,Beverage,229.0,142.0,37.99
+ITEM881,Jumbo Veg Burger Meal,Main Course,424.0,261.0,38.44
+ITEM882,Large Hot Coffee,Beverage,72.0,40.0,44.44
+ITEM883,Regular Sandwich Fries Combo,Combo,392.0,151.0,61.48
+ITEM884,Chef Special Pasta Alfredo,Main Course,230.0,82.0,64.35
+ITEM885,Cheesy Herb Rice,Side,149.0,52.0,65.1
+ITEM886,Large Watermelon Cooler,Beverage,221.0,129.0,41.63
+ITEM887,Regular Espresso Shot,Beverage,206.0,110.0,46.6
+ITEM888,Family Pack Chocolate Brownie,Dessert,198.0,71.0,64.14
+ITEM889,Classic Mashed Potatoes,Side,220.0,83.0,62.27
+ITEM890,Party Pack Masala Nachos,Starter,360.0,137.0,61.94
+ITEM891,Tandoori Veg Spring Rolls,Starter,411.0,238.0,42.09
+ITEM892,Large Pasta Alfredo,Main Course,245.0,135.0,44.9
+ITEM893,Large Masala Chai,Beverage,247.0,159.0,35.63
+ITEM894,Lemon Espresso Shot,Beverage,223.0,90.0,59.64
+ITEM895,Family Pack Pizza Garlic Bread Combo,Combo,356.0,189.0,46.91
+ITEM896,Mint Cappuccino,Beverage,248.0,102.0,58.87
+ITEM897,Signature Rasmalai,Dessert,218.0,97.0,55.5
+ITEM898,Regular Chicken Wings,Starter,276.0,174.0,36.96
+ITEM899,Large Hot Coffee,Beverage,176.0,108.0,38.64
+ITEM900,Classic Peri Peri Fries,Side,257.0,123.0,52.14
+ITEM901,Tandoori Hummus with Pita,Starter,265.0,94.0,64.53
+ITEM902,Large Soup Salad Combo,Combo,399.0,241.0,39.6
+ITEM903,Large Soup Salad Combo,Combo,648.0,234.0,63.89
+ITEM904,Spicy Tandoori Roti,Side,230.0,88.0,61.74
+ITEM905,Cheesy Tandoori Roti,Side,222.0,103.0,53.6
+ITEM906,Value Soup Salad Combo,Combo,472.0,166.0,64.83
+ITEM907,Large BBQ Chicken Pizza,Main Course,322.0,188.0,41.61
+ITEM908,Chef Special Chicken Biryani,Main Course,464.0,172.0,62.93
+ITEM909,Double Scoop Rasmalai,Dessert,248.0,156.0,37.1
+ITEM910,Family Pack Hot Chocolate Fudge,Dessert,240.0,114.0,52.5
+ITEM911,Large Coffee Dessert Combo,Combo,629.0,367.0,41.65
+ITEM912,Single Scoop Ice Cream Sundae,Dessert,161.0,79.0,50.93
+ITEM913,Jumbo Farmhouse Pizza,Main Course,427.0,283.0,33.72
+ITEM914,Classic Green Tea,Beverage,150.0,59.0,60.67
+ITEM915,Party Pack Paneer Tikka,Starter,406.0,255.0,37.19
+ITEM916,Crispy Crispy Corn,Starter,276.0,177.0,35.87
+ITEM917,Family Pack Dal Makhani with Rice,Main Course,413.0,269.0,34.87
+ITEM918,Single Scoop Gulab Jamun,Dessert,169.0,85.0,49.7
+ITEM919,Mini Tiramisu Jar,Dessert,320.0,159.0,50.31
+ITEM920,Family Pack Indian Thali Combo,Combo,371.0,241.0,35.04
+ITEM921,Tandoori Veg Kebab Platter,Starter,158.0,95.0,39.87
+ITEM922,Regular Mojito,Beverage,247.0,162.0,34.41
+ITEM923,Lemon Latte,Beverage,182.0,70.0,61.54
+ITEM924,Regular Pizza Garlic Bread Combo,Combo,409.0,259.0,36.67
+ITEM925,Lemon Masala Chai,Beverage,177.0,68.0,61.58
+ITEM926,Cheesy Tandoori Roti,Side,131.0,56.0,57.25
+ITEM927,Large Veg Biryani,Main Course,507.0,205.0,59.57
+ITEM928,Classic Masala Nachos,Starter,412.0,205.0,50.24
+ITEM929,Classic Green Salad,Side,192.0,114.0,40.62
+ITEM930,Signature Chocolate Brownie,Dessert,357.0,221.0,38.1
+ITEM931,Chef Special Veg Lasagna,Main Course,376.0,173.0,53.99
+ITEM932,Regular Chicken Biryani,Main Course,516.0,339.0,34.3
+ITEM933,Lemon Salted Lassi,Beverage,243.0,109.0,55.14
+ITEM934,Signature Ice Cream Sundae,Dessert,341.0,156.0,54.25
+ITEM935,Classic Cheesy Garlic Bread,Side,180.0,118.0,34.44
+ITEM936,Regular Paneer Tikka,Starter,312.0,163.0,47.76
+ITEM937,Large Stuffed Paratha Platter,Main Course,549.0,304.0,44.63
+ITEM938,Large Sauteed Veggies,Side,244.0,149.0,38.93
+ITEM939,Regular Hot Coffee,Beverage,256.0,125.0,51.17
+ITEM940,Single Scoop Tiramisu Jar,Dessert,227.0,80.0,64.76
+ITEM941,Chef Special Dal Makhani with Rice,Main Course,411.0,148.0,63.99
+ITEM942,Regular French Fries,Side,248.0,108.0,56.45
+ITEM943,Value Indian Thali Combo,Combo,504.0,350.0,30.56
+ITEM944,Jumbo Veg Biryani,Main Course,321.0,125.0,61.06
+ITEM945,Regular Veg Burger Meal,Main Course,317.0,160.0,49.53
+ITEM946,Family Pack Stuffed Paratha Platter,Main Course,407.0,233.0,42.75
+ITEM947,Classic Chicken Wings,Starter,151.0,82.0,45.7
+ITEM948,Regular Lemon Iced Tea,Beverage,73.0,29.0,60.27
+ITEM949,Large French Fries,Side,170.0,72.0,57.65
+ITEM950,Signature Chocolate Brownie,Dessert,208.0,134.0,35.58
+ITEM951,Classic Tandoori Roti,Side,128.0,48.0,62.5
+ITEM952,Regular Latte,Beverage,200.0,115.0,42.5
+ITEM953,Premium Indian Thali Combo,Combo,579.0,223.0,61.49
+ITEM954,Classic Herb Rice,Side,193.0,131.0,32.12
+ITEM955,Family Pack Biryani Raita Combo,Combo,639.0,397.0,37.87
+ITEM956,Regular Green Tea,Beverage,144.0,71.0,50.69
+ITEM957,Family Pack Chicken Burger Meal,Main Course,322.0,151.0,53.11
+ITEM958,Classic Peri Peri Fries,Side,202.0,106.0,47.52
+ITEM959,Party Pack Chicken Wings,Starter,278.0,124.0,55.4
+ITEM960,Regular Garlic Bread Sticks,Starter,301.0,173.0,42.52
+ITEM961,Family Pack Veg Lasagna,Main Course,459.0,270.0,41.18
+ITEM962,Signature Mousse Cup,Dessert,356.0,216.0,39.33
+ITEM963,Large Paneer Butter Masala,Main Course,249.0,121.0,51.41
+ITEM964,Regular Mojito,Beverage,139.0,49.0,64.75
+ITEM965,Spicy Coleslaw,Side,202.0,84.0,58.42
+ITEM966,Tandoori Garlic Bread Sticks,Starter,271.0,104.0,61.62
+ITEM967,Premium Biryani Raita Combo,Combo,461.0,300.0,34.92
+ITEM968,Large Fresh Lime Soda,Beverage,118.0,80.0,32.2
+ITEM969,Premium Indian Thali Combo,Combo,408.0,269.0,34.07
+ITEM970,Regular Veg Biryani,Main Course,461.0,170.0,63.12
+ITEM971,Crispy Bruschetta,Starter,259.0,122.0,52.9
+ITEM972,Mint Buttermilk,Beverage,127.0,77.0,39.37
+ITEM973,Regular Chicken Biryani,Main Course,383.0,229.0,40.21
+ITEM974,Chef Special Veg Burger Meal,Main Course,237.0,161.0,32.07
+ITEM975,Mini Gulab Jamun,Dessert,164.0,107.0,34.76
+ITEM976,Tandoori Bruschetta,Starter,223.0,117.0,47.53
+ITEM977,Premium Burger Fries Combo,Combo,627.0,244.0,61.08
+ITEM978,Regular Cappuccino,Beverage,94.0,56.0,40.43
+ITEM979,Signature Brownie with Ice Cream,Dessert,346.0,210.0,39.31
+ITEM980,Large Herb Rice,Side,179.0,121.0,32.4
+ITEM981,Single Scoop Ice Cream Sundae,Dessert,226.0,79.0,65.04
+ITEM982,Value Coffee Dessert Combo,Combo,463.0,197.0,57.45
+ITEM983,Chef Special Chicken Biryani,Main Course,298.0,146.0,51.01
+ITEM984,Classic Cheesy Garlic Bread,Side,182.0,121.0,33.52
+ITEM985,Family Pack Chicken Burger Meal,Main Course,443.0,300.0,32.28
+ITEM986,Classic Watermelon Cooler,Beverage,98.0,61.0,37.76
+ITEM987,Double Scoop Gulab Jamun,Dessert,338.0,184.0,45.56
+ITEM988,Large Orange Juice,Beverage,196.0,108.0,44.9
+ITEM989,Signature Hot Chocolate Fudge,Dessert,355.0,186.0,47.61
+ITEM990,Mint Salted Lassi,Beverage,170.0,112.0,34.12
+ITEM991,Regular Pasta Alfredo,Main Course,479.0,207.0,56.78
+ITEM992,Premium Pizza Garlic Bread Combo,Combo,561.0,204.0,63.64
+ITEM993,Classic Herb Rice,Side,143.0,56.0,60.84
+ITEM994,Large Sauteed Veggies,Side,202.0,121.0,40.1
+ITEM995,Regular Tandoori Roti,Side,235.0,151.0,35.74
+ITEM996,Regular Grilled Chicken Steak,Main Course,378.0,137.0,63.76
+ITEM997,Lemon Buttermilk,Beverage,91.0,50.0,45.05
+ITEM998,Jumbo Dal Makhani with Rice,Main Course,476.0,274.0,42.44
+ITEM999,Classic Hot Coffee,Beverage,154.0,104.0,32.47
+ITEM1000,Large Sweet Lassi,Beverage,152.0,90.0,40.79
+ITEM1001,Chef Special Margherita Pizza,Main Course,524.0,322.0,38.55
+ITEM1002,Mint Salted Lassi,Beverage,181.0,98.0,45.86
+ITEM1003,Family Pack Soup Salad Combo,Combo,424.0,177.0,58.25
+ITEM1004,Spicy Herb Rice,Side,151.0,79.0,47.68
+ITEM1005,Regular Sweet Lassi,Beverage,124.0,68.0,45.16
+ITEM1006,Classic Fresh Lime Soda,Beverage,121.0,55.0,54.55
+ITEM1007,Party Pack Paneer Tikka,Starter,260.0,128.0,50.77
+ITEM1008,Spicy French Fries,Side,127.0,53.0,58.27
+ITEM1009,Classic Green Salad,Side,141.0,65.0,53.9
+ITEM1010,Signature Gulab Jamun,Dessert,162.0,81.0,50.0
+ITEM1011,Crispy Veg Kebab Platter,Starter,169.0,89.0,47.34
+ITEM1012,Spicy Cheesy Garlic Bread,Side,250.0,170.0,32.0
+ITEM1013,Party Pack Veg Kebab Platter,Starter,288.0,195.0,32.29
+ITEM1014,Regular Cheesy Garlic Bread,Side,214.0,126.0,41.12
+ITEM1015,Family Pack Rasmalai,Dessert,254.0,134.0,47.24
+ITEM1016,Family Pack Chicken Burger Meal,Main Course,378.0,158.0,58.2
+ITEM1017,Tandoori Crispy Corn,Starter,402.0,234.0,41.79
+ITEM1018,Party Pack Veg Kebab Platter,Starter,292.0,165.0,43.49
+ITEM1019,Single Scoop Tiramisu Jar,Dessert,151.0,68.0,54.97
+ITEM1020,Large Lemon Iced Tea,Beverage,195.0,115.0,41.03
+ITEM1021,Family Pack Farmhouse Pizza,Main Course,440.0,210.0,52.27
+ITEM1022,Regular Chicken Tikka,Starter,257.0,167.0,35.02
+ITEM1023,Large Stuffed Paratha Platter,Main Course,329.0,184.0,44.07
+ITEM1024,Large Cold Coffee,Beverage,139.0,72.0,48.2
+ITEM1025,Regular Soup Salad Combo,Combo,623.0,256.0,58.91
+ITEM1026,Classic Cold Coffee,Beverage,255.0,174.0,31.76
+ITEM1027,Signature Tiramisu Jar,Dessert,237.0,145.0,38.82
+ITEM1028,Mint Fresh Lime Soda,Beverage,235.0,126.0,46.38
+ITEM1029,Spicy French Fries,Side,147.0,59.0,59.86
+ITEM1030,Lemon Salted Lassi,Beverage,121.0,73.0,39.67
+ITEM1031,Regular Buttermilk,Beverage,166.0,70.0,57.83
+ITEM1032,Regular Paneer Tikka,Starter,343.0,156.0,54.52
+ITEM1033,Single Scoop Hot Chocolate Fudge,Dessert,375.0,199.0,46.93
+ITEM1034,Regular French Fries,Side,226.0,83.0,63.27
+ITEM1035,Large Veg Biryani,Main Course,414.0,278.0,32.85
+ITEM1036,Family Pack Tiramisu Jar,Dessert,356.0,219.0,38.48
+ITEM1037,Premium Burger Fries Combo,Combo,523.0,215.0,58.89
+ITEM1038,Large Coleslaw,Side,232.0,105.0,54.74
+ITEM1039,Spicy French Fries,Side,145.0,87.0,40.0
+ITEM1040,Classic Chicken Wings,Starter,332.0,163.0,50.9
+ITEM1041,Regular Veg Kebab Platter,Starter,393.0,241.0,38.68
+ITEM1042,Cheesy Onion Rings,Side,232.0,89.0,61.64
+ITEM1043,Large BBQ Chicken Pizza,Main Course,314.0,208.0,33.76
+ITEM1044,Jumbo Veg Burger Meal,Main Course,483.0,255.0,47.2
+ITEM1045,Family Pack Paneer Butter Masala,Main Course,401.0,266.0,33.67
+ITEM1046,Regular Pasta Garlic Bread Combo,Combo,603.0,341.0,43.45
+ITEM1047,Lemon Mojito,Beverage,208.0,128.0,38.46
+ITEM1048,Mini Gulab Jamun,Dessert,339.0,223.0,34.22
+ITEM1049,Regular Espresso Shot,Beverage,96.0,49.0,48.96
+ITEM1050,Cheesy Green Salad,Side,153.0,78.0,49.02
+ITEM1051,Regular Chicken Burger Meal,Main Course,220.0,96.0,56.36
+ITEM1052,Premium Sandwich Fries Combo,Combo,448.0,296.0,33.93
+ITEM1053,Jumbo Chicken Biryani,Main Course,346.0,180.0,47.98
+ITEM1054,Spicy Tandoori Roti,Side,138.0,60.0,56.52
+ITEM1055,Signature Cheesecake Slice,Dessert,358.0,243.0,32.12
+ITEM1056,Cheesy Sauteed Veggies,Side,255.0,120.0,52.94
+ITEM1057,Cheesy Green Salad,Side,139.0,83.0,40.29
+ITEM1058,Family Pack Veg Biryani,Main Course,351.0,165.0,52.99
+ITEM1059,Large Chicken Biryani,Main Course,459.0,286.0,37.69
+ITEM1060,Regular Indian Thali Combo,Combo,631.0,354.0,43.9
+ITEM1061,Mini Mousse Cup,Dessert,202.0,87.0,56.93
+ITEM1062,Tandoori Hummus with Pita,Starter,323.0,154.0,52.32
+ITEM1063,Family Pack Chicken Burger Meal,Main Course,264.0,159.0,39.77
+ITEM1064,Regular Crispy Corn,Starter,344.0,155.0,54.94
+ITEM1065,Chef Special Veg Burger Meal,Main Course,461.0,320.0,30.59
+ITEM1066,Family Pack Hot Chocolate Fudge,Dessert,356.0,209.0,41.29
+ITEM1067,Regular Soup Salad Combo,Combo,503.0,194.0,61.43
+ITEM1068,Premium Burger Fries Combo,Combo,388.0,184.0,52.58
+ITEM1069,Lemon Watermelon Cooler,Beverage,146.0,80.0,45.21
+ITEM1070,Jumbo BBQ Chicken Pizza,Main Course,445.0,309.0,30.56
+ITEM1071,Regular Butter Naan,Side,202.0,97.0,51.98
+ITEM1072,Mini Red Velvet Pastry,Dessert,199.0,121.0,39.2
+ITEM1073,Party Pack Veg Kebab Platter,Starter,367.0,178.0,51.5
+ITEM1074,Chef Special Pasta Alfredo,Main Course,396.0,246.0,37.88
+ITEM1075,Large Buttermilk,Beverage,131.0,62.0,52.67
+ITEM1076,Regular Masala Chai,Beverage,169.0,65.0,61.54
+ITEM1077,Mint Buttermilk,Beverage,114.0,71.0,37.72
+ITEM1078,Family Pack BBQ Chicken Pizza,Main Course,535.0,273.0,48.97
+ITEM1079,Value Sandwich Fries Combo,Combo,462.0,302.0,34.63
+ITEM1080,Large Watermelon Cooler,Beverage,227.0,123.0,45.81
+ITEM1081,Large Cheesy Garlic Bread,Side,141.0,72.0,48.94
+ITEM1082,Crispy Bruschetta,Starter,229.0,81.0,64.63
+ITEM1083,Premium Starter Platter Combo,Combo,601.0,303.0,49.58
+ITEM1084,Classic Garlic Bread Sticks,Starter,382.0,144.0,62.3
+ITEM1085,Classic Cheesy Garlic Bread,Side,243.0,90.0,62.96
+ITEM1086,Classic Hummus with Pita,Starter,288.0,146.0,49.31
+ITEM1087,Mint Masala Chai,Beverage,78.0,42.0,46.15
+ITEM1088,Mint Green Tea,Beverage,244.0,160.0,34.43
+ITEM1089,Spicy Peri Peri Fries,Side,139.0,64.0,53.96
+ITEM1090,Family Pack Fruit Custard,Dessert,324.0,224.0,30.86
+ITEM1091,Classic Tandoori Roti,Side,187.0,128.0,31.55
+ITEM1092,Regular Green Salad,Side,167.0,81.0,51.5
+ITEM1093,Family Pack Chicken Biryani,Main Course,254.0,132.0,48.03
+ITEM1094,Chef Special Chicken Biryani,Main Course,304.0,175.0,42.43
+ITEM1095,Double Scoop Hot Chocolate Fudge,Dessert,183.0,97.0,46.99
+ITEM1096,Spicy French Fries,Side,207.0,131.0,36.71
+ITEM1097,Regular Grilled Chicken Steak,Main Course,241.0,146.0,39.42
+ITEM1098,Spicy Onion Rings,Side,171.0,83.0,51.46
+ITEM1099,Single Scoop Cheesecake Slice,Dessert,197.0,98.0,50.25
+ITEM1100,Family Pack Grilled Chicken Steak,Main Course,426.0,241.0,43.43
+ITEM1101,Jumbo Margherita Pizza,Main Course,279.0,188.0,32.62
+ITEM1102,Party Pack Cheese Balls,Starter,400.0,263.0,34.25
+ITEM1103,Large Starter Platter Combo,Combo,350.0,198.0,43.43
+ITEM1104,Classic Salted Lassi,Beverage,159.0,110.0,30.82
+ITEM1105,Classic Butter Naan,Side,188.0,125.0,33.51
+ITEM1106,Family Pack Fruit Custard,Dessert,190.0,102.0,46.32
+ITEM1107,Spicy Sauteed Veggies,Side,138.0,71.0,48.55
+ITEM1108,Cheesy Mashed Potatoes,Side,253.0,159.0,37.15
+ITEM1109,Regular Butter Naan,Side,205.0,103.0,49.76
+ITEM1110,Signature Rasmalai,Dessert,261.0,92.0,64.75
+ITEM1111,Mint Buttermilk,Beverage,162.0,106.0,34.57
+ITEM1112,Classic Butter Naan,Side,141.0,76.0,46.1
+ITEM1113,Family Pack Starter Platter Combo,Combo,506.0,185.0,63.44
+ITEM1114,Jumbo Pasta Arrabiata,Main Course,548.0,338.0,38.32
+ITEM1115,Classic Veg Kebab Platter,Starter,339.0,140.0,58.7
+ITEM1116,Mint Latte,Beverage,183.0,101.0,44.81
+ITEM1117,Mint Lemon Iced Tea,Beverage,210.0,79.0,62.38
+ITEM1118,Classic Peri Peri Fries,Side,142.0,53.0,62.68
+ITEM1119,Double Scoop Hot Chocolate Fudge,Dessert,358.0,222.0,37.99
+ITEM1120,Regular Mojito,Beverage,81.0,40.0,50.62
+ITEM1121,Crispy Paneer Tikka,Starter,153.0,89.0,41.83
+ITEM1122,Tandoori Veg Kebab Platter,Starter,337.0,200.0,40.65
+ITEM1123,Premium Pasta Garlic Bread Combo,Combo,436.0,303.0,30.5
+ITEM1124,Family Pack Indian Thali Combo,Combo,524.0,228.0,56.49
+ITEM1125,Single Scoop Ice Cream Sundae,Dessert,362.0,240.0,33.7
+ITEM1126,Regular Green Salad,Side,184.0,125.0,32.07
+ITEM1127,Tandoori Cheese Balls,Starter,212.0,89.0,58.02
+ITEM1128,Chef Special Farmhouse Pizza,Main Course,480.0,186.0,61.25
+ITEM1129,Crispy Chicken Wings,Starter,306.0,147.0,51.96
+ITEM1130,Value Sandwich Fries Combo,Combo,623.0,241.0,61.32
+ITEM1131,Classic Orange Juice,Beverage,252.0,156.0,38.1
+ITEM1132,Spicy Butter Naan,Side,236.0,128.0,45.76
+ITEM1133,Regular Starter Platter Combo,Combo,411.0,193.0,53.04
+ITEM1134,Classic Espresso Shot,Beverage,249.0,162.0,34.94
+ITEM1135,Regular Cheese Balls,Starter,187.0,76.0,59.36
+ITEM1136,Premium Burger Fries Combo,Combo,482.0,242.0,49.79
+ITEM1137,Value Pasta Garlic Bread Combo,Combo,389.0,262.0,32.65
+ITEM1138,Family Pack Brownie with Ice Cream,Dessert,169.0,91.0,46.15
+ITEM1139,Mint Latte,Beverage,98.0,52.0,46.94
+ITEM1140,Family Pack Sandwich Fries Combo,Combo,610.0,298.0,51.15
+ITEM1141,Classic Fresh Lime Soda,Beverage,213.0,134.0,37.09
+ITEM1142,Mini Cheesecake Slice,Dessert,338.0,213.0,36.98
+ITEM1143,Large Veg Burger Meal,Main Course,398.0,256.0,35.68
+ITEM1144,Regular Cheese Balls,Starter,369.0,231.0,37.4
+ITEM1145,Mini Gulab Jamun,Dessert,173.0,89.0,48.55
+ITEM1146,Signature Cheesecake Slice,Dessert,237.0,91.0,61.6
+ITEM1147,Large Green Salad,Side,219.0,151.0,31.05
+ITEM1148,Regular Orange Juice,Beverage,71.0,42.0,40.85
+ITEM1149,Party Pack Garlic Bread Sticks,Starter,412.0,226.0,45.15
+ITEM1150,Family Pack Starter Platter Combo,Combo,564.0,322.0,42.91
+ITEM1151,Family Pack Indian Thali Combo,Combo,468.0,228.0,51.28
+ITEM1152,Signature Fruit Custard,Dessert,340.0,213.0,37.35
+ITEM1153,Tandoori Chicken Wings,Starter,184.0,67.0,63.59
+ITEM1154,Family Pack Starter Platter Combo,Combo,377.0,149.0,60.48
+ITEM1155,Classic Fresh Lime Soda,Beverage,236.0,151.0,36.02
+ITEM1156,Classic Orange Juice,Beverage,219.0,95.0,56.62
+ITEM1157,Classic Paneer Tikka,Starter,296.0,122.0,58.78
+ITEM1158,Large Soup Salad Combo,Combo,616.0,251.0,59.25
+ITEM1159,Jumbo Chicken Burger Meal,Main Course,221.0,144.0,34.84
+ITEM1160,Jumbo Chicken Burger Meal,Main Course,492.0,335.0,31.91
+ITEM1161,Large Burger Fries Combo,Combo,497.0,218.0,56.14
+ITEM1162,Value Sandwich Fries Combo,Combo,500.0,341.0,31.8
+ITEM1163,Regular Burger Fries Combo,Combo,605.0,421.0,30.41
+ITEM1164,Family Pack Biryani Raita Combo,Combo,621.0,345.0,44.44
+ITEM1165,Regular French Fries,Side,256.0,175.0,31.64
+ITEM1166,Party Pack Cheese Balls,Starter,211.0,142.0,32.7
+ITEM1167,Classic Green Tea,Beverage,173.0,61.0,64.74
+ITEM1168,Large Peri Peri Fries,Side,249.0,111.0,55.42
+ITEM1169,Double Scoop Mousse Cup,Dessert,352.0,159.0,54.83
+ITEM1170,Classic Latte,Beverage,115.0,71.0,38.26
+ITEM1171,Classic French Fries,Side,141.0,86.0,39.01
+ITEM1172,Tandoori Veg Spring Rolls,Starter,185.0,84.0,54.59
+ITEM1173,Value Starter Platter Combo,Combo,406.0,261.0,35.71
+ITEM1174,Signature Red Velvet Pastry,Dessert,285.0,118.0,58.6
+ITEM1175,Classic Chicken Wings,Starter,264.0,111.0,57.95
+ITEM1176,Family Pack Coffee Dessert Combo,Combo,352.0,214.0,39.2
+ITEM1177,Regular Chicken Tikka,Starter,298.0,187.0,37.25
+ITEM1178,Regular Herbal Tea,Beverage,254.0,89.0,64.96
+ITEM1179,Premium Soup Salad Combo,Combo,588.0,280.0,52.38
+ITEM1180,Family Pack Starter Platter Combo,Combo,529.0,263.0,50.28
+ITEM1181,Regular Veg Biryani,Main Course,338.0,234.0,30.77
+ITEM1182,Signature Ice Cream Sundae,Dessert,250.0,123.0,50.8
+ITEM1183,Large Watermelon Cooler,Beverage,255.0,103.0,59.61
+ITEM1184,Chef Special Veg Lasagna,Main Course,315.0,138.0,56.19
+ITEM1185,Tandoori Masala Nachos,Starter,167.0,115.0,31.14
+ITEM1186,Double Scoop Hot Chocolate Fudge,Dessert,120.0,81.0,32.5
+ITEM1187,Jumbo Pasta Arrabiata,Main Course,376.0,177.0,52.93
+ITEM1188,Classic Orange Juice,Beverage,103.0,42.0,59.22
+ITEM1189,Signature Gulab Jamun,Dessert,366.0,133.0,63.66
+ITEM1190,Cheesy Coleslaw,Side,170.0,100.0,41.18
+ITEM1191,Value Indian Thali Combo,Combo,508.0,280.0,44.88
+ITEM1192,Large Chicken Burger Meal,Main Course,485.0,185.0,61.86
+ITEM1193,Spicy Peri Peri Fries,Side,179.0,62.0,65.36
+ITEM1194,Mint Buttermilk,Beverage,241.0,153.0,36.51
+ITEM1195,Spicy Tandoori Roti,Side,237.0,145.0,38.82
+ITEM1196,Large Soup Salad Combo,Combo,640.0,407.0,36.41
+ITEM1197,Regular Margherita Pizza,Main Course,313.0,116.0,62.94
+ITEM1198,Lemon Orange Juice,Beverage,180.0,73.0,59.44
+ITEM1199,Large Cold Coffee,Beverage,194.0,103.0,46.91
+ITEM1200,Large Onion Rings,Side,167.0,59.0,64.67
+ITEM1201,Double Scoop Hot Chocolate Fudge,Dessert,125.0,49.0,60.8
+ITEM1202,Double Scoop Tiramisu Jar,Dessert,273.0,116.0,57.51
+ITEM1203,Family Pack Burger Fries Combo,Combo,489.0,270.0,44.79
+ITEM1204,Chef Special Veg Burger Meal,Main Course,232.0,90.0,61.21
+ITEM1205,Jumbo Pasta Arrabiata,Main Course,330.0,137.0,58.48
+ITEM1206,Mini Mousse Cup,Dessert,237.0,121.0,48.95
+ITEM1207,Double Scoop Tiramisu Jar,Dessert,335.0,150.0,55.22
+ITEM1208,Family Pack Hot Chocolate Fudge,Dessert,164.0,69.0,57.93
+ITEM1209,Chef Special Chicken Biryani,Main Course,316.0,181.0,42.72
+ITEM1210,Crispy Veg Spring Rolls,Starter,361.0,208.0,42.38
+ITEM1211,Regular Pasta Arrabiata,Main Course,318.0,126.0,60.38
+ITEM1212,Double Scoop Ice Cream Sundae,Dessert,259.0,145.0,44.02
+ITEM1213,Crispy Bruschetta,Starter,257.0,176.0,31.52
+ITEM1214,Regular Pizza Garlic Bread Combo,Combo,498.0,296.0,40.56
+ITEM1215,Classic Herbal Tea,Beverage,133.0,66.0,50.38
+ITEM1216,Large Margherita Pizza,Main Course,546.0,194.0,64.47
+ITEM1217,Chef Special BBQ Chicken Pizza,Main Course,380.0,214.0,43.68
+ITEM1218,Mini Rasmalai,Dessert,153.0,93.0,39.22
+ITEM1219,Value Pasta Garlic Bread Combo,Combo,566.0,214.0,62.19
+ITEM1220,Classic Chicken Wings,Starter,347.0,203.0,41.5
+ITEM1221,Spicy Sauteed Veggies,Side,204.0,77.0,62.25
+ITEM1222,Premium Indian Thali Combo,Combo,417.0,181.0,56.59
+ITEM1223,Classic Tandoori Roti,Side,229.0,82.0,64.19
+ITEM1224,Classic Veg Spring Rolls,Starter,270.0,128.0,52.59
+ITEM1225,Classic Herb Rice,Side,221.0,78.0,64.71
+ITEM1226,Large Lemon Iced Tea,Beverage,177.0,67.0,62.15
+ITEM1227,Large Biryani Raita Combo,Combo,514.0,259.0,49.61
+ITEM1228,Large Green Tea,Beverage,125.0,78.0,37.6
+ITEM1229,Regular Veg Burger Meal,Main Course,392.0,182.0,53.57
+ITEM1230,Large French Fries,Side,202.0,136.0,32.67
+ITEM1231,Mini Mousse Cup,Dessert,215.0,103.0,52.09
+ITEM1232,Jumbo Chicken Biryani,Main Course,540.0,208.0,61.48
+ITEM1233,Regular Crispy Corn,Starter,207.0,83.0,59.9
+ITEM1234,Large Sweet Lassi,Beverage,231.0,110.0,52.38
+ITEM1235,Family Pack Mousse Cup,Dessert,376.0,167.0,55.59
+ITEM1236,Signature Rasmalai,Dessert,212.0,131.0,38.21
+ITEM1237,Tandoori Crispy Corn,Starter,170.0,75.0,55.88
+ITEM1238,Large Chicken Burger Meal,Main Course,318.0,165.0,48.11
+ITEM1239,Chef Special Chicken Biryani,Main Course,340.0,209.0,38.53
+ITEM1240,Premium Pizza Garlic Bread Combo,Combo,590.0,297.0,49.66
+ITEM1241,Regular Grilled Chicken Steak,Main Course,501.0,289.0,42.32
+ITEM1242,Regular Crispy Corn,Starter,263.0,170.0,35.36
+ITEM1243,Classic Veg Spring Rolls,Starter,331.0,158.0,52.27
+ITEM1244,Regular Coleslaw,Side,210.0,121.0,42.38
+ITEM1245,Family Pack Veg Biryani,Main Course,381.0,204.0,46.46
+ITEM1246,Jumbo BBQ Chicken Pizza,Main Course,227.0,102.0,55.07
+ITEM1247,Large Stuffed Paratha Platter,Main Course,331.0,115.0,65.26
+ITEM1248,Regular Green Tea,Beverage,104.0,70.0,32.69
+ITEM1249,Mint Watermelon Cooler,Beverage,130.0,49.0,62.31
+ITEM1250,Regular Veg Burger Meal,Main Course,460.0,181.0,60.65
+ITEM1251,Large Farmhouse Pizza,Main Course,371.0,193.0,47.98
+ITEM1252,Family Pack Chicken Biryani,Main Course,332.0,204.0,38.55
+ITEM1253,Double Scoop Brownie with Ice Cream,Dessert,248.0,120.0,51.61
+ITEM1254,Single Scoop Chocolate Brownie,Dessert,209.0,124.0,40.67
+ITEM1255,Family Pack Burger Fries Combo,Combo,350.0,223.0,36.29
+ITEM1256,Large Veg Biryani,Main Course,248.0,96.0,61.29
+ITEM1257,Crispy Cheese Balls,Starter,177.0,82.0,53.67
+ITEM1258,Chef Special BBQ Chicken Pizza,Main Course,503.0,208.0,58.65
+ITEM1259,Classic Tandoori Roti,Side,139.0,63.0,54.68
+ITEM1260,Double Scoop Gulab Jamun,Dessert,149.0,96.0,35.57
+ITEM1261,Regular Espresso Shot,Beverage,168.0,68.0,59.52
+ITEM1262,Classic Masala Chai,Beverage,175.0,115.0,34.29
+ITEM1263,Tandoori Veg Kebab Platter,Starter,284.0,152.0,46.48
+ITEM1264,Large Burger Fries Combo,Combo,633.0,385.0,39.18
+ITEM1265,Large Pasta Alfredo,Main Course,445.0,221.0,50.34
+ITEM1266,Regular Veg Biryani,Main Course,312.0,126.0,59.62
+ITEM1267,Cheesy Onion Rings,Side,259.0,99.0,61.78
+ITEM1268,Mint Lemon Iced Tea,Beverage,130.0,68.0,47.69
+ITEM1269,Double Scoop Ice Cream Sundae,Dessert,121.0,76.0,37.19
+ITEM1270,Family Pack Tiramisu Jar,Dessert,213.0,126.0,40.85
+ITEM1271,Mini Fruit Custard,Dessert,210.0,115.0,45.24
+ITEM1272,Premium Burger Fries Combo,Combo,600.0,232.0,61.33
+ITEM1273,Regular Peri Peri Fries,Side,226.0,92.0,59.29
+ITEM1274,Value Starter Platter Combo,Combo,458.0,232.0,49.34
+ITEM1275,Cheesy Butter Naan,Side,235.0,162.0,31.06
+ITEM1276,Regular BBQ Chicken Pizza,Main Course,464.0,319.0,31.25
+ITEM1277,Spicy Mashed Potatoes,Side,209.0,140.0,33.01
+ITEM1278,Mini Brownie with Ice Cream,Dessert,126.0,83.0,34.13
+ITEM1279,Jumbo Veg Biryani,Main Course,262.0,180.0,31.3
+ITEM1280,Large Peri Peri Fries,Side,158.0,89.0,43.67
+ITEM1281,Premium Coffee Dessert Combo,Combo,524.0,332.0,36.64
+ITEM1282,Value Burger Fries Combo,Combo,619.0,274.0,55.74
+ITEM1283,Regular Crispy Corn,Starter,297.0,112.0,62.29
+ITEM1284,Single Scoop Rasmalai,Dessert,309.0,172.0,44.34
+ITEM1285,Crispy Masala Nachos,Starter,253.0,93.0,63.24
+ITEM1286,Large Cappuccino,Beverage,216.0,90.0,58.33
+ITEM1287,Tandoori Garlic Bread Sticks,Starter,311.0,147.0,52.73
+ITEM1288,Signature Mousse Cup,Dessert,353.0,202.0,42.78
+ITEM1289,Regular Butter Naan,Side,166.0,96.0,42.17
+ITEM1290,Single Scoop Red Velvet Pastry,Dessert,329.0,179.0,45.59
+ITEM1291,Chef Special Chicken Burger Meal,Main Course,250.0,111.0,55.6
+ITEM1292,Jumbo Margherita Pizza,Main Course,536.0,307.0,42.72
+ITEM1293,Regular Lemon Iced Tea,Beverage,146.0,83.0,43.15
+ITEM1294,Regular Orange Juice,Beverage,224.0,124.0,44.64
+ITEM1295,Signature Fruit Custard,Dessert,191.0,132.0,30.89
+ITEM1296,Classic Cheese Balls,Starter,370.0,161.0,56.49
+ITEM1297,Regular Crispy Corn,Starter,219.0,148.0,32.42
+ITEM1298,Party Pack Paneer Tikka,Starter,215.0,126.0,41.4
+ITEM1299,Large Starter Platter Combo,Combo,483.0,293.0,39.34
+ITEM1300,Regular Bruschetta,Starter,190.0,120.0,36.84
+ITEM1301,Cheesy Sauteed Veggies,Side,243.0,100.0,58.85
+ITEM1302,Classic Lemon Iced Tea,Beverage,235.0,129.0,45.11
+ITEM1303,Crispy Tandoori Momos,Starter,241.0,86.0,64.32
+ITEM1304,Large Margherita Pizza,Main Course,289.0,186.0,35.64
+ITEM1305,Jumbo BBQ Chicken Pizza,Main Course,351.0,125.0,64.39
+ITEM1306,Single Scoop Red Velvet Pastry,Dessert,367.0,166.0,54.77
+ITEM1307,Signature Rasmalai,Dessert,172.0,97.0,43.6
+ITEM1308,Mint Latte,Beverage,88.0,32.0,63.64
+ITEM1309,Family Pack Grilled Chicken Steak,Main Course,477.0,249.0,47.8
+ITEM1310,Crispy Veg Spring Rolls,Starter,283.0,124.0,56.18
+ITEM1311,Regular Peri Peri Fries,Side,240.0,114.0,52.5
+ITEM1312,Regular Biryani Raita Combo,Combo,572.0,242.0,57.69
+ITEM1313,Family Pack Chocolate Brownie,Dessert,213.0,93.0,56.34
+ITEM1314,Value Pasta Garlic Bread Combo,Combo,623.0,354.0,43.18
+ITEM1315,Classic Mashed Potatoes,Side,149.0,75.0,49.66
+ITEM1316,Value Pasta Garlic Bread Combo,Combo,454.0,172.0,62.11
+ITEM1317,Mini Tiramisu Jar,Dessert,176.0,97.0,44.89
+ITEM1318,Large Sauteed Veggies,Side,255.0,155.0,39.22
+ITEM1319,Cheesy French Fries,Side,212.0,122.0,42.45
+ITEM1320,Family Pack Coffee Dessert Combo,Combo,544.0,234.0,56.99
+ITEM1321,Family Pack Coffee Dessert Combo,Combo,638.0,316.0,50.47
+ITEM1322,Signature Gulab Jamun,Dessert,291.0,137.0,52.92
+ITEM1323,Family Pack Mousse Cup,Dessert,304.0,197.0,35.2
+ITEM1324,Classic Latte,Beverage,115.0,71.0,38.26
+ITEM1325,Crispy Paneer Tikka,Starter,222.0,77.0,65.32
+ITEM1326,Value Coffee Dessert Combo,Combo,357.0,232.0,35.01
+ITEM1327,Crispy Veg Kebab Platter,Starter,188.0,125.0,33.51
+ITEM1328,Premium Pasta Garlic Bread Combo,Combo,499.0,291.0,41.68
+ITEM1329,Large Herb Rice,Side,239.0,111.0,53.56
+ITEM1330,Mint Masala Chai,Beverage,213.0,112.0,47.42
+ITEM1331,Mini Chocolate Brownie,Dessert,299.0,183.0,38.8
+ITEM1332,Single Scoop Mousse Cup,Dessert,167.0,98.0,41.32
+ITEM1333,Spicy French Fries,Side,153.0,70.0,54.25
+ITEM1334,Classic Sweet Lassi,Beverage,225.0,118.0,47.56
+ITEM1335,Spicy Peri Peri Fries,Side,139.0,93.0,33.09
+ITEM1336,Regular Veg Spring Rolls,Starter,214.0,83.0,61.21
+ITEM1337,Single Scoop Fruit Custard,Dessert,146.0,93.0,36.3
+ITEM1338,Large Green Tea,Beverage,207.0,103.0,50.24
+ITEM1339,Double Scoop Gulab Jamun,Dessert,187.0,85.0,54.55
+ITEM1340,Large Mashed Potatoes,Side,134.0,76.0,43.28
+ITEM1341,Large Latte,Beverage,243.0,169.0,30.45
+ITEM1342,Premium Sandwich Fries Combo,Combo,449.0,266.0,40.76
+ITEM1343,Regular Chicken Tikka,Starter,212.0,92.0,56.6
+ITEM1344,Large Pasta Garlic Bread Combo,Combo,635.0,292.0,54.02
+ITEM1345,Mint Lemon Iced Tea,Beverage,161.0,98.0,39.13
+ITEM1346,Regular Green Salad,Side,167.0,88.0,47.31
+ITEM1347,Family Pack Ice Cream Sundae,Dessert,348.0,182.0,47.7
+ITEM1348,Large Butter Naan,Side,214.0,123.0,42.52
+ITEM1349,Mint Watermelon Cooler,Beverage,121.0,66.0,45.45
+ITEM1350,Large Pizza Garlic Bread Combo,Combo,419.0,218.0,47.97
+ITEM1351,Classic Sweet Lassi,Beverage,75.0,35.0,53.33
+ITEM1352,Family Pack Indian Thali Combo,Combo,545.0,262.0,51.93
+ITEM1353,Classic Cheesy Garlic Bread,Side,168.0,60.0,64.29
+ITEM1354,Classic Masala Nachos,Starter,201.0,70.0,65.17
+ITEM1355,Party Pack Masala Nachos,Starter,150.0,72.0,52.0
+ITEM1356,Family Pack Paneer Butter Masala,Main Course,388.0,212.0,45.36
+ITEM1357,Chef Special Veg Lasagna,Main Course,445.0,208.0,53.26
+ITEM1358,Value Soup Salad Combo,Combo,420.0,274.0,34.76
+ITEM1359,Double Scoop Rasmalai,Dessert,197.0,80.0,59.39
+ITEM1360,Signature Gulab Jamun,Dessert,165.0,76.0,53.94
+ITEM1361,Double Scoop Mousse Cup,Dessert,302.0,147.0,51.32
+ITEM1362,Signature Gulab Jamun,Dessert,245.0,121.0,50.61
+ITEM1363,Chef Special Chicken Biryani,Main Course,421.0,157.0,62.71
+ITEM1364,Crispy Bruschetta,Starter,155.0,88.0,43.23
+ITEM1365,Premium Burger Fries Combo,Combo,525.0,279.0,46.86
+ITEM1366,Family Pack Hot Chocolate Fudge,Dessert,199.0,84.0,57.79
+ITEM1367,Value Pizza Garlic Bread Combo,Combo,410.0,217.0,47.07
+ITEM1368,Regular Stuffed Paratha Platter,Main Course,323.0,200.0,38.08
+ITEM1369,Regular Chicken Wings,Starter,304.0,121.0,60.2
+ITEM1370,Crispy Crispy Corn,Starter,291.0,152.0,47.77
+ITEM1371,Classic Garlic Bread Sticks,Starter,250.0,102.0,59.2
+ITEM1372,Large Pasta Garlic Bread Combo,Combo,362.0,211.0,41.71
+ITEM1373,Chef Special Chicken Biryani,Main Course,543.0,223.0,58.93
+ITEM1374,Large Pasta Garlic Bread Combo,Combo,414.0,203.0,50.97
+ITEM1375,Chef Special Pasta Arrabiata,Main Course,234.0,122.0,47.86
+ITEM1376,Cheesy Butter Naan,Side,246.0,132.0,46.34
+ITEM1377,Large French Fries,Side,133.0,74.0,44.36
+ITEM1378,Jumbo Paneer Butter Masala,Main Course,276.0,186.0,32.61
+ITEM1379,Signature Ice Cream Sundae,Dessert,348.0,139.0,60.06
+ITEM1380,Classic Veg Spring Rolls,Starter,267.0,142.0,46.82
+ITEM1381,Regular Tandoori Roti,Side,191.0,66.0,65.45
+ITEM1382,Cheesy Sauteed Veggies,Side,248.0,137.0,44.76
+ITEM1383,Tandoori Cheese Balls,Starter,174.0,99.0,43.1
+ITEM1384,Classic Tandoori Roti,Side,188.0,116.0,38.3
+ITEM1385,Lemon Cappuccino,Beverage,151.0,59.0,60.93
+ITEM1386,Lemon Green Tea,Beverage,167.0,88.0,47.31
+ITEM1387,Large Tandoori Roti,Side,170.0,87.0,48.82
+ITEM1388,Family Pack Fruit Custard,Dessert,171.0,83.0,51.46
+ITEM1389,Classic Herbal Tea,Beverage,86.0,49.0,43.02
+ITEM1390,Double Scoop Tiramisu Jar,Dessert,343.0,159.0,53.64
+ITEM1391,Regular Veg Lasagna,Main Course,447.0,305.0,31.77
+ITEM1392,Party Pack Veg Kebab Platter,Starter,413.0,266.0,35.59
+ITEM1393,Classic Peri Peri Fries,Side,138.0,91.0,34.06
+ITEM1394,Regular Lemon Iced Tea,Beverage,171.0,116.0,32.16
+ITEM1395,Value Coffee Dessert Combo,Combo,535.0,221.0,58.69
+ITEM1396,Single Scoop Red Velvet Pastry,Dessert,207.0,141.0,31.88
+ITEM1397,Regular Green Salad,Side,212.0,89.0,58.02
+ITEM1398,Chef Special Chicken Biryani,Main Course,301.0,170.0,43.52
+ITEM1399,Chef Special Dal Makhani with Rice,Main Course,285.0,190.0,33.33
+ITEM1400,Regular Latte,Beverage,234.0,152.0,35.04
+ITEM1401,Cheesy Mashed Potatoes,Side,201.0,74.0,63.18
+ITEM1402,Classic Cheesy Garlic Bread,Side,158.0,73.0,53.8
+ITEM1403,Family Pack Biryani Raita Combo,Combo,615.0,320.0,47.97
+ITEM1404,Regular Cheesy Garlic Bread,Side,162.0,60.0,62.96
+ITEM1405,Jumbo Pasta Arrabiata,Main Course,222.0,132.0,40.54
+ITEM1406,Jumbo Veg Lasagna,Main Course,228.0,112.0,50.88
+ITEM1407,Classic Chicken Tikka,Starter,418.0,161.0,61.48
+ITEM1408,Jumbo Paneer Butter Masala,Main Course,234.0,121.0,48.29
+ITEM1409,Large Pasta Alfredo,Main Course,284.0,148.0,47.89
+ITEM1410,Tandoori Hummus with Pita,Starter,178.0,109.0,38.76
+ITEM1411,Spicy Herb Rice,Side,206.0,85.0,58.74
+ITEM1412,Jumbo Paneer Butter Masala,Main Course,343.0,125.0,63.56
+ITEM1413,Crispy Hummus with Pita,Starter,343.0,166.0,51.6
+ITEM1414,Classic Tandoori Roti,Side,130.0,75.0,42.31
+ITEM1415,Regular Burger Fries Combo,Combo,636.0,319.0,49.84
+ITEM1416,Double Scoop Tiramisu Jar,Dessert,358.0,147.0,58.94
+ITEM1417,Crispy Bruschetta,Starter,207.0,74.0,64.25
+ITEM1418,Tandoori Crispy Corn,Starter,418.0,153.0,63.4
+ITEM1419,Large Coleslaw,Side,252.0,112.0,55.56
+ITEM1420,Classic Sweet Lassi,Beverage,175.0,108.0,38.29
+ITEM1421,Double Scoop Hot Chocolate Fudge,Dessert,202.0,101.0,50.0
+ITEM1422,Family Pack Chicken Biryani,Main Course,374.0,244.0,34.76
+ITEM1423,Large Sweet Lassi,Beverage,208.0,106.0,49.04
+ITEM1424,Classic Cheesy Garlic Bread,Side,238.0,156.0,34.45
+ITEM1425,Spicy Herb Rice,Side,207.0,141.0,31.88
+ITEM1426,Classic Herb Rice,Side,166.0,78.0,53.01
+ITEM1427,Lemon Herbal Tea,Beverage,236.0,141.0,40.25
+ITEM1428,Spicy Cheesy Garlic Bread,Side,181.0,91.0,49.72
+ITEM1429,Signature Red Velvet Pastry,Dessert,286.0,100.0,65.03
+ITEM1430,Regular Herbal Tea,Beverage,217.0,146.0,32.72
+ITEM1431,Premium Pizza Garlic Bread Combo,Combo,574.0,297.0,48.26
+ITEM1432,Family Pack Brownie with Ice Cream,Dessert,195.0,93.0,52.31
+ITEM1433,Family Pack Burger Fries Combo,Combo,580.0,355.0,38.79
+ITEM1434,Regular Biryani Raita Combo,Combo,495.0,243.0,50.91
+ITEM1435,Mini Fruit Custard,Dessert,208.0,111.0,46.63
+ITEM1436,Classic Sauteed Veggies,Side,153.0,74.0,51.63
+ITEM1437,Signature Brownie with Ice Cream,Dessert,365.0,137.0,62.47
+ITEM1438,Regular Cold Coffee,Beverage,176.0,88.0,50.0
+ITEM1439,Large Butter Naan,Side,214.0,118.0,44.86
+ITEM1440,Chef Special Chicken Burger Meal,Main Course,417.0,290.0,30.46
+ITEM1441,Regular Chicken Tikka,Starter,207.0,97.0,53.14
+ITEM1442,Family Pack BBQ Chicken Pizza,Main Course,384.0,166.0,56.77
+ITEM1443,Large Salted Lassi,Beverage,178.0,78.0,56.18
+ITEM1444,Spicy Coleslaw,Side,152.0,100.0,34.21
+ITEM1445,Lemon Cappuccino,Beverage,128.0,72.0,43.75
+ITEM1446,Regular Sauteed Veggies,Side,164.0,109.0,33.54
+ITEM1447,Family Pack Burger Fries Combo,Combo,565.0,323.0,42.83
+ITEM1448,Tandoori Chicken Tikka,Starter,394.0,179.0,54.57
+ITEM1449,Signature Tiramisu Jar,Dessert,269.0,112.0,58.36
+ITEM1450,Double Scoop Brownie with Ice Cream,Dessert,135.0,65.0,51.85
+ITEM1451,Signature Tiramisu Jar,Dessert,160.0,90.0,43.75
+ITEM1452,Family Pack Soup Salad Combo,Combo,355.0,142.0,60.0
+ITEM1453,Crispy Tandoori Momos,Starter,224.0,138.0,38.39
+ITEM1454,Value Soup Salad Combo,Combo,474.0,239.0,49.58
+ITEM1455,Lemon Orange Juice,Beverage,127.0,69.0,45.67
+ITEM1456,Regular Pasta Arrabiata,Main Course,244.0,148.0,39.34
+ITEM1457,Regular Margherita Pizza,Main Course,407.0,226.0,44.47
+ITEM1458,Family Pack Veg Lasagna,Main Course,464.0,245.0,47.2
+ITEM1459,Party Pack Veg Spring Rolls,Starter,191.0,109.0,42.93
+ITEM1460,Large Lemon Iced Tea,Beverage,198.0,124.0,37.37
+ITEM1461,Regular Watermelon Cooler,Beverage,148.0,63.0,57.43
+ITEM1462,Lemon Mojito,Beverage,169.0,72.0,57.4
+ITEM1463,Regular Pasta Arrabiata,Main Course,449.0,267.0,40.53
+ITEM1464,Regular Paneer Butter Masala,Main Course,354.0,238.0,32.77
+ITEM1465,Regular Veg Lasagna,Main Course,431.0,157.0,63.57
+ITEM1466,Large Margherita Pizza,Main Course,471.0,171.0,63.69
+ITEM1467,Party Pack Veg Spring Rolls,Starter,288.0,152.0,47.22
+ITEM1468,Large Veg Lasagna,Main Course,539.0,346.0,35.81
+ITEM1469,Large Lemon Iced Tea,Beverage,176.0,104.0,40.91
+ITEM1470,Premium Burger Fries Combo,Combo,443.0,248.0,44.02
+ITEM1471,Lemon Fresh Lime Soda,Beverage,82.0,56.0,31.71
+ITEM1472,Value Soup Salad Combo,Combo,573.0,252.0,56.02
+ITEM1473,Lemon Herbal Tea,Beverage,126.0,68.0,46.03
+ITEM1474,Classic Cheesy Garlic Bread,Side,125.0,70.0,44.0
+ITEM1475,Large Cappuccino,Beverage,75.0,35.0,53.33
+ITEM1476,Crispy Chicken Wings,Starter,344.0,120.0,65.12
+ITEM1477,Classic Bruschetta,Starter,355.0,235.0,33.8
+ITEM1478,Large Indian Thali Combo,Combo,361.0,236.0,34.63
+ITEM1479,Regular Veg Burger Meal,Main Course,421.0,259.0,38.48
+ITEM1480,Large Hot Coffee,Beverage,234.0,128.0,45.3
+ITEM1481,Large Green Tea,Beverage,231.0,82.0,64.5
+ITEM1482,Regular Indian Thali Combo,Combo,494.0,236.0,52.23
+ITEM1483,Family Pack Burger Fries Combo,Combo,428.0,188.0,56.07
+ITEM1484,Classic Cappuccino,Beverage,242.0,150.0,38.02
+ITEM1485,Tandoori Chicken Wings,Starter,333.0,210.0,36.94
+ITEM1486,Tandoori Veg Spring Rolls,Starter,234.0,159.0,32.05
+ITEM1487,Large Hot Coffee,Beverage,219.0,136.0,37.9
+ITEM1488,Jumbo BBQ Chicken Pizza,Main Course,386.0,143.0,62.95
+ITEM1489,Family Pack Indian Thali Combo,Combo,535.0,371.0,30.65
+ITEM1490,Large Veg Lasagna,Main Course,343.0,150.0,56.27
+ITEM1491,Regular Bruschetta,Starter,338.0,153.0,54.73
+ITEM1492,Classic Onion Rings,Side,189.0,67.0,64.55
+ITEM1493,Classic Watermelon Cooler,Beverage,227.0,104.0,54.19
+ITEM1494,Tandoori Veg Kebab Platter,Starter,237.0,118.0,50.21
+ITEM1495,Classic Hot Coffee,Beverage,88.0,56.0,36.36
+ITEM1496,Classic Paneer Tikka,Starter,258.0,117.0,54.65
+ITEM1497,Crispy Garlic Bread Sticks,Starter,254.0,100.0,60.63
+ITEM1498,Double Scoop Mousse Cup,Dessert,351.0,148.0,57.83
+ITEM1499,Large Herb Rice,Side,228.0,126.0,44.74
+ITEM1500,Tandoori Garlic Bread Sticks,Starter,332.0,162.0,51.2
+ITEM1501,Double Scoop Gulab Jamun,Dessert,189.0,130.0,31.22
+ITEM1502,Party Pack Tandoori Momos,Starter,167.0,63.0,62.28
+ITEM1503,Signature Ice Cream Sundae,Dessert,345.0,185.0,46.38
+ITEM1504,Family Pack Pasta Garlic Bread Combo,Combo,411.0,183.0,55.47
+ITEM1505,Family Pack Red Velvet Pastry,Dessert,136.0,51.0,62.5
+ITEM1506,Cheesy Mashed Potatoes,Side,192.0,97.0,49.48
+ITEM1507,Lemon Hot Coffee,Beverage,200.0,87.0,56.5
+ITEM1508,Lemon Masala Chai,Beverage,211.0,122.0,42.18
+ITEM1509,Double Scoop Red Velvet Pastry,Dessert,206.0,138.0,33.01
+ITEM1510,Classic Bruschetta,Starter,317.0,159.0,49.84
+ITEM1511,Regular French Fries,Side,156.0,79.0,49.36
+ITEM1512,Cheesy Cheesy Garlic Bread,Side,193.0,106.0,45.08
+ITEM1513,Large Pasta Garlic Bread Combo,Combo,525.0,203.0,61.33
+ITEM1514,Regular Herb Rice,Side,230.0,84.0,63.48
+ITEM1515,Party Pack Veg Spring Rolls,Starter,299.0,112.0,62.54
+ITEM1516,Lemon Cappuccino,Beverage,175.0,92.0,47.43
+ITEM1517,Spicy Sauteed Veggies,Side,154.0,82.0,46.75
+ITEM1518,Regular Cappuccino,Beverage,143.0,63.0,55.94
+ITEM1519,Premium Burger Fries Combo,Combo,576.0,209.0,63.72
+ITEM1520,Lemon Masala Chai,Beverage,131.0,45.0,65.65
+ITEM1521,Classic Masala Nachos,Starter,273.0,136.0,50.18
+ITEM1522,Chef Special Veg Burger Meal,Main Course,308.0,118.0,61.69
+ITEM1523,Classic Watermelon Cooler,Beverage,149.0,98.0,34.23
+ITEM1524,Cheesy Sauteed Veggies,Side,144.0,67.0,53.47
+ITEM1525,Regular Starter Platter Combo,Combo,371.0,201.0,45.82
+ITEM1526,Crispy Hummus with Pita,Starter,196.0,96.0,51.02
+ITEM1527,Tandoori Bruschetta,Starter,289.0,177.0,38.75
+ITEM1528,Party Pack Garlic Bread Sticks,Starter,415.0,210.0,49.4
+ITEM1529,Classic Coleslaw,Side,205.0,81.0,60.49
+ITEM1530,Value Sandwich Fries Combo,Combo,417.0,240.0,42.45
+ITEM1531,Family Pack Mousse Cup,Dessert,322.0,133.0,58.7
+ITEM1532,Party Pack Crispy Corn,Starter,178.0,78.0,56.18
+ITEM1533,Classic Espresso Shot,Beverage,179.0,97.0,45.81
+ITEM1534,Classic Paneer Tikka,Starter,340.0,147.0,56.76
+ITEM1535,Family Pack Coffee Dessert Combo,Combo,532.0,187.0,64.85
+ITEM1536,Large Coffee Dessert Combo,Combo,404.0,250.0,38.12
+ITEM1537,Family Pack Tiramisu Jar,Dessert,185.0,128.0,30.81
+ITEM1538,Classic Salted Lassi,Beverage,162.0,106.0,34.57
+ITEM1539,Classic Espresso Shot,Beverage,230.0,83.0,63.91
+ITEM1540,Regular Green Tea,Beverage,256.0,91.0,64.45
+ITEM1541,Classic Tandoori Momos,Starter,303.0,117.0,61.39
+ITEM1542,Party Pack Chicken Tikka,Starter,259.0,144.0,44.4
+ITEM1543,Classic Lemon Iced Tea,Beverage,198.0,112.0,43.43
+ITEM1544,Value Burger Fries Combo,Combo,383.0,225.0,41.25
+ITEM1545,Mini Gulab Jamun,Dessert,305.0,121.0,60.33
+ITEM1546,Family Pack Veg Burger Meal,Main Course,306.0,124.0,59.48
+ITEM1547,Mint Sweet Lassi,Beverage,100.0,40.0,60.0
+ITEM1548,Single Scoop Gulab Jamun,Dessert,315.0,214.0,32.06
+ITEM1549,Family Pack Fruit Custard,Dessert,221.0,119.0,46.15
+ITEM1550,Signature Cheesecake Slice,Dessert,225.0,100.0,55.56
+ITEM1551,Classic Watermelon Cooler,Beverage,185.0,102.0,44.86
+ITEM1552,Large Soup Salad Combo,Combo,571.0,239.0,58.14
+ITEM1553,Classic Mojito,Beverage,91.0,42.0,53.85
+ITEM1554,Family Pack Dal Makhani with Rice,Main Course,510.0,282.0,44.71
+ITEM1555,Double Scoop Chocolate Brownie,Dessert,248.0,118.0,52.42
+ITEM1556,Regular Paneer Tikka,Starter,382.0,253.0,33.77
+ITEM1557,Classic Green Salad,Side,137.0,59.0,56.93
+ITEM1558,Large Peri Peri Fries,Side,128.0,45.0,64.84
+ITEM1559,Single Scoop Cheesecake Slice,Dessert,331.0,181.0,45.32
+ITEM1560,Classic Onion Rings,Side,227.0,135.0,40.53
+ITEM1561,Spicy Herb Rice,Side,198.0,75.0,62.12
+ITEM1562,Classic Herbal Tea,Beverage,213.0,129.0,39.44
+ITEM1563,Large Green Tea,Beverage,120.0,68.0,43.33
+ITEM1564,Large BBQ Chicken Pizza,Main Course,509.0,346.0,32.02
+ITEM1565,Single Scoop Gulab Jamun,Dessert,261.0,179.0,31.42
+ITEM1566,Classic Mashed Potatoes,Side,252.0,99.0,60.71
+ITEM1567,Mint Cappuccino,Beverage,212.0,147.0,30.66
+ITEM1568,Regular Onion Rings,Side,212.0,146.0,31.13
+ITEM1569,Cheesy Butter Naan,Side,210.0,123.0,41.43
+ITEM1570,Classic Paneer Tikka,Starter,228.0,126.0,44.74
+ITEM1571,Regular Indian Thali Combo,Combo,648.0,249.0,61.57
+ITEM1572,Double Scoop Fruit Custard,Dessert,320.0,158.0,50.62
+ITEM1573,Classic Hot Coffee,Beverage,91.0,44.0,51.65
+ITEM1574,Mint Buttermilk,Beverage,187.0,110.0,41.18
+ITEM1575,Classic Tandoori Momos,Starter,199.0,120.0,39.7
+ITEM1576,Classic Masala Chai,Beverage,116.0,65.0,43.97
+ITEM1577,Crispy Crispy Corn,Starter,366.0,231.0,36.89
+ITEM1578,Double Scoop Ice Cream Sundae,Dessert,205.0,129.0,37.07
+ITEM1579,Large Veg Lasagna,Main Course,423.0,190.0,55.08
+ITEM1580,Regular French Fries,Side,175.0,74.0,57.71
+ITEM1581,Jumbo Paneer Butter Masala,Main Course,285.0,185.0,35.09
+ITEM1582,Crispy Veg Spring Rolls,Starter,202.0,94.0,53.47
+ITEM1583,Classic Green Salad,Side,180.0,85.0,52.78
+ITEM1584,Classic Herb Rice,Side,130.0,69.0,46.92
+ITEM1585,Mini Mousse Cup,Dessert,323.0,114.0,64.71
+ITEM1586,Spicy Mashed Potatoes,Side,206.0,140.0,32.04
+ITEM1587,Regular Onion Rings,Side,145.0,74.0,48.97
+ITEM1588,Party Pack Chicken Tikka,Starter,367.0,248.0,32.43
+ITEM1589,Tandoori Veg Spring Rolls,Starter,395.0,227.0,42.53
+ITEM1590,Crispy Masala Nachos,Starter,185.0,123.0,33.51
+ITEM1591,Regular Herb Rice,Side,246.0,142.0,42.28
+ITEM1592,Mini Brownie with Ice Cream,Dessert,205.0,132.0,35.61
+ITEM1593,Crispy Veg Spring Rolls,Starter,160.0,84.0,47.5
+ITEM1594,Large Cheesy Garlic Bread,Side,179.0,120.0,32.96
+ITEM1595,Tandoori Paneer Tikka,Starter,292.0,175.0,40.07
+ITEM1596,Family Pack Hot Chocolate Fudge,Dessert,351.0,148.0,57.83
+ITEM1597,Classic Peri Peri Fries,Side,255.0,110.0,56.86
+ITEM1598,Tandoori Veg Spring Rolls,Starter,154.0,100.0,35.06
+ITEM1599,Single Scoop Fruit Custard,Dessert,227.0,102.0,55.07
+ITEM1600,Crispy Veg Kebab Platter,Starter,403.0,259.0,35.73
+ITEM1601,Regular Farmhouse Pizza,Main Course,232.0,142.0,38.79
+ITEM1602,Large Tandoori Roti,Side,216.0,143.0,33.8
+ITEM1603,Lemon Green Tea,Beverage,243.0,95.0,60.91
+ITEM1604,Family Pack Biryani Raita Combo,Combo,511.0,356.0,30.33
+ITEM1605,Spicy Peri Peri Fries,Side,193.0,128.0,33.68
+ITEM1606,Regular Pasta Alfredo,Main Course,386.0,214.0,44.56
+ITEM1607,Classic Latte,Beverage,140.0,85.0,39.29
+ITEM1608,Mint Green Tea,Beverage,226.0,118.0,47.79
+ITEM1609,Party Pack Tandoori Momos,Starter,164.0,105.0,35.98
+ITEM1610,Classic Orange Juice,Beverage,240.0,132.0,45.0
+ITEM1611,Regular Onion Rings,Side,185.0,110.0,40.54
+ITEM1612,Regular Pasta Garlic Bread Combo,Combo,475.0,267.0,43.79
+ITEM1613,Premium Burger Fries Combo,Combo,587.0,390.0,33.56
+ITEM1614,Family Pack Ice Cream Sundae,Dessert,239.0,144.0,39.75
+ITEM1615,Large Farmhouse Pizza,Main Course,284.0,129.0,54.58
+ITEM1616,Classic Veg Kebab Platter,Starter,340.0,236.0,30.59
+ITEM1617,Single Scoop Fruit Custard,Dessert,202.0,84.0,58.42
+ITEM1618,Family Pack Burger Fries Combo,Combo,434.0,226.0,47.93
+ITEM1619,Lemon Buttermilk,Beverage,222.0,138.0,37.84
+ITEM1620,Classic Cheese Balls,Starter,290.0,184.0,36.55
+ITEM1621,Regular Cheese Balls,Starter,159.0,63.0,60.38
+ITEM1622,Chef Special Dal Makhani with Rice,Main Course,512.0,324.0,36.72
+ITEM1623,Regular Pasta Arrabiata,Main Course,545.0,280.0,48.62
+ITEM1624,Party Pack Hummus with Pita,Starter,377.0,197.0,47.75
+ITEM1625,Classic Chicken Wings,Starter,304.0,197.0,35.2
+ITEM1626,Lemon Green Tea,Beverage,234.0,92.0,60.68
+ITEM1627,Classic Lemon Iced Tea,Beverage,224.0,103.0,54.02
+ITEM1628,Regular Starter Platter Combo,Combo,484.0,268.0,44.63
+ITEM1629,Cheesy Coleslaw,Side,239.0,165.0,30.96
+ITEM1630,Family Pack Indian Thali Combo,Combo,601.0,324.0,46.09
+ITEM1631,Classic Veg Kebab Platter,Starter,337.0,169.0,49.85
+ITEM1632,Value Pizza Garlic Bread Combo,Combo,596.0,230.0,61.41
+ITEM1633,Classic Green Tea,Beverage,136.0,62.0,54.41
+ITEM1634,Family Pack Chicken Biryani,Main Course,306.0,184.0,39.87
+ITEM1635,Premium Biryani Raita Combo,Combo,533.0,351.0,34.15
+ITEM1636,Classic Green Salad,Side,155.0,103.0,33.55
+ITEM1637,Double Scoop Red Velvet Pastry,Dessert,292.0,152.0,47.95
+ITEM1638,Spicy French Fries,Side,190.0,116.0,38.95
+ITEM1639,Regular BBQ Chicken Pizza,Main Course,240.0,124.0,48.33
+ITEM1640,Party Pack Paneer Tikka,Starter,221.0,120.0,45.7
+ITEM1641,Mini Rasmalai,Dessert,190.0,110.0,42.11
+ITEM1642,Cheesy Peri Peri Fries,Side,184.0,107.0,41.85
+ITEM1643,Mint Herbal Tea,Beverage,223.0,151.0,32.29
+ITEM1644,Classic Cheese Balls,Starter,415.0,244.0,41.2
+ITEM1645,Crispy Garlic Bread Sticks,Starter,303.0,167.0,44.88
+ITEM1646,Regular Peri Peri Fries,Side,179.0,85.0,52.51
+ITEM1647,Mini Ice Cream Sundae,Dessert,338.0,227.0,32.84
+ITEM1648,Mini Fruit Custard,Dessert,298.0,106.0,64.43
+ITEM1649,Classic Salted Lassi,Beverage,101.0,69.0,31.68
+ITEM1650,Jumbo Chicken Burger Meal,Main Course,344.0,155.0,54.94
+ITEM1651,Regular Paneer Butter Masala,Main Course,508.0,349.0,31.3
+ITEM1652,Regular Salted Lassi,Beverage,205.0,110.0,46.34
+ITEM1653,Family Pack Red Velvet Pastry,Dessert,266.0,126.0,52.63
+ITEM1654,Lemon Masala Chai,Beverage,208.0,97.0,53.37
+ITEM1655,Spicy Onion Rings,Side,232.0,101.0,56.47
+ITEM1656,Value Indian Thali Combo,Combo,606.0,420.0,30.69
+ITEM1657,Regular Soup Salad Combo,Combo,649.0,402.0,38.06
+ITEM1658,Large Burger Fries Combo,Combo,519.0,336.0,35.26
+ITEM1659,Classic Chicken Tikka,Starter,152.0,64.0,57.89
+ITEM1660,Spicy Cheesy Garlic Bread,Side,259.0,137.0,47.1
+ITEM1661,Large Indian Thali Combo,Combo,528.0,287.0,45.64
+ITEM1662,Cheesy Peri Peri Fries,Side,155.0,64.0,58.71
+ITEM1663,Single Scoop Gulab Jamun,Dessert,363.0,145.0,60.06
+ITEM1664,Tandoori Hummus with Pita,Starter,412.0,286.0,30.58
+ITEM1665,Large Pasta Alfredo,Main Course,371.0,165.0,55.53
+ITEM1666,Signature Cheesecake Slice,Dessert,378.0,194.0,48.68
+ITEM1667,Single Scoop Rasmalai,Dessert,173.0,70.0,59.54
+ITEM1668,Family Pack Pizza Garlic Bread Combo,Combo,501.0,204.0,59.28
+ITEM1669,Large Mashed Potatoes,Side,216.0,92.0,57.41
+ITEM1670,Crispy Garlic Bread Sticks,Starter,249.0,151.0,39.36
+ITEM1671,Large Herb Rice,Side,253.0,156.0,38.34
+ITEM1672,Spicy Cheesy Garlic Bread,Side,191.0,126.0,34.03
+ITEM1673,Regular Burger Fries Combo,Combo,606.0,404.0,33.33
+ITEM1674,Regular Crispy Corn,Starter,323.0,142.0,56.04
+ITEM1675,Double Scoop Tiramisu Jar,Dessert,305.0,181.0,40.66
+ITEM1676,Chef Special Veg Burger Meal,Main Course,340.0,209.0,38.53
+ITEM1677,Double Scoop Chocolate Brownie,Dessert,321.0,134.0,58.26
+ITEM1678,Single Scoop Rasmalai,Dessert,144.0,71.0,50.69
+ITEM1679,Mini Mousse Cup,Dessert,212.0,89.0,58.02
+ITEM1680,Classic Hummus with Pita,Starter,328.0,143.0,56.4
+ITEM1681,Signature Chocolate Brownie,Dessert,370.0,203.0,45.14
+ITEM1682,Party Pack Crispy Corn,Starter,392.0,240.0,38.78
+ITEM1683,Regular Tandoori Momos,Starter,307.0,146.0,52.44
+ITEM1684,Jumbo Chicken Biryani,Main Course,264.0,138.0,47.73
+ITEM1685,Cheesy Tandoori Roti,Side,127.0,80.0,37.01
+ITEM1686,Tandoori Cheese Balls,Starter,347.0,183.0,47.26
+ITEM1687,Large Pasta Alfredo,Main Course,443.0,212.0,52.14
+ITEM1688,Spicy Green Salad,Side,175.0,109.0,37.71
+ITEM1689,Tandoori Crispy Corn,Starter,154.0,88.0,42.86
+ITEM1690,Classic Green Tea,Beverage,220.0,106.0,51.82
+ITEM1691,Large Starter Platter Combo,Combo,461.0,264.0,42.73
+ITEM1692,Cheesy Cheesy Garlic Bread,Side,230.0,82.0,64.35
+ITEM1693,Large Cheesy Garlic Bread,Side,129.0,83.0,35.66
+ITEM1694,Double Scoop Red Velvet Pastry,Dessert,205.0,98.0,52.2
+ITEM1695,Large Herb Rice,Side,127.0,52.0,59.06
+ITEM1696,Regular Orange Juice,Beverage,96.0,51.0,46.88
+ITEM1697,Chef Special Pasta Arrabiata,Main Course,273.0,135.0,50.55
+ITEM1698,Double Scoop Cheesecake Slice,Dessert,310.0,124.0,60.0
+ITEM1699,Regular Chicken Burger Meal,Main Course,300.0,162.0,46.0
+ITEM1700,Family Pack Biryani Raita Combo,Combo,591.0,249.0,57.87
+ITEM1701,Crispy Chicken Wings,Starter,363.0,193.0,46.83
+ITEM1702,Regular Herb Rice,Side,259.0,136.0,47.49
+ITEM1703,Family Pack Veg Burger Meal,Main Course,361.0,209.0,42.11
+ITEM1704,Mini Ice Cream Sundae,Dessert,174.0,112.0,35.63
+ITEM1705,Jumbo Pasta Arrabiata,Main Course,342.0,226.0,33.92
+ITEM1706,Regular Chicken Burger Meal,Main Course,446.0,291.0,34.75
+ITEM1707,Large Sandwich Fries Combo,Combo,372.0,219.0,41.13
+ITEM1708,Large Chicken Burger Meal,Main Course,292.0,178.0,39.04
+ITEM1709,Crispy Garlic Bread Sticks,Starter,278.0,129.0,53.6
+ITEM1710,Premium Coffee Dessert Combo,Combo,554.0,234.0,57.76
+ITEM1711,Family Pack Sandwich Fries Combo,Combo,598.0,403.0,32.61
+ITEM1712,Single Scoop Hot Chocolate Fudge,Dessert,211.0,97.0,54.03
+ITEM1713,Crispy Cheese Balls,Starter,233.0,122.0,47.64
+ITEM1714,Double Scoop Brownie with Ice Cream,Dessert,306.0,120.0,60.78
+ITEM1715,Regular Peri Peri Fries,Side,249.0,99.0,60.24
+ITEM1716,Regular Masala Chai,Beverage,143.0,66.0,53.85
+ITEM1717,Regular Garlic Bread Sticks,Starter,180.0,96.0,46.67
+ITEM1718,Regular Biryani Raita Combo,Combo,387.0,237.0,38.76
+ITEM1719,Crispy Chicken Tikka,Starter,152.0,93.0,38.82
+ITEM1720,Large Espresso Shot,Beverage,135.0,56.0,58.52
+ITEM1721,Premium Coffee Dessert Combo,Combo,544.0,321.0,40.99
+ITEM1722,Regular Buttermilk,Beverage,208.0,90.0,56.73
+ITEM1723,Signature Rasmalai,Dessert,367.0,132.0,64.03
+ITEM1724,Family Pack Chocolate Brownie,Dessert,345.0,173.0,49.86
+ITEM1725,Regular Grilled Chicken Steak,Main Course,249.0,108.0,56.63
+ITEM1726,Regular Chicken Biryani,Main Course,231.0,115.0,50.22
+ITEM1727,Cheesy Peri Peri Fries,Side,225.0,94.0,58.22
+ITEM1728,Lemon Sweet Lassi,Beverage,172.0,96.0,44.19
+ITEM1729,Mint Lemon Iced Tea,Beverage,154.0,64.0,58.44
+ITEM1730,Large Tandoori Roti,Side,205.0,81.0,60.49
+ITEM1731,Value Biryani Raita Combo,Combo,546.0,246.0,54.95
+ITEM1732,Signature Hot Chocolate Fudge,Dessert,370.0,174.0,52.97
+ITEM1733,Chef Special Pasta Arrabiata,Main Course,528.0,222.0,57.95
+ITEM1734,Jumbo Pasta Arrabiata,Main Course,543.0,266.0,51.01
+ITEM1735,Single Scoop Cheesecake Slice,Dessert,129.0,46.0,64.34
+ITEM1736,Classic Sweet Lassi,Beverage,201.0,113.0,43.78
+ITEM1737,Regular Chicken Burger Meal,Main Course,455.0,307.0,32.53
+ITEM1738,Lemon Mojito,Beverage,120.0,79.0,34.17
+ITEM1739,Spicy Cheesy Garlic Bread,Side,231.0,151.0,34.63
+ITEM1740,Jumbo Chicken Biryani,Main Course,509.0,306.0,39.88
+ITEM1741,Premium Sandwich Fries Combo,Combo,595.0,358.0,39.83
+ITEM1742,Cheesy Butter Naan,Side,122.0,61.0,50.0
+ITEM1743,Classic Herbal Tea,Beverage,138.0,76.0,44.93
+ITEM1744,Mint Hot Coffee,Beverage,218.0,91.0,58.26
+ITEM1745,Regular Pizza Garlic Bread Combo,Combo,550.0,199.0,63.82
+ITEM1746,Value Coffee Dessert Combo,Combo,475.0,228.0,52.0
+ITEM1747,Classic Tandoori Roti,Side,148.0,94.0,36.49
+ITEM1748,Large Fresh Lime Soda,Beverage,179.0,117.0,34.64
+ITEM1749,Regular Paneer Tikka,Starter,370.0,254.0,31.35
+ITEM1750,Regular Pasta Arrabiata,Main Course,450.0,299.0,33.56
+ITEM1751,Regular Lemon Iced Tea,Beverage,203.0,129.0,36.45
+ITEM1752,Single Scoop Cheesecake Slice,Dessert,200.0,90.0,55.0
+ITEM1753,Single Scoop Cheesecake Slice,Dessert,209.0,105.0,49.76
+ITEM1754,Spicy Mashed Potatoes,Side,130.0,79.0,39.23
+ITEM1755,Mini Rasmalai,Dessert,237.0,160.0,32.49
+ITEM1756,Large Cappuccino,Beverage,145.0,61.0,57.93
+ITEM1757,Mint Green Tea,Beverage,99.0,59.0,40.4
+ITEM1758,Large Burger Fries Combo,Combo,358.0,161.0,55.03
+ITEM1759,Regular Cheesy Garlic Bread,Side,232.0,128.0,44.83
+ITEM1760,Chef Special Paneer Butter Masala,Main Course,445.0,258.0,42.02
+ITEM1761,Large Stuffed Paratha Platter,Main Course,435.0,179.0,58.85
+ITEM1762,Regular Veg Biryani,Main Course,370.0,251.0,32.16
+ITEM1763,Mint Mojito,Beverage,163.0,101.0,38.04
+ITEM1764,Family Pack Chocolate Brownie,Dessert,239.0,146.0,38.91
+ITEM1765,Cheesy Cheesy Garlic Bread,Side,134.0,66.0,50.75
+ITEM1766,Party Pack Hummus with Pita,Starter,392.0,218.0,44.39
+ITEM1767,Large Indian Thali Combo,Combo,569.0,307.0,46.05
+ITEM1768,Regular Mojito,Beverage,226.0,102.0,54.87
+ITEM1769,Family Pack Pasta Garlic Bread Combo,Combo,601.0,216.0,64.06
+ITEM1770,Premium Burger Fries Combo,Combo,522.0,313.0,40.04
+ITEM1771,Classic Fresh Lime Soda,Beverage,117.0,40.0,65.81
+ITEM1772,Large Sandwich Fries Combo,Combo,383.0,169.0,55.87
+ITEM1773,Classic Cheesy Garlic Bread,Side,212.0,147.0,30.66
+ITEM1774,Family Pack Cheesecake Slice,Dessert,373.0,168.0,54.96
+ITEM1775,Classic Crispy Corn,Starter,281.0,151.0,46.26
+ITEM1776,Mini Brownie with Ice Cream,Dessert,202.0,128.0,36.63
+ITEM1777,Premium Indian Thali Combo,Combo,438.0,232.0,47.03
+ITEM1778,Regular Pizza Garlic Bread Combo,Combo,572.0,217.0,62.06
+ITEM1779,Party Pack Chicken Wings,Starter,206.0,131.0,36.41
+ITEM1780,Single Scoop Hot Chocolate Fudge,Dessert,358.0,140.0,60.89
+ITEM1781,Family Pack Grilled Chicken Steak,Main Course,491.0,309.0,37.07
+ITEM1782,Large Pasta Garlic Bread Combo,Combo,518.0,350.0,32.43
+ITEM1783,Family Pack Farmhouse Pizza,Main Course,226.0,157.0,30.53
+ITEM1784,Tandoori Veg Spring Rolls,Starter,162.0,76.0,53.09
+ITEM1785,Large Espresso Shot,Beverage,145.0,63.0,56.55
+ITEM1786,Regular Dal Makhani with Rice,Main Course,470.0,278.0,40.85
+ITEM1787,Spicy Peri Peri Fries,Side,144.0,55.0,61.81
+ITEM1788,Large Soup Salad Combo,Combo,560.0,246.0,56.07
+ITEM1789,Regular Herb Rice,Side,196.0,91.0,53.57
+ITEM1790,Double Scoop Chocolate Brownie,Dessert,316.0,196.0,37.97
+ITEM1791,Jumbo Paneer Butter Masala,Main Course,430.0,253.0,41.16
+ITEM1792,Classic Orange Juice,Beverage,132.0,47.0,64.39
+ITEM1793,Family Pack Tiramisu Jar,Dessert,330.0,139.0,57.88
+ITEM1794,Classic Sauteed Veggies,Side,162.0,73.0,54.94
+ITEM1795,Mini Gulab Jamun,Dessert,178.0,75.0,57.87
+ITEM1796,Tandoori Hummus with Pita,Starter,411.0,175.0,57.42
+ITEM1797,Double Scoop Gulab Jamun,Dessert,292.0,128.0,56.16
+ITEM1798,Double Scoop Brownie with Ice Cream,Dessert,228.0,109.0,52.19
+ITEM1799,Large Hot Coffee,Beverage,208.0,82.0,60.58
+ITEM1800,Regular Pasta Alfredo,Main Course,425.0,289.0,32.0
+ITEM1801,Spicy Mashed Potatoes,Side,166.0,99.0,40.36
+ITEM1802,Family Pack Indian Thali Combo,Combo,600.0,266.0,55.67
+ITEM1803,Double Scoop Ice Cream Sundae,Dessert,230.0,86.0,62.61
+ITEM1804,Chef Special Chicken Burger Meal,Main Course,424.0,273.0,35.61
+ITEM1805,Large French Fries,Side,185.0,76.0,58.92
+ITEM1806,Lemon Hot Coffee,Beverage,72.0,43.0,40.28
+ITEM1807,Single Scoop Fruit Custard,Dessert,359.0,243.0,32.31
+ITEM1808,Family Pack Coffee Dessert Combo,Combo,506.0,325.0,35.77
+ITEM1809,Chef Special Veg Lasagna,Main Course,285.0,112.0,60.7
+ITEM1810,Large Starter Platter Combo,Combo,389.0,260.0,33.16
+ITEM1811,Family Pack Ice Cream Sundae,Dessert,131.0,50.0,61.83
+ITEM1812,Classic Tandoori Momos,Starter,179.0,94.0,47.49
+ITEM1813,Family Pack Stuffed Paratha Platter,Main Course,470.0,298.0,36.6
+ITEM1814,Regular Burger Fries Combo,Combo,408.0,267.0,34.56
+ITEM1815,Premium Pizza Garlic Bread Combo,Combo,358.0,223.0,37.71
+ITEM1816,Family Pack Rasmalai,Dessert,231.0,92.0,60.17
+ITEM1817,Value Pizza Garlic Bread Combo,Combo,479.0,311.0,35.07
+ITEM1818,Party Pack Masala Nachos,Starter,338.0,229.0,32.25
+ITEM1819,Value Coffee Dessert Combo,Combo,491.0,264.0,46.23
+ITEM1820,Double Scoop Tiramisu Jar,Dessert,152.0,102.0,32.89
+ITEM1821,Family Pack Ice Cream Sundae,Dessert,376.0,178.0,52.66
+ITEM1822,Regular Pasta Garlic Bread Combo,Combo,549.0,308.0,43.9
+ITEM1823,Mini Cheesecake Slice,Dessert,369.0,172.0,53.39
+ITEM1824,Regular Green Salad,Side,224.0,147.0,34.38
+ITEM1825,Family Pack Hot Chocolate Fudge,Dessert,246.0,116.0,52.85
+ITEM1826,Large Butter Naan,Side,219.0,136.0,37.9
+ITEM1827,Signature Brownie with Ice Cream,Dessert,238.0,99.0,58.4
+ITEM1828,Classic Cheesy Garlic Bread,Side,219.0,144.0,34.25
+ITEM1829,Mini Rasmalai,Dessert,330.0,211.0,36.06
+ITEM1830,Tandoori Chicken Wings,Starter,308.0,198.0,35.71
+ITEM1831,Classic Hot Coffee,Beverage,73.0,50.0,31.51
+ITEM1832,Mint Herbal Tea,Beverage,205.0,108.0,47.32
+ITEM1833,Regular Grilled Chicken Steak,Main Course,505.0,301.0,40.4
+ITEM1834,Single Scoop Hot Chocolate Fudge,Dessert,164.0,101.0,38.41
+ITEM1835,Jumbo Pasta Alfredo,Main Course,282.0,189.0,32.98
+ITEM1836,Crispy Veg Spring Rolls,Starter,173.0,69.0,60.12
+ITEM1837,Regular Coleslaw,Side,229.0,80.0,65.07
+ITEM1838,Family Pack Biryani Raita Combo,Combo,635.0,373.0,41.26
+ITEM1839,Family Pack Tiramisu Jar,Dessert,240.0,97.0,59.58
+ITEM1840,Party Pack Veg Spring Rolls,Starter,405.0,221.0,45.43
+ITEM1841,Large Farmhouse Pizza,Main Course,494.0,212.0,57.09
+ITEM1842,Double Scoop Brownie with Ice Cream,Dessert,192.0,129.0,32.81
+ITEM1843,Classic Lemon Iced Tea,Beverage,245.0,121.0,50.61
+ITEM1844,Regular Garlic Bread Sticks,Starter,396.0,211.0,46.72
+ITEM1845,Double Scoop Mousse Cup,Dessert,121.0,58.0,52.07
+ITEM1846,Premium Sandwich Fries Combo,Combo,467.0,210.0,55.03
+ITEM1847,Large Pizza Garlic Bread Combo,Combo,431.0,276.0,35.96
+ITEM1848,Crispy Chicken Tikka,Starter,288.0,105.0,63.54
+ITEM1849,Family Pack Ice Cream Sundae,Dessert,261.0,130.0,50.19
+ITEM1850,Chef Special Farmhouse Pizza,Main Course,307.0,157.0,48.86
+ITEM1851,Signature Mousse Cup,Dessert,220.0,132.0,40.0
+ITEM1852,Lemon Cappuccino,Beverage,187.0,96.0,48.66
+ITEM1853,Regular Hummus with Pita,Starter,274.0,137.0,50.0
+ITEM1854,Jumbo Farmhouse Pizza,Main Course,435.0,168.0,61.38
+ITEM1855,Regular Paneer Tikka,Starter,279.0,176.0,36.92
+ITEM1856,Value Pasta Garlic Bread Combo,Combo,546.0,351.0,35.71
+ITEM1857,Party Pack Crispy Corn,Starter,310.0,189.0,39.03
+ITEM1858,Large Margherita Pizza,Main Course,549.0,359.0,34.61
+ITEM1859,Premium Sandwich Fries Combo,Combo,589.0,283.0,51.95
+ITEM1860,Spicy Mashed Potatoes,Side,226.0,113.0,50.0
+ITEM1861,Double Scoop Chocolate Brownie,Dessert,339.0,121.0,64.31
+ITEM1862,Value Pasta Garlic Bread Combo,Combo,517.0,206.0,60.15
+ITEM1863,Signature Mousse Cup,Dessert,220.0,128.0,41.82
+ITEM1864,Large Hot Coffee,Beverage,169.0,104.0,38.46
+ITEM1865,Signature Ice Cream Sundae,Dessert,152.0,81.0,46.71
+ITEM1866,Large Buttermilk,Beverage,226.0,130.0,42.48
+ITEM1867,Premium Pasta Garlic Bread Combo,Combo,615.0,229.0,62.76
+ITEM1868,Large Herb Rice,Side,189.0,100.0,47.09
+ITEM1869,Value Starter Platter Combo,Combo,587.0,221.0,62.35
+ITEM1870,Value Burger Fries Combo,Combo,413.0,234.0,43.34
+ITEM1871,Value Starter Platter Combo,Combo,548.0,363.0,33.76
+ITEM1872,Double Scoop Cheesecake Slice,Dessert,361.0,225.0,37.67
+ITEM1873,Value Indian Thali Combo,Combo,532.0,218.0,59.02
+ITEM1874,Mini Cheesecake Slice,Dessert,131.0,53.0,59.54
+ITEM1875,Family Pack Chicken Biryani,Main Course,480.0,181.0,62.29
+ITEM1876,Mint Watermelon Cooler,Beverage,119.0,70.0,41.18
+ITEM1877,Regular Green Tea,Beverage,195.0,95.0,51.28
+ITEM1878,Regular Veg Lasagna,Main Course,476.0,246.0,48.32
+ITEM1879,Family Pack Burger Fries Combo,Combo,457.0,271.0,40.7
+ITEM1880,Single Scoop Cheesecake Slice,Dessert,122.0,47.0,61.48
+ITEM1881,Party Pack Hummus with Pita,Starter,293.0,152.0,48.12
+ITEM1882,Double Scoop Cheesecake Slice,Dessert,358.0,135.0,62.29
+ITEM1883,Value Biryani Raita Combo,Combo,561.0,372.0,33.69
+ITEM1884,Regular Veg Lasagna,Main Course,236.0,129.0,45.34
+ITEM1885,Family Pack Hot Chocolate Fudge,Dessert,252.0,148.0,41.27
+ITEM1886,Double Scoop Red Velvet Pastry,Dessert,322.0,139.0,56.83
+ITEM1887,Chef Special Paneer Butter Masala,Main Course,229.0,116.0,49.34
+ITEM1888,Large Cheesy Garlic Bread,Side,164.0,94.0,42.68
+ITEM1889,Large Tandoori Roti,Side,245.0,152.0,37.96
+ITEM1890,Premium Starter Platter Combo,Combo,519.0,272.0,47.59
+ITEM1891,Value Biryani Raita Combo,Combo,632.0,271.0,57.12
+ITEM1892,Large Paneer Butter Masala,Main Course,472.0,260.0,44.92
+ITEM1893,Lemon Cappuccino,Beverage,147.0,79.0,46.26
+ITEM1894,Single Scoop Fruit Custard,Dessert,351.0,221.0,37.04
+ITEM1895,Signature Fruit Custard,Dessert,147.0,94.0,36.05
+ITEM1896,Cheesy Butter Naan,Side,145.0,83.0,42.76
+ITEM1897,Regular Buttermilk,Beverage,149.0,71.0,52.35
+ITEM1898,Regular Buttermilk,Beverage,233.0,134.0,42.49
+ITEM1899,Cheesy Onion Rings,Side,161.0,96.0,40.37
+ITEM1900,Spicy Onion Rings,Side,241.0,99.0,58.92
+ITEM1901,Double Scoop Fruit Custard,Dessert,169.0,62.0,63.31
+ITEM1902,Premium Burger Fries Combo,Combo,582.0,371.0,36.25
+ITEM1903,Value Coffee Dessert Combo,Combo,505.0,316.0,37.43
+ITEM1904,Regular Sandwich Fries Combo,Combo,584.0,357.0,38.87
+ITEM1905,Large Indian Thali Combo,Combo,647.0,402.0,37.87
+ITEM1906,Regular Pasta Garlic Bread Combo,Combo,619.0,268.0,56.7
+ITEM1907,Tandoori Hummus with Pita,Starter,252.0,173.0,31.35
+ITEM1908,Chef Special Chicken Burger Meal,Main Course,393.0,168.0,57.25
+ITEM1909,Family Pack Burger Fries Combo,Combo,568.0,263.0,53.7
+ITEM1910,Double Scoop Hot Chocolate Fudge,Dessert,270.0,146.0,45.93
+ITEM1911,Large Soup Salad Combo,Combo,401.0,228.0,43.14
+ITEM1912,Single Scoop Rasmalai,Dessert,232.0,122.0,47.41
+ITEM1913,Single Scoop Red Velvet Pastry,Dessert,245.0,153.0,37.55
+ITEM1914,Classic Hummus with Pita,Starter,318.0,179.0,43.71
+ITEM1915,Regular Chicken Biryani,Main Course,440.0,258.0,41.36
+ITEM1916,Large Starter Platter Combo,Combo,436.0,196.0,55.05
+ITEM1917,Family Pack Coffee Dessert Combo,Combo,432.0,202.0,53.24
+ITEM1918,Signature Chocolate Brownie,Dessert,220.0,104.0,52.73
+ITEM1919,Value Pasta Garlic Bread Combo,Combo,427.0,248.0,41.92
+ITEM1920,Family Pack Mousse Cup,Dessert,133.0,79.0,40.6
+ITEM1921,Spicy Herb Rice,Side,219.0,144.0,34.25
+ITEM1922,Cheesy French Fries,Side,133.0,56.0,57.89
+ITEM1923,Mini Tiramisu Jar,Dessert,313.0,112.0,64.22
+ITEM1924,Single Scoop Hot Chocolate Fudge,Dessert,352.0,179.0,49.15
+ITEM1925,Lemon Espresso Shot,Beverage,137.0,51.0,62.77
+ITEM1926,Cheesy Peri Peri Fries,Side,130.0,86.0,33.85
+ITEM1927,Lemon Lemon Iced Tea,Beverage,202.0,136.0,32.67
+ITEM1928,Regular Margherita Pizza,Main Course,342.0,184.0,46.2
+ITEM1929,Tandoori Tandoori Momos,Starter,417.0,264.0,36.69
+ITEM1930,Lemon Fresh Lime Soda,Beverage,117.0,62.0,47.01
+ITEM1931,Family Pack Grilled Chicken Steak,Main Course,278.0,140.0,49.64
+ITEM1932,Classic Green Tea,Beverage,173.0,92.0,46.82
+ITEM1933,Large Farmhouse Pizza,Main Course,305.0,115.0,62.3
+ITEM1934,Large Green Tea,Beverage,146.0,80.0,45.21
+ITEM1935,Tandoori Bruschetta,Starter,382.0,227.0,40.58
+ITEM1936,Family Pack Stuffed Paratha Platter,Main Course,251.0,158.0,37.05
+ITEM1937,Signature Cheesecake Slice,Dessert,350.0,180.0,48.57
+ITEM1938,Lemon Salted Lassi,Beverage,102.0,45.0,55.88
+ITEM1939,Single Scoop Hot Chocolate Fudge,Dessert,235.0,163.0,30.64
+ITEM1940,Chef Special Veg Lasagna,Main Course,360.0,208.0,42.22
+ITEM1941,Classic Tandoori Roti,Side,180.0,116.0,35.56
+ITEM1942,Family Pack Chicken Biryani,Main Course,347.0,201.0,42.07
+ITEM1943,Value Biryani Raita Combo,Combo,553.0,366.0,33.82
+ITEM1944,Spicy Green Salad,Side,208.0,109.0,47.6
+ITEM1945,Tandoori Crispy Corn,Starter,210.0,92.0,56.19
+ITEM1946,Party Pack Bruschetta,Starter,305.0,211.0,30.82
+ITEM1947,Double Scoop Fruit Custard,Dessert,176.0,103.0,41.48
+ITEM1948,Large Sandwich Fries Combo,Combo,430.0,218.0,49.3
+ITEM1949,Lemon Masala Chai,Beverage,165.0,67.0,59.39
+ITEM1950,Single Scoop Hot Chocolate Fudge,Dessert,248.0,168.0,32.26
+ITEM1951,Signature Hot Chocolate Fudge,Dessert,300.0,192.0,36.0
+ITEM1952,Regular Stuffed Paratha Platter,Main Course,350.0,240.0,31.43
+ITEM1953,Regular Peri Peri Fries,Side,199.0,112.0,43.72
+ITEM1954,Family Pack Veg Lasagna,Main Course,380.0,227.0,40.26
+ITEM1955,Mini Ice Cream Sundae,Dessert,248.0,117.0,52.82
+ITEM1956,Tandoori Garlic Bread Sticks,Starter,283.0,176.0,37.81
+ITEM1957,Large Veg Lasagna,Main Course,488.0,340.0,30.33
+ITEM1958,Regular Dal Makhani with Rice,Main Course,252.0,101.0,59.92
+ITEM1959,Large Hot Coffee,Beverage,222.0,122.0,45.05
+ITEM1960,Cheesy Butter Naan,Side,145.0,90.0,37.93
+ITEM1961,Mint Fresh Lime Soda,Beverage,71.0,28.0,60.56
+ITEM1962,Classic Latte,Beverage,101.0,49.0,51.49
+ITEM1963,Large Dal Makhani with Rice,Main Course,237.0,140.0,40.93
+ITEM1964,Regular Orange Juice,Beverage,97.0,50.0,48.45
+ITEM1965,Regular Grilled Chicken Steak,Main Course,527.0,272.0,48.39
+ITEM1966,Single Scoop Fruit Custard,Dessert,136.0,88.0,35.29
+ITEM1967,Regular Masala Chai,Beverage,119.0,65.0,45.38
+ITEM1968,Classic Veg Spring Rolls,Starter,323.0,143.0,55.73
+ITEM1969,Large Green Tea,Beverage,147.0,65.0,55.78
+ITEM1970,Regular Margherita Pizza,Main Course,450.0,228.0,49.33
+ITEM1971,Value Pizza Garlic Bread Combo,Combo,386.0,261.0,32.38
+ITEM1972,Regular Dal Makhani with Rice,Main Course,491.0,264.0,46.23
+ITEM1973,Jumbo Pasta Arrabiata,Main Course,434.0,162.0,62.67
+ITEM1974,Regular Margherita Pizza,Main Course,380.0,148.0,61.05
+ITEM1975,Family Pack Mousse Cup,Dessert,128.0,85.0,33.59
+ITEM1976,Mini Cheesecake Slice,Dessert,373.0,234.0,37.27
+ITEM1977,Double Scoop Fruit Custard,Dessert,227.0,93.0,59.03
+ITEM1978,Signature Ice Cream Sundae,Dessert,197.0,72.0,63.45
+ITEM1979,Regular Pasta Alfredo,Main Course,245.0,125.0,48.98
+ITEM1980,Large Biryani Raita Combo,Combo,510.0,312.0,38.82
+ITEM1981,Party Pack Cheese Balls,Starter,150.0,58.0,61.33
+ITEM1982,Large Soup Salad Combo,Combo,624.0,291.0,53.37
+ITEM1983,Regular Hummus with Pita,Starter,340.0,203.0,40.29
+ITEM1984,Family Pack Brownie with Ice Cream,Dessert,263.0,128.0,51.33
+ITEM1985,Mint Masala Chai,Beverage,206.0,121.0,41.26
+ITEM1986,Crispy Paneer Tikka,Starter,390.0,142.0,63.59
+ITEM1987,Regular Green Tea,Beverage,183.0,99.0,45.9
+ITEM1988,Large Buttermilk,Beverage,94.0,50.0,46.81
+ITEM1989,Large Fresh Lime Soda,Beverage,94.0,42.0,55.32
+ITEM1990,Classic Veg Kebab Platter,Starter,282.0,158.0,43.97
+ITEM1991,Premium Indian Thali Combo,Combo,427.0,165.0,61.36
+ITEM1992,Spicy Onion Rings,Side,185.0,99.0,46.49
+ITEM1993,Party Pack Paneer Tikka,Starter,318.0,172.0,45.91
+ITEM1994,Regular Sauteed Veggies,Side,169.0,88.0,47.93
+ITEM1995,Classic Tandoori Roti,Side,206.0,112.0,45.63
+ITEM1996,Large Pasta Alfredo,Main Course,466.0,321.0,31.12
+ITEM1997,Value Pasta Garlic Bread Combo,Combo,626.0,284.0,54.63
+ITEM1998,Lemon Masala Chai,Beverage,169.0,88.0,47.93
+ITEM1999,Regular Soup Salad Combo,Combo,456.0,249.0,45.39
+ITEM2000,Mint Salted Lassi,Beverage,238.0,102.0,57.14
