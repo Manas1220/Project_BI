@@ -1,0 +1,86 @@
+Fact Table: Sales_Fact
+Measures (Numeric, Aggregatable):
+• Quantity (number of items sold)
+• Price (selling price per item)
+• Discount_Applied (amount or percentage)
+• Total_Sale_Amount = (Price × Quantity − Discount)
+• Cost_Price (optional for profit margin)
+• Revenue (after discount)
+• Sales_Contribution (if tracked per staff)
+• Profit_Margin = (Revenue − Cost_Price)
+• Tax_Amount (if applicable)
+• Net_Sale_Amount = (Revenue − Tax)
+Foreign Keys (Link to Dimensions):
+• Date_ID → Date_Dimension
+• Outlet_ID → Outlet_Dimension
+• Order_ID → Transaction Key
+• Menu_Item_ID → Menu_Dimension
+• Staff_ID → Staff_Dimension
+• Customer_ID → Customer_Dimension
+• Payment_Method_ID → Payment_Dimension
+
+---
+
+Dimensions
+Menu_Dimension
+• Menu_Item_ID (PK)
+• Item_Name
+• Category
+• Selling_Price
+• Availability_Status
+• Veg_NonVeg
+• Cuisine_Type
+Outlet_Dimension
+• Outlet_ID (PK)
+• Outlet_Name
+• Location
+• Seating_Capacity
+• Operating_Hours
+• Outlet_Type (Franchise/Owned)
+• Region
+Staff_Dimension
+• Staff_ID (PK)
+• Name
+• Role
+• Shift_Timing
+• Employment_Status
+Customer_Dimension
+• Customer_ID (PK)
+• Name
+• Contact
+• Feedback_Rating
+• Visit_Frequency
+• Loyalty_Program_ID
+• Demographics (Age, Gender)
+Date_Dimension
+• Date_ID (PK)
+• Day
+• Week
+• Month
+• Year
+• Time
+• Fiscal_Year
+• Holiday_Indicator
+Inventory_Dimension
+• Inventory_ID (PK)
+• Item_Name
+• Stock_Level
+• Restock_Date
+• Supplier_Info
+Marketing_Dimension
+• Campaign_ID (PK)
+• Campaign_Name
+• Start_Date
+• End_Date
+• Cost
+• Conversion_Rate
+• Channel (Online/Offline)
+• Target_Audience
+
+---
+
+✅ Best Practices
+• Use surrogate keys for all dimensions.
+• Grain of fact table: one row per item per order.
+• Handle Slowly Changing Dimensions (SCD) for attributes like price, staff role.
+• Consider aggregated fact tables for monthly/weekly summaries.
